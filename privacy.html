@@ -17,6 +17,18 @@
 <body>
 <main>
 <nav><a href="#hu">Magyar</a><a href="#en">English</a></nav>
+<script>
+  // Show only the language the app asked for (#hu or #en).
+  function showLang() {
+    var lang = location.hash === '#en' ? 'en' : location.hash === '#hu' ? 'hu'
+      : ((navigator.language || 'hu').slice(0, 2) === 'hu' ? 'hu' : 'en');
+    document.documentElement.lang = lang;
+    ['hu', 'en'].forEach(function (l) { var e = document.getElementById(l); if (e) e.style.display = l === lang ? '' : 'none'; });
+    document.title = lang === 'hu' ? 'Label Lens – Adatvédelmi tájékoztató' : 'Label Lens – Privacy policy';
+  }
+  window.addEventListener('hashchange', showLang);
+  document.addEventListener('DOMContentLoaded', showLang);
+</script>
 
 <section id="hu" class="card">
 <h1>Adatvédelmi tájékoztató</h1>
