@@ -1,11 +1,11 @@
 {
-    "name": "Label Lens",
-    "short_name": "Label Lens",
+    "name": "label_lens",
+    "short_name": "label_lens",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#FFFFFF",
+    "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "Scan food barcodes and see how healthy the ingredients are.",
+    "description": "A new Flutter project.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
