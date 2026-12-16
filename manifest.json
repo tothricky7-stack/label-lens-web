@@ -1,11 +1,11 @@
 {
-    "name": "label_lens",
-    "short_name": "label_lens",
+    "name": "Label Lens",
+    "short_name": "Label Lens",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#F4F6F3",
+    "theme_color": "#0B6E4F",
+    "description": "Élelmiszer-szkenner: egészségpontszám, allergének, összetevők.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
