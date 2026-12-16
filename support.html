@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Label Lens – Segítség / Support</title>
+<style>
+  body { font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; color: #17241E; background: #F4F6F3; margin: 0; }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 20px 64px; }
+  h1 { font-size: 26px; margin: 8px 0 4px; } h2 { font-size: 19px; margin: 28px 0 6px; color: #0B6B4A; }
+  .card { background: #fff; border-radius: 18px; padding: 4px 20px 18px; margin: 16px 0; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .muted { color: #5B6B63; font-size: 14px; } a { color: #0B6B4A; }
+  nav a { display: inline-block; margin-right: 14px; font-weight: 600; }
+  ul { padding-left: 20px; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#hu">Magyar</a><a href="#en">English</a></nav>
+<script>
+  // Show only the language the app asked for (#hu or #en).
+  function showLang() {
+    var lang = location.hash === '#en' ? 'en' : location.hash === '#hu' ? 'hu'
+      : ((navigator.language || 'hu').slice(0, 2) === 'hu' ? 'hu' : 'en');
+    document.documentElement.lang = lang;
+    ['hu', 'en'].forEach(function (l) { var e = document.getElementById(l); if (e) e.style.display = l === lang ? '' : 'none'; });
+    document.title = lang === 'hu' ? 'Label Lens – Segítség' : 'Label Lens – Support';
+  }
+  window.addEventListener('hashchange', showLang);
+  document.addEventListener('DOMContentLoaded', showLang);
+</script>
+
+<section id="hu" class="card">
+<h1>Segítség</h1>
+<p class="muted">Label Lens: Mi van az ételben?</p>
+<p>Kérdésed, hibajelentésed vagy ötleted van? Írj nekünk: <a href="mailto:labellens40@gmail.com">labellens40@gmail.com</a>. Általában 2 munkanapon belül válaszolunk.</p>
+
+<h2>Gyakori kérdések</h2>
+<p><b>Hogyan számoljátok a pontszámot?</b><br>A 0–100 pont négy részből áll: tápérték (50), adalékanyagok (25), feldolgozottság (15) és az összetevők minősége (10). Ha egy termékről hiányzik az összetevőlista, sosem kap teljes pontot, és ezt jelezzük is. A pontszám általános tájékoztatás, nem orvosi tanács.</p>
+<p><b>Nem találja a vonalkódot. Mit tegyek?</b><br>Add hozzá te! Fotózd le a címkét, az app kiolvassa az összetevőket, és pontokat kapsz érte, amikor egy másik vásárló megerősíti a terméket.</p>
+<p><b>Mire jók a pontok?</b><br>300 pontért 1 hónap, 3000 pontért 1 év Premiumot kapsz. Pontot nem lehet venni, csak termékek hozzáadásával és ellenőrzésével lehet gyűjteni.</p>
+<p><b>Hogyan mondom le az előfizetést?</b><br>iPhone-on: Beállítások → a neved → Előfizetések → Label Lens. Androidon: Google Play → Profil → Fizetések és előfizetések. Ha korábban már fizettél, az appban a „Korábbi vásárlás visszaállítása” gombbal kapod vissza.</p>
+<p><b>Hol vannak az allergia-beállításaim?</b><br>Csak a telefonodon. Nem küldjük el a szerverre.</p>
+<p><b>Hogyan törlöm az adataimat?</b><br>Az appban: Profilom → Adataim törlése. Részletek: <a href="privacy.html#hu">adatvédelmi tájékoztató</a>.</p>
+</section>
+
+<section id="en" class="card">
+<h1>Support</h1>
+<p class="muted">Label Lens: What's in my food?</p>
+<p>Questions, a bug, or an idea? Email us at <a href="mailto:labellens40@gmail.com">labellens40@gmail.com</a>. We usually reply within 2 working days.</p>
+
+<h2>Frequently asked questions</h2>
+<p><b>How is the score worked out?</b><br>The 0–100 score has four parts: nutrition (50), additives (25), processing (15) and ingredient quality (10). A product with no ingredient list never gets full marks, and the app says so. The score is general information, not medical advice.</p>
+<p><b>A barcode isn't found. What can I do?</b><br>Add it! Take a photo of the label, the app reads the ingredients, and you earn points once another shopper confirms the product.</p>
+<p><b>What are points for?</b><br>300 points give 1 month of Premium, 3000 points give 1 year. Points can't be bought, only earned by adding and checking products.</p>
+<p><b>How do I cancel my subscription?</b><br>iPhone: Settings → your name → Subscriptions → Label Lens. Android: Google Play → Profile → Payments &amp; subscriptions. If you paid before, tap "Restore purchases" in the app to get it back.</p>
+<p><b>Where are my allergy settings?</b><br>Only on your phone. They are never sent to our server.</p>
+<p><b>How do I delete my data?</b><br>In the app: My profile → Delete my data. Details: <a href="privacy.html#en">privacy policy</a>.</p>
+</section>
+</main>
+</body>
+</html>
