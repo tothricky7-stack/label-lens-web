@@ -35756,7 +35756,7 @@ $iT2:1}
 A.aOs.prototype={
 $1(a){var s=A.dN().b
 s=s==null?null:s.canvasKitBaseUrl
-return(s==null?"canvaskit/":s)+a},
+return(s==null?"https://www.gstatic.com/flutter-canvaskit/95122026668d749d712dbdb069255e7385e5029f/":s)+a},
 $S:15}
 A.Q8.prototype={
 l(){if(this.b)return
