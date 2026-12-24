@@ -46,6 +46,46 @@
   <link rel="manifest" href="manifest.json">
 </head>
 <body>
+<style>
+html,body{margin:0;background:#0B6E4F}
+#ll-splash{position:fixed;inset:0;z-index:99999;background:#0B6E4F;transition:opacity .4s}
+#ll-splash .f{position:absolute;fill:none;stroke:rgba(255,255,255,.55);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+#ll-splash .f *{stroke-dasharray:1;stroke-dashoffset:1;animation:lld 1.5s .5s ease-in-out forwards}
+#ll-splash .logo{position:absolute;left:50%;top:50%;width:120px;height:120px;margin:-60px 0 0 -60px;border-radius:34px;animation:llp 2.4s ease-in-out infinite}
+@keyframes lld{to{stroke-dashoffset:0}}
+@keyframes llp{50%{transform:scale(1.05)}}
+</style>
+<div id="ll-splash">
+<svg class="logo" viewBox="0 0 120 120">
+  <defs><linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14B07C"/><stop offset="1" stop-color="#0A7F58"/></linearGradient></defs>
+  <rect width="120" height="120" fill="url(#sbg)"/>
+  <path d="M22 42V30Q22 22 30 22H42 M78 22H90Q98 22 98 30V42 M98 78V90Q98 98 90 98H78 M42 98H30Q22 98 22 90V78" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  <path d="M60 48 C48 39 35 47 37 63 C39 79 50 88 60 82 C70 88 81 79 83 63 C85 47 72 39 60 48Z" fill="#fff"/>
+  <path d="M61 43 C60 33 67 28 75 29 C75 37 70 43 61 43Z" fill="#B7F0D4"/>
+  <g transform="rotate(-12 60 66)">
+    <rect x="48" y="55" width="24" height="21" rx="4" fill="#FFD84D"/>
+    <g fill="#13241D"><rect x="51" y="58" width="2.4" height="12"/><rect x="54.6" y="58" width="1.2" height="12"/><rect x="57" y="58" width="3" height="12"/><rect x="61.2" y="58" width="1.2" height="12"/><rect x="63.6" y="58" width="2.4" height="12"/><rect x="67.2" y="58" width="1.8" height="12"/></g>
+    <rect x="51" y="71.5" width="18" height="1.6" rx=".8" fill="#13241D" opacity=".55"/>
+  </g>
+</svg>
+
+<svg class="f" style="left:17%;top:12%;width:64px;height:64px;margin:-32px 0 0 -32px;transform:rotate(-11deg)" viewBox="0 0 100 100"><path d="M50 30C36 20 14 30 18 58C22 86 40 94 50 86C60 94 78 86 82 58C86 30 64 20 50 30M50 30Q50 16 58 10" pathLength="1"/></svg>
+<svg class="f" style="left:50%;top:7%;width:70px;height:70px;margin:-35px 0 0 -35px;transform:rotate(17deg)" viewBox="0 0 100 100"><path d="M30 36C40 28 52 32 56 40L88 88L34 60C26 54 24 44 30 36M40 34L34 14M44 34L50 12M36 40L16 28" pathLength="1"/></svg>
+<svg class="f" style="left:84%;top:13%;width:70px;height:70px;margin:-35px 0 0 -35px;transform:rotate(9deg)" viewBox="0 0 100 100"><path d="M10 70L30 28L92 46L92 70ZM10 70L92 46" pathLength="1"/><circle cx="66" cy="60" r="5" pathLength="1"/><circle cx="40" cy="62" r="4" pathLength="1"/></svg>
+<svg class="f" style="left:12%;top:33%;width:72px;height:72px;margin:-36px 0 0 -36px;transform:rotate(6deg)" viewBox="0 0 100 100"><path d="M8 50C30 20 60 22 76 50C60 78 30 80 8 50M76 50L94 32L94 68Z" pathLength="1"/><circle cx="28" cy="46" r="3" pathLength="1"/></svg>
+<svg class="f" style="left:88%;top:34%;width:58px;height:58px;margin:-29px 0 0 -29px;transform:rotate(-9deg)" viewBox="0 0 100 100"><path d="M50 10C78 10 86 60 70 80C58 94 42 94 30 80C14 60 22 10 50 10M32 54L42 46L52 56L62 46L70 54" pathLength="1"/></svg>
+<svg class="f" style="left:15%;top:67%;width:62px;height:62px;margin:-31px 0 0 -31px;transform:rotate(-6deg)" viewBox="0 0 100 100"><path d="M40 8L60 8L60 26C74 34 72 44 72 52L72 90L28 90L28 52C28 44 26 34 40 26ZM28 56L72 56M28 76L72 76" pathLength="1"/></svg>
+<svg class="f" style="left:87%;top:66%;width:70px;height:70px;margin:-35px 0 0 -35px;transform:rotate(7deg)" viewBox="0 0 100 100"><path d="M14 44C10 20 90 20 86 44C92 50 86 56 82 56L82 84L18 84L18 56C14 56 8 50 14 44M38 30L34 42M52 28L48 42M66 30L62 42" pathLength="1"/></svg>
+<svg class="f" style="left:20%;top:88%;width:66px;height:66px;margin:-33px 0 0 -33px;transform:rotate(9deg)" viewBox="0 0 100 100"><path d="M42 90L44 62M58 90L56 62M42 90L58 90M44 62C14 62 8 34 30 30C32 10 66 10 70 30C92 34 86 62 56 62" pathLength="1"/></svg>
+<svg class="f" style="left:50%;top:92%;width:60px;height:60px;margin:-30px 0 0 -30px;transform:rotate(-11deg)" viewBox="0 0 100 100"><path d="M50 28C84 24 88 56 50 92C12 56 16 24 50 28M36 24L50 34L64 24M50 34L50 14M40 52L40 55M58 50L58 53M50 66L50 69" pathLength="1"/></svg>
+<svg class="f" style="left:82%;top:89%;width:60px;height:60px;margin:-30px 0 0 -30px;transform:rotate(-14deg)" viewBox="0 0 100 100"><path d="M10 70L30 28L92 46L92 70ZM10 70L92 46" pathLength="1"/><circle cx="66" cy="60" r="5" pathLength="1"/><circle cx="40" cy="62" r="4" pathLength="1"/></svg>
+</div>
+<script>
+// Shown from the first moment; removed once Flutter has drawn its first frame (at least 2.2 s so the drawing finishes).
+(function(){var t0=Date.now(),el=document.getElementById('ll-splash');
+function hide(){var w=Math.max(0,2200-(Date.now()-t0));setTimeout(function(){el.style.opacity=0;setTimeout(function(){el.remove()},450)},w)}
+window.addEventListener('flutter-first-frame',hide,{once:true});})();
+</script>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
