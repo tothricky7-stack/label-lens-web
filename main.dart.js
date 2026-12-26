@@ -94490,7 +94490,7 @@ case 1:return A.m(p.at(-1),r)}})
 return A.o($async$rW,r)},
 wb(){var s=0,r=A.p(t.H),q=this
 var $async$wb=A.l(function(a,b){if(a===1)return A.m(b,r)
-for(;;)switch(s){case 0:q.e="2026-12-22"
+for(;;)switch(s){case 0:q.e="2026-12-26"
 s=2
 return A.j(q.fa(),$async$wb)
 case 2:s=3
@@ -94499,7 +94499,7 @@ case 3:return A.n(null,r)}})
 return A.o($async$wb,r)},
 hJ(){var s=0,r=A.p(t.H),q,p=2,o=[],n=this,m,l,k,j,i,h,g
 var $async$hJ=A.l(function(a,b){if(a===1){o.push(b)
-s=p}for(;;)switch(s){case 0:if(n.e!=="2026-12-22"){s=1
+s=p}for(;;)switch(s){case 0:if(n.e!=="2026-12-26"){s=1
 break}p=4
 m=n.b
 l=m==null
@@ -94508,7 +94508,7 @@ j=t.H
 i=t.G
 s=7
 return A.j(i.b(k)?k:A.cL(k,j),$async$hJ)
-case 7:k=l?null:m.aKe("2026-12-22")
+case 7:k=l?null:m.aKe("2026-12-26")
 s=8
 return A.j(i.b(k)?k:A.cL(k,j),$async$hJ)
 case 8:s=9
@@ -94567,7 +94567,7 @@ aHr(a,b){return this.rG(a,null,b)},
 aHq(a,b){return this.rG(a,b,null)},
 aHs(a,b,c){var s=0,r=A.p(t.H),q,p=2,o=[],n=this,m,l,k
 var $async$rG=A.l(function(d,e){if(d===1){o.push(e)
-s=p}for(;;)switch(s){case 0:if(n.e!=="2026-12-22"){s=1
+s=p}for(;;)switch(s){case 0:if(n.e!=="2026-12-26"){s=1
 break}p=4
 m=n.b
 m=m==null?null:m.rG(a,b,c)
@@ -96222,7 +96222,7 @@ A.a6k.prototype={
 I(a){var s=a.H(t.T).f
 if(s.k1)return B.ad0
 if(!s.f)return B.a_V
-return s.e==="2026-12-22"?B.abr:B.QZ}}
+return s.e==="2026-12-26"?B.abr:B.QZ}}
 A.akN.prototype={
 aP(){var s=0,r=A.p(t.H)
 var $async$aP=A.l(function(a,b){if(a===1)return A.m(b,r)
@@ -99333,7 +99333,7 @@ A.c0(this.b,!1).kS(s)
 return null},
 $S:0}
 A.aTK.prototype={
-$1(a){var s=null,r=this.a.a==="hu",q=A.u(r?"Adataim t\xf6rl\xe9se":"Delete my data",s,s,s,s,s,s,s),p=A.u(r?"T\xf6rli a pontjaidat, a pontok\xe9rt kapott Premiumot, az ellen\u0151rz\xe9seidet \xe9s mindent, amit ez a telefon t\xe1rol. Az \xe1ltalad hozz\xe1adott term\xe9kek megmaradnak, n\xe9v n\xe9lk\xfcl.":"Deletes your points, Premium earned with points, reviews and everything saved on this phone. Products you added stay, without your name.",s,s,s,s,s,s,s),o=A.ea(A.u(r?"M\xe9gse":"Cancel",s,s,s,s,s,s,s),s,s,s,new A.aTI(a),s,s),n=A.oM(s,s,s,s,s,s,s,s,s,B.aP,s,s,s,s,s,s,s,s,s,s)
+$1(a){var s=null,r=this.a.a==="hu",q=A.u(r?"Adataim t\xf6rl\xe9se":"Delete my data",s,s,s,s,s,s,s),p=A.u(r?"T\xf6rli a pontjaidat, a pontok\xe9rt kapott Premiumot, az ellen\u0151rz\xe9seidet, a receptjeidet \xe9s \xe9rt\xe9kel\xe9seidet, \xe9s mindent, amit ez a telefon t\xe1rol. Az \xe1ltalad hozz\xe1adott term\xe9kek megmaradnak, n\xe9v n\xe9lk\xfcl.":"Deletes your points, Premium earned with points, reviews, recipes and ratings, and everything saved on this phone. Products you added stay, without your name.",s,s,s,s,s,s,s),o=A.ea(A.u(r?"M\xe9gse":"Cancel",s,s,s,s,s,s,s),s,s,s,new A.aTI(a),s,s),n=A.oM(s,s,s,s,s,s,s,s,s,B.aP,s,s,s,s,s,s,s,s,s,s)
 return A.aXt(A.b([o,A.ea(A.u(r?"T\xf6rl\xe9s":"Delete",s,s,s,s,s,s,s),s,s,s,new A.aTJ(a),s,n)],t.p),p,q)},
 $S:168}
 A.aTI.prototype={
