@@ -44,11 +44,20 @@
     try { progressCb(Math.max(0, Math.min(1, p))); } catch (_) {}
   }
 
-  function getWorker() {
+  // The app's own language first, then English. German users get the German
+  // model, everyone else the Hungarian one. A changed language starts a new worker.
+  let workerLang = null;
+  function getWorker(lang) {
+    const own = lang === 'de' ? 'deu' : 'hun';
+    if (workerPromise && workerLang !== own) {
+      workerPromise.then((w) => w.terminate()).catch(() => {});
+      workerPromise = null;
+    }
     if (!workerPromise) {
+      workerLang = own;
       workerPromise = (async () => {
         if (!window.Tesseract) await loadScript(base + 'tesseract.min.js');
-        return window.Tesseract.createWorker(['hun', 'eng'], 1, {
+        return window.Tesseract.createWorker([own, 'eng'], 1, {
           workerPath: base + 'worker.min.js',
           corePath: base + 'core',
           langPath: base + 'lang',
@@ -313,12 +322,12 @@
   // Returns JSON, one entry per line: {"w": [["word", confidence 0-100], ...],
   // "b": [left, top, right, bottom]}. The box lets the app put a nutrition
   // table's label and value columns back into rows.
-  window.labelLensOcr = async function (imageUrl, onProgress) {
+  window.labelLensOcr = async function (imageUrl, onProgress, lang) {
     progressCb = onProgress || null;
     passNo = 0;
     const debug = !!window.labelLensOcrDebug;
     try {
-      const worker = await getWorker();
+      const worker = await getWorker(lang);
       const img = await loadImage(imageUrl);
       const longSide = Math.max(img.naturalWidth || img.width, img.naturalHeight || img.height);
 

@@ -16,15 +16,15 @@
 </head>
 <body>
 <main>
-<nav><a href="#hu">Magyar</a><a href="#en">English</a></nav>
+<nav><a href="#hu">Magyar</a><a href="#de">Deutsch</a><a href="#en">English</a></nav>
 <script>
-  // Show only the language the app asked for (#hu or #en).
+  // Show only the language the app asked for (#hu, #de or #en).
   function showLang() {
-    var lang = location.hash === '#en' ? 'en' : location.hash === '#hu' ? 'hu'
-      : ((navigator.language || 'hu').slice(0, 2) === 'hu' ? 'hu' : 'en');
+    var known = ['hu', 'de', 'en'], asked = location.hash.slice(1), own = (navigator.language || 'hu').slice(0, 2);
+    var lang = known.indexOf(asked) >= 0 ? asked : known.indexOf(own) >= 0 ? own : 'en';
     document.documentElement.lang = lang;
-    ['hu', 'en'].forEach(function (l) { var e = document.getElementById(l); if (e) e.style.display = l === lang ? '' : 'none'; });
-    document.title = lang === 'hu' ? 'Label Lens – Segítség' : 'Label Lens – Support';
+    known.forEach(function (l) { var e = document.getElementById(l); if (e) e.style.display = l === lang ? '' : 'none'; });
+    document.title = { hu: 'Label Lens – Segítség', de: 'Label Lens – Hilfe', en: 'Label Lens – Support' }[lang];
   }
   window.addEventListener('hashchange', showLang);
   document.addEventListener('DOMContentLoaded', showLang);
@@ -42,6 +42,20 @@
 <p><b>Hogyan mondom le az előfizetést?</b><br>iPhone-on: Beállítások → a neved → Előfizetések → Label Lens. Androidon: Google Play → Profil → Fizetések és előfizetések. Ha korábban már fizettél, az appban a „Korábbi vásárlás visszaállítása” gombbal kapod vissza.</p>
 <p><b>Hol vannak az allergia-beállításaim?</b><br>Csak a telefonodon. Nem küldjük el a szerverre.</p>
 <p><b>Hogyan törlöm az adataimat?</b><br>Az appban: Profilom → Adataim törlése. Részletek: <a href="privacy.html#hu">adatvédelmi tájékoztató</a>.</p>
+</section>
+
+<section id="de" class="card">
+<h1>Hilfe</h1>
+<p class="muted">Label Lens: Was steckt in deinem Essen?</p>
+<p>Du hast eine Frage, einen Fehler gefunden oder eine Idee? Schreib uns: <a href="mailto:labellens40@gmail.com">labellens40@gmail.com</a>. Wir antworten meist innerhalb von 2 Werktagen.</p>
+
+<h2>Häufige Fragen</h2>
+<p><b>Wie entsteht die Bewertung?</b><br>Die Bewertung von 0 bis 100 besteht aus vier Teilen: Nährwerte (50), Zusatzstoffe (25), Verarbeitungsgrad (15) und Qualität der Zutaten (10). Fehlt bei einem Produkt die Zutatenliste, bekommt es nie die volle Punktzahl, und die App weist darauf hin. Die Bewertung ist eine allgemeine Information und keine medizinische Beratung.</p>
+<p><b>Ein Strichcode wird nicht gefunden. Was kann ich tun?</b><br>Füge das Produkt hinzu! Fotografiere das Etikett, die App liest die Zutaten aus, und du bekommst Punkte, sobald das Produkt bestätigt ist.</p>
+<p><b>Wofür sind die Punkte?</b><br>Für 300 Punkte bekommst du 1 Monat Premium (höchstens 3 Monate pro Jahr aus Punkten). Punkte kann man nicht kaufen, sondern nur sammeln, indem man Produkte hinzufügt und prüft.</p>
+<p><b>Wie kündige ich mein Abo?</b><br>iPhone: Einstellungen → dein Name → Abonnements → Label Lens. Android: Google Play → Profil → Zahlungen und Abos. Wenn du schon bezahlt hast, bekommst du deinen Kauf in der App über „Käufe wiederherstellen“ zurück.</p>
+<p><b>Wo sind meine Allergie-Einstellungen gespeichert?</b><br>Auf deinem Telefon. Nur wenn du ein Konto hast und die Synchronisierung selbst einschaltest, werden sie auch in deinem Konto gespeichert.</p>
+<p><b>Wie lösche ich meine Daten?</b><br>In der App: Mein Profil → Meine Daten löschen. Mehr dazu in der <a href="privacy.html#de">Datenschutzerklärung</a>.</p>
 </section>
 
 <section id="en" class="card">
