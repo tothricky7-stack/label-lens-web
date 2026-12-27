@@ -36913,7 +36913,7 @@ $iUj:1}
 A.aTp.prototype={
 $1(a){var s=A.dW().b
 s=s==null?null:s.canvasKitBaseUrl
-return(s==null?"https://www.gstatic.com/flutter-canvaskit/95122026668d749d712dbdb069255e7385e5029f/":s)+a},
+return(s==null?"canvaskit/":s)+a},
 $S:11}
 A.Rn.prototype={
 m(){if(this.b)return

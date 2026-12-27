@@ -124,6 +124,13 @@ window.addEventListener('flutter-first-frame',hide,{once:true});
   <script>
 // The drawing plays alone first (main thread idle, so it stays smooth); Flutter's heavy start begins right after.
 setTimeout(function(){var e=document.createElement('script');e.src='flutter_bootstrap.js';e.async=true;document.body.appendChild(e)},1900);
+// Failsafe: if the app has not drawn its first frame after 25 s (slow network, old browser), say so and offer a reload instead of an endless splash.
+(function(){var ok=false;window.addEventListener('flutter-first-frame',function(){ok=true},{once:true});
+setTimeout(function(){if(ok)return;var hu=(navigator.language||'').indexOf('hu')===0,d=document.createElement('div');
+d.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:100000;padding:20px 20px 32px;background:#fff;color:#16302a;font:15px/1.4 -apple-system,Helvetica,Arial,sans-serif;text-align:center;border-radius:20px 20px 0 0;box-shadow:0 -4px 24px rgba(0,0,0,.25)';
+d.innerHTML='<div style="margin-bottom:12px">'+(hu?'Lassan t\u00f6lt be. Ha nem indul el, ellen\u0151rizd a kapcsolatot, majd t\u00f6ltsd \u00fajra.':'Loading is slow. If it does not start, check your connection and reload.')+'</div><button style="background:#0B6E4F;color:#fff;border:0;border-radius:12px;padding:12px 24px;font-size:15px;font-weight:600">'+(hu?'\u00dajrat\u00f6lt\u00e9s':'Reload')+'</button>';
+d.querySelector('button').onclick=function(){location.reload()};document.body.appendChild(d);
+window.addEventListener('flutter-first-frame',function(){d.remove()},{once:true})},25000)})();
 </script>
 </body>
 </html>
