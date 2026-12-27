@@ -16,15 +16,16 @@
 </head>
 <body>
 <main>
-<nav><a href="#hu">Magyar</a><a href="#en">English</a></nav>
+<nav><a href="#hu">Magyar</a><a href="#de">Deutsch</a><a href="#en">English</a></nav>
 <script>
   // Show only the language the app asked for (#hu or #en).
   function showLang() {
-    var lang = location.hash === '#en' ? 'en' : location.hash === '#hu' ? 'hu'
-      : ((navigator.language || 'hu').slice(0, 2) === 'hu' ? 'hu' : 'en');
+    var h = location.hash.slice(1);
+    var lang = (h === 'en' || h === 'hu' || h === 'de') ? h
+      : ((navigator.language || 'hu').slice(0, 2) === 'hu' ? 'hu' : (navigator.language || '').slice(0, 2) === 'de' ? 'de' : 'en');
     document.documentElement.lang = lang;
-    ['hu', 'en'].forEach(function (l) { var e = document.getElementById(l); if (e) e.style.display = l === lang ? '' : 'none'; });
-    document.title = lang === 'hu' ? 'Label Lens – Adatvédelmi tájékoztató' : 'Label Lens – Privacy policy';
+    ['hu', 'de', 'en'].forEach(function (l) { var e = document.getElementById(l); if (e) e.style.display = l === lang ? '' : 'none'; });
+    document.title = lang === 'hu' ? 'Label Lens – Adatvédelmi tájékoztató' : lang === 'de' ? 'Label Lens – Datenschutzerklärung' : 'Label Lens – Privacy policy';
   }
   window.addEventListener('hashchange', showLang);
   document.addEventListener('DOMContentLoaded', showLang);
@@ -80,6 +81,59 @@
 <h2>Jogaid</h2>
 <p>Kérheted az adataid másolatát, javítását vagy törlését, és tiltakozhatsz a kezelésük ellen. Törlés az appban: <b>Profilom → Adataim törlése</b>. Bármi másért írj a fenti címre, 30 napon belül válaszolunk. Panaszt tehetsz a Nemzeti Adatvédelmi és Információszabadság Hatóságnál (<a href="https://naih.hu">naih.hu</a>).</p>
 <p>Az app 16 éven felülieknek szól.</p>
+</section>
+
+<!-- TODO before launch: have a lawyer review this German translation (legal text). -->
+<section id="de" class="card">
+<h1>Datenschutzerklärung</h1>
+<p class="muted">Label Lens Testversion · Gültig ab 27. Dezember 2026 · Version 2026-12-27</p>
+
+<h2>Wer ist für deine Daten verantwortlich?</h2>
+<p>Verantwortlicher: Tóth Erik (Label Lens). Kontakt: <a href="mailto:labellens40@gmail.com">labellens40@gmail.com</a></p>
+
+<h2>Was wir erheben</h2>
+<ul>
+<li><b>Eine zufällige ID.</b> Die Anmeldung ist optional: Standardmäßig fragen wir nicht nach deinem Namen, deiner E-Mail-Adresse oder Telefonnummer; die App erhält eine zufällige ID, mit der die folgenden Angaben verknüpft werden.</li>
+<li><b>Registrierung (optional).</b> Wenn du dich registrierst, speichern wir deine E-Mail-Adresse und deinen Scanverlauf (Strichcode, Produktname, Bewertung), damit du auf einem anderen Telefon darauf zugreifen kannst. Nur du kannst deinen Verlauf sehen. „Meine Daten löschen“ entfernt ihn.</li>
+<li><b>Von dir hinzugefügte Produkte:</b> Strichcode, Name, Marke, Zutaten, Nährwerte, Kategorie und das Foto des Etiketts.</li>
+<li><b>Von dir eingereichte Rezepte und deine Bewertungen.</b> Der Text eines Rezepts (Name, Zutaten, Schritte, Allergene) und deine 1–5-Sterne-Bewertungen werden mit deiner zufälligen ID verknüpft gespeichert. Ein eingereichtes Rezept wird für andere Nutzer erst sichtbar, nachdem der Entwickler der App es freigegeben hat, und es wird ohne deinen Namen oder deine ID angezeigt. Bitte gib keine persönlichen Daten an. „Meine Daten löschen“ löscht auch deine Rezepte und Bewertungen.</li>
+<li><b>Einladungen.</b> Du hast einen Einladungscode, den du weitergeben kannst. Wenn du über einen Einladungslink beitrittst, speichern wir den Code der Person, die dich eingeladen hat, und die Tage, an denen du die App genutzt hast, ausschließlich um den Einladungsbonus auszuzahlen. Die Nutzungstage werden gelöscht, sobald der Bonus ausgezahlt ist. „Meine Daten löschen“ löscht alles davon.</li>
+<li><b>Deine Prüfungen</b> (stimmt / falsch) zu Produkten anderer Nutzer.</li>
+<li><b>Deine Punkte</b>, mit Punkten eingelöste Premium-Zeit und den Zeitpunkt, an dem du dieser Erklärung zugestimmt hast.</li>
+<li><b>Abonnement:</b> Wenn du ein Abonnement abschließt, speichern wir, welchen Tarif du wann gekauft hast und bis wann er gültig ist, verknüpft mit deiner zufälligen ID. Die Zahlung wickelt der App Store, Google Play oder der Zahlungsanbieter im Web ab: Wir sehen deine Kartendaten nie.</li>
+<li><b>Feedback:</b> Wenn du uns in der App eine Nachricht sendest (einen Fehler, eine Idee), speichern wir ihren Text, die Uhrzeit und die Sprache der App, verknüpft mit deiner zufälligen ID. Bitte gib keine persönlichen Daten an.</li>
+<li>Der Server führt technische Protokolle (zum Beispiel IP-Adresse und Uhrzeit), die der Hosting-Anbieter kurze Zeit aufbewahrt.</li>
+<li><b>Gesundheitseinstellungen (optional, gesonderte Einwilligung).</b> Wenn du registriert bist, kannst du das Speichern deiner Allergien, Unverträglichkeiten, Ernährungseinstellungen und der Diabetes-Angabe in deinem Konto einschalten, damit sie auch auf einem anderen Telefon funktionieren. Das sind Gesundheitsdaten (DSGVO Art. 9), daher speichern wir sie nur, wenn du das im Profil ausdrücklich einschaltest. Nur du kannst sie sehen. Wir löschen sie, wenn du es ausschaltest oder „Meine Daten löschen“ drückst.</li>
+</ul>
+<p><b>Was wir nicht senden:</b> Deine Allergie- und Ernährungseinstellungen bleiben standardmäßig auf deinem Telefon (außer du registrierst dich und schaltest das Speichern in deinem Konto ein), und dein Scanverlauf geht nur dann an den Server, wenn du dich registrierst. Keine Werbung, kein Tracking, und wir verkaufen niemals Daten.</p>
+<p>Bitte fotografiere nur die Verpackung, keine Personen.</p>
+
+<h2>Wie wir sie verwenden</h2>
+<ul>
+<li>Von dir hinzugefügte Produkte sind für alle Nutzer sichtbar, damit andere die Zutaten und die Bewertung sehen. Sie sehen nicht, wer sie hinzugefügt hat.</li>
+<li>Nur der Entwickler der App liest dein Feedback, um die App zu verbessern.</li>
+<li>Um Punkte gutzuschreiben und einzulösen und um Missbrauch zu verhindern, etwa massenhaftes Hochladen falscher Daten.</li>
+<li>Wir zählen, wie viele Menschen das Abonnement-Angebot öffnen und sich benachrichtigen lassen möchten, wenn es startet (mit deiner zufälligen ID, der Uhrzeit und dem gewählten Tarif). Das zeigt uns, wann Abonnements starten sollten.</li>
+<li>Wir geben Produktdaten und Etikettenfotos später möglicherweise an die offene Datenbank <a href="https://world.openfoodfacts.org">Open Food Facts</a> weiter (Open Database License). Diese enthalten keine personenbezogenen Daten.</li>
+</ul>
+<p>Rechtsgrundlage: deine Einwilligung (DSGVO Art. 6 Abs. 1 lit. a) und die Bereitstellung des Dienstes (Art. 6 Abs. 1 lit. b). Du kannst deine Einwilligung jederzeit widerrufen, indem du deine Daten löschst.</p>
+
+<h2>Wer Zugriff hat</h2>
+<ul>
+<li><b>Supabase</b> (Datenbank und Fotospeicher), Server in Frankfurt, EU.</li>
+<li><b>Brevo</b> (E-Mail-Versand, Frankreich, EU): Wenn du dich registrierst, werden Konto-E-Mails (zum Beispiel zum Zurücksetzen des Passworts) darüber gesendet. Brevo erhält nur deine E-Mail-Adresse und den Nachrichteninhalt.</li>
+<li><b>RevenueCat</b> (Abonnementverwaltung, USA) erhält deine zufällige ID und deine Kaufdaten. Die Übermittlung stützt sich auf die EU-Standardvertragsklauseln und das EU-US Data Privacy Framework.</li>
+<li><b>Apple</b>, <b>Google</b> oder <b>Stripe</b> (Zahlungen im Web) wickeln die Zahlung nach ihren eigenen Datenschutzerklärungen ab.</li>
+<li><b>GitHub Pages</b> und <b>Cloudflare Pages</b> stellen die Test-Web-App bereit und können IP-Adressen protokollieren.</li>
+<li><b>Open Food Facts</b>: Wenn ein Produkt nicht in unserer eigenen Datenbank ist, fragt dein Telefon den Strichcode direkt dort ab.</li>
+</ul>
+
+<h2>Wie lange wir sie speichern</h2>
+<p>Bis du sie löschst, spätestens aber 12 Monate nach der letzten Nutzung der App. Von dir hinzugefügte Produkte bleiben nach dem Löschen deiner Daten ohne Verbindung zu dir erhalten.</p>
+
+<h2>Deine Rechte</h2>
+<p>Du kannst eine Kopie deiner Daten, eine Berichtigung oder Löschung verlangen und der Verwendung widersprechen. Löschen in der App: <b>Mein Profil → Meine Daten löschen</b>. Für alles Weitere schreibe an die oben genannte Adresse; wir antworten innerhalb von 30 Tagen. Du kannst dich bei der ungarischen Datenschutzbehörde NAIH beschweren (<a href="https://naih.hu">naih.hu</a>) oder bei der Aufsichtsbehörde deines Wohnsitzlandes, in Österreich bei der Datenschutzbehörde (<a href="https://www.dsb.gv.at">dsb.gv.at</a>), in Deutschland bei der Datenschutzbehörde deines Bundeslandes.</p>
+<p>Die App ist für Personen ab 16 Jahren.</p>
 </section>
 
 <section id="en" class="card">
