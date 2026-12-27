@@ -96586,8 +96586,8 @@ s=7
 return A.j(m.p_(k,n.a.e,e),$async$E2)
 case 7:h=b3
 if(h.a){e=""+h.b
-d="Thanks! Your "+e+" points arrive when another shopper confirms the product."
-e="K\xf6sz\xf6nj\xfck! A "+e+" pontod akkor j\xf6n, amikor egy m\xe1sik v\xe1s\xe1rl\xf3 meger\u0151s\xedti a term\xe9ket."
+d="Thanks! Your "+e+" points arrive once we confirm the product."
+e="K\xf6sz\xf6nj\xfck! A "+e+" pontod akkor j\xf6n, amikor mi meger\u0151s\xedtj\xfck a term\xe9ket."
 e=l.a==="hu"?e:d}else{e=""+h.b
 d="Thanks! You earned "+e+" points."
 e="K\xf6sz\xf6nj\xfck! "+e+" pontot kapt\xe1l."
@@ -96628,7 +96628,7 @@ n=d.a.d
 if(n!=null&&n.b.length!==0){n=n.b
 m=n+" has no ingredients list yet. Photograph it from the pack and earn points."
 n="A(z) "+n+" term\xe9khez m\xe9g nincs \xf6sszetev\u0151lista. Fot\xf3zd le a csomagol\xe1sr\xf3l, \xe9s pontot kapsz."
-n=a1?n:m}else n=a1?"M\xe1sold be az adatokat a csomagol\xe1sr\xf3l. \xdaj term\xe9k\xe9rt \xf6sszetev\u0151kkel 100 pontot kapsz, t\xe1p\xe9rt\xe9k\xe9rt tov\xe1bbi 50, c\xedmkefot\xf3\xe9rt 20 pontot. Az indul\xe1s alatt dupla pont j\xe1r. Minden \xfaj term\xe9ket k\xe9t m\xe1sik felhaszn\xe1l\xf3 ellen\u0151riz.":"Copy the details from the package. You earn 100 points for a new product with ingredients, plus 50 for nutrition facts and 20 for a label photo. Double points during the launch. Other users check each new product before it goes public."
+n=a1?n:m}else n=a1?"M\xe1sold be az adatokat a csomagol\xe1sr\xf3l. \xdaj term\xe9k\xe9rt \xf6sszetev\u0151kkel 100 pontot kapsz, t\xe1p\xe9rt\xe9k\xe9rt tov\xe1bbi 50, c\xedmkefot\xf3\xe9rt 20 pontot. Az indul\xe1s alatt dupla pont j\xe1r. Minden \xfaj term\xe9ket mi ellen\u0151rz\xfcnk, miel\u0151tt meger\u0151s\xedtj\xfck.":"Copy the details from the package. You earn 100 points for a new product with ingredients, plus 50 for nutrition facts and 20 for a label photo. Double points during the launch. We check each new product before it is confirmed."
 m=t.p
 o=A.cY(c,A.aO(A.b([B.a_q,B.bE,A.bK(A.u(n,c,c,c,c,a0.ok.z.uM(B.Rd,B.at),c,c),1)],m),B.G,B.j,B.m,0,c),B.z,c,new A.cc(B.iP,c,c,o,c,c,B.ae),c,c,c,B.be,c)
 a0=d.gJU()
@@ -99952,7 +99952,7 @@ r="Te adtad hozz\xe1 ekkor: "+r+"."
 r=b0?r:p}else{r=A.PH(p==null?new A.b6(Date.now(),0,!1):p)
 p="Added by a Label Lens shopper on "+r+"."
 r="Egy Label Lens-v\xe1s\xe1rl\xf3 adta hozz\xe1 ekkor: "+r+"."
-r=b0?r:p}if(a9.ch==="pending")a9=b0?"Egy m\xe1sik v\xe1s\xe1rl\xf3 ellen\u0151rz\xe9s\xe9re v\xe1r.":"Waiting for another shopper to check it."
+r=b0?r:p}if(a9.ch==="pending")a9=b0?"Az ellen\u0151rz\xe9s\xfcnkre v\xe1r.":"Waiting for our check."
 else a9=b0?"V\xe1s\xe1rl\xf3k ellen\u0151rizt\xe9k.":"Checked by shoppers."
 a9=B.b.aV(A.b([r,a9],t.s)," ")
 break
