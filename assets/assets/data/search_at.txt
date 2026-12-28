@@ -816,7 +816,7 @@
 9100000715575	Niederösterreichische Vollmilch pasteurisiert	Spar
 9100000727325	Bio-Crispies	Spar
 9100000731728	Dijon-Senf Körnig	Spar
-9100000734873	Crema mit &quot;Aceto Balsamico di Modena I.G.P.&quot;	Spar
+9100000734873	Crema mit "Aceto Balsamico di Modena I.G.P."	Spar
 9100000739489	Veganer Bio-Tofu geräuchert	SPAR
 9100000745732	Thunfisch Sandwich	SPAR enjoy.
 9100000746814	Kristall Salz	Spar
@@ -879,7 +879,7 @@
 4104420017849	Schoko Müsli	Alnatura
 4104420031326	Pesto Basilico	Alnatura
 5449000130389	Coca Cola	Coca-Cola
-8076809519977	Orecchiette -&gt; Nudeln	Barilla	Barilla orecchiette 500g
+8076809519977	Orecchiette -> Nudeln	Barilla	Barilla orecchiette 500g
 4008400320328	Bueno	Kinder
 50457892	Pommes Frites Sauce	Heinz
 20149918	Pancakes Mischung	Belbake
@@ -1990,7 +1990,7 @@
 9100000767680	Bio-Spargel grün	SPAR Natur pur
 9120012040137	Glasnudeln	Shan'shi
 9120059940025	Bio-Tofu geräuchert	Shu-Chen Soja Haus
-9120065750021	Tellicherry Pfeffer &quot;Tgseb&quot;	Die Pfefferei
+9120065750021	Tellicherry Pfeffer "Tgseb"	Die Pfefferei
 9120086631521	Rispentomaten	Runde Resi
 9137532061184	Mini Cherry Rispentomaten aus Deutschland	REWE Regional
 9001400003463	YO Sirup	YO
@@ -3122,7 +3122,7 @@
 9001432002366	Delikatess Powidl	Darbo
 9001432029554	schwarzes Ribisel Gelee	D'Arbo
 9001445001806	Himbeer Kracherl	Keli
-9001475049304	Hol Dir Kraft Belebende Kräuterteemischung Harmonie für Körper & Seele	Teekanne	Hol Dir Kraft&quot; Belebende Kräuterteemischung
+9001475049304	Hol Dir Kraft Belebende Kräuterteemischung Harmonie für Körper & Seele	Teekanne	Hol Dir Kraft" Belebende Kräuterteemischung
 9001495100207	Salat - Rote Rüben	Machland
 9001521003847	Birne & Aronia vital B2 B5 Zink	Waldquelle
 9002233026223	Heumilch 3,6%	Billa
@@ -3826,7 +3826,7 @@
 9002859044625	Himbeer Zartbitterschokolade	Maître Truffout
 9002859044649	Pfeffer minz	Maitre Truffout
 9002859063213	Instant Ramen Huhn Geschmack	Asia Gold	Instant noodles poule
-9002859069468	feiny biscuit black white	Gunz	&quot;black & White&quot; Kekse In Der 176g Packung Von Feiny Biscuits
+9002859069468	feiny biscuit black white	Gunz	"black & White" Kekse In Der 176g Packung Von Feiny Biscuits
 9002859069932	Sonnenblumerkerne gerostet und gesalzen	Jvanka	Graines de tournesol
 9002859069956	Mais geröstet und gesalzen	Ivanka
 9002859091872	Marshmallow Konfekt	Sir Charles
@@ -3844,7 +3844,7 @@
 9004145077546	Chai Küsschen	Sonnentor
 9004145077713	Zimtflöckchen	Sonnentor
 9004145817777	Bio Mohn Zelten	Sonnentor
-9004380071507	капучччино	Landessa	Capuccino Coffee
+9004380071507	Capuccino Coffee	Landessa	капучччино
 9004593972257	Vegane Zartbitterschokolade	EZA
 9004617063428	Verival bio beeren crunchy	Verival	Crunchy Con Frutas Rojas
 9004617070273	Green protein waffeln imp	Verival
@@ -4571,8 +4571,8 @@
 9002233062603	Orange fairtrade	Billa immer gut
 9002233064140	Pur-Kornbrot mit 29% Ölsaaten	Billa immer gut
 9002707508804	Aufschnitt	Ablinger
-9002859043048	Aceto Balsamico	Piacelli	Vinegar &quot;aceto Balsamico Di Modena&quot; 500ml Bottle Piacelli
-9002859060618	POCALRI NUDELN	Piacelli	Nudeln &quot;spaghetti No 3&quot; 500g Beutel Piacelli
+9002859043048	Aceto Balsamico	Piacelli	Vinegar "aceto Balsamico Di Modena" 500ml Bottle Piacelli
+9002859060618	POCALRI NUDELN	Piacelli	Nudeln "spaghetti No 3" 500g Beutel Piacelli
 9002859063855	Waffeln Lemon	Feiny Biscuits	Gefüllte Waffeln
 9002859069796	Panettone cioccolato
 9002859071768	Sesam riegel(helena)	Ivanka Delikatessen	Caramel Sesam Riegel Von Ivanka In Der 60g Packung
@@ -5667,7 +5667,7 @@
 9120090282450	honey mustard	Subway
 9120134227355	Orange	Waterdrop
 9004131861326	Erdbeeren In dunkler Schokolade	Fritz Oswald
-9006403022206	Zotter Chocolate Labooko &quot;Pieces of Pure Joy&quot; Chocolate	Zotter Chocolates
+9006403022206	Zotter Chocolate Labooko "Pieces of Pure Joy" Chocolate	Zotter Chocolates
 9009726807383	Spaghetti	Condeli
 9009865002618	Clever Frischkäse	clever
 9100000115337	Spar, Spar Natur*pur	Spar
@@ -9130,7 +9130,7 @@
 9002490248581	Red Bull Sugarfree	Red Bull
 9002490249489	The Red Bull Edition Wassermelone	RedBull
 9002490249991	Red Bull Kaktusfrucht
-9002490252915	Redbull &quot;Blaue Edition&quot;	redbull
+9002490252915	Redbull "Blaue Edition"	redbull
 9002490252922	red edition Wassermelone	red Bull
 9002490252939	White	Red Bull
 9002490252946	purple edition	Red Bull
@@ -9753,10 +9753,10 @@
 9002855000045	Heidenmehl	Niederlmühle
 9002855000090	Weizengries	Niederl
 9002859006418	Pasta Ringli Klein
-9002859010637	Grüner Tee &quot;Japanische Kirschblüte&quot;
-9002859011085	Früchte Tee &quot;Eistee Zitrone&quot;
+9002859010637	Grüner Tee "Japanische Kirschblüte"
+9002859011085	Früchte Tee "Eistee Zitrone"
 9002859019036	Pfirsichhälften, leicht gezuckert	Piacelli
-9002859019043	Pflaumenhälften leicht gezuckert	Piacelli	Kompott &quot;pflaume&quot; In Sirup 560g Glas Piacelli
+9002859019043	Pflaumenhälften leicht gezuckert	Piacelli	Kompott "pflaume" In Sirup 560g Glas Piacelli
 9002859032387	Marshmallows Mix	woogie
 9002859032714	Kaubonbons	woogie
 9002859034749	Milch Schokoriegel	Maitre Truffout
@@ -9769,11 +9769,11 @@
 9002859042409	Rote Kidney Bohnen	Jvanka
 9002859042706	Backen	Piacelli	Tiramisu
 9002859046100	Baby Pfefferoni	Ivanca	Baby-Pfefferonen
-9002859046346	&quot;pomodori Essiccati - Antipasti&quot;	Piacelli
+9002859046346	"pomodori Essiccati - Antipasti"	Piacelli
 9002859046360	Capres
 9002859046469	Johannisbeersirup	Mühlebach	Sirop
 9002859049422	Grinder Pizza Mix 35g Niko	Wiko
-9002859050572	Gnocchi Ottos	Piacelli	Gnocchi &quot;di Patate&quot; Aus Kartoffeln 1kg Blister Piacelli
+9002859050572	Gnocchi Ottos	Piacelli	Gnocchi "di Patate" Aus Kartoffeln 1kg Blister Piacelli
 9002859050596	Tortilla chips Salz	GUNZ
 9002859051753	Sardinen	Don Fernando	Sardines
 9002859051838	Tintenfisch In Amerikanischer Sauce 111g Dose Don Fernando	Don Fernando
@@ -9782,13 +9782,13 @@
 9002859055003	Waffelkugeln mit Cremefüllung	Papagena Fine Bakeries
 9002859056703	Meersalz grob, jodiert
 9002859058196	Bitter yellow aperitivo	piacelli
-9002859059056	Fajitas (18x20cm) 770g Packung Don Fernando		&quot;wraps&quot; Weizenmehl Tortillas (18x20cm) 770g Packung Don Fernando
-9002859060687	biavetta	Piacelli	Nudeln &quot;biavetta&quot; 500g Beutel Piacelli
+9002859059056	Fajitas (18x20cm) 770g Packung Don Fernando		"wraps" Weizenmehl Tortillas (18x20cm) 770g Packung Don Fernando
+9002859060687	biavetta	Piacelli	Nudeln "biavetta" 500g Beutel Piacelli
 9002859061097	Ice Caffè Cappuccino	Gina
 9002859061905	Weißwein groß
 9002859062018	Pino, Grigio, Tre Piano trocken	Vino Italiano
-9002859062599	Nudeln &quot;fidelini Corti No 131&quot; 500g Beutel Piacelli	Piacelli
-9002859063183	Instant Ramen Rind Geschmack	Asia	Instant Nudeln &quot;rind&quot; 60g Beutel Asia Gold
+9002859062599	Nudeln "fidelini Corti No 131" 500g Beutel Piacelli	Piacelli
+9002859063183	Instant Ramen Rind Geschmack	Asia	Instant Nudeln "rind" 60g Beutel Asia Gold
 9002859063411	Kinder Schokotiere	choco
 9002859063497	Caramel Biscuit	Patisserie Matheo	Caramel Biscuits In Der 150g Packung Von Pâtisserie Mathéo
 9002859064173	Picacelli Nudeln	Piacelli	Piacelli Suppennudeln
@@ -9799,7 +9799,7 @@
 9002859066894	Marzipan mit Zartbitterschokolade	Maitre Truffout	Marzipanriegel Mit Zartbitterschokolade 100g Riegel
 9002859068201	Mozartkugeln
 9002859068690	chardonnay
-9002859071072	Tomaten Gehackt	Piacelli Polpa in Pezzetti	Tomaten Gehackt &quot;pezzetoni Di Pomodoro&quot; 400g Dose Piacelli
+9002859071072	Tomaten Gehackt	Piacelli Polpa in Pezzetti	Tomaten Gehackt "pezzetoni Di Pomodoro" 400g Dose Piacelli
 9002859073939	Frizzante Hugo di ginetto
 9002859074899	Haselnuss-nougat-creme Duo 400g Glas Piacelli	Placelli
 9002859078002	popcorn salzig		popcorn salé
@@ -9809,7 +9809,7 @@
 9002859085314	Pralinen cake Edition Erdbeere Käsekuchen	Maitire truffout
 9002859085338	Pralinés Cake Edition	Maître Truffout
 9002859087233	Zitronenkuchen 400g Packung Meister Moulin
-9002859087295	Assorted Pralines &quot	Gunz
+9002859087295	Assorted Pralines "	Gunz
 9002859088056	Salade de thon	Don Fernando
 9002859088414	Ingwer Sirup	Mühlebach
 9002859092954	Weißwein weiß & süß	Haus Rothenberger
@@ -10808,7 +10808,7 @@
 9004145026353	Tee probier mal
 9004145026360	Tee Adventskalender	Sonnentor	Tisana dell’Avvento
 9004145026629	Tee	Sonnentor
-9004145027022	Frosch im Hals	Sonnentor	Sonnentor Tisane &quot;Tout Ira Bien ! Chat Dans La Gorge&quot;
+9004145027022	Frosch im Hals	Sonnentor	Sonnentor Tisane "Tout Ira Bien ! Chat Dans La Gorge"
 9004145027046	Frei von der Leber weg	Sonnentor
 9004145027053	Tee in der Regel wieder gut	Sonnentor
 9004145027107	Wieder gut! Pipifein	Sonnentor
@@ -12256,8 +12256,8 @@
 9006976000182	Vollmilchtopfen	Mattistaler
 9006976000267	Kräuteraufstrich	Mattigtaler
 9006976000793	Kirschenjoghurt	Bauernmarkt
-9006980520485	Zirbe &quot;angesetzt&quot;
-9007008102898	Veganes gewürztes &quot;Hack&quot;	Bio-Zentrale
+9006980520485	Zirbe "angesetzt"
+9007008102898	Veganes gewürztes "Hack"	Bio-Zentrale
 9007011071037	wasser
 9007013491567	Zorr Turbo lighter Gas
 9007014203152	Fleckerl
@@ -12372,7 +12372,7 @@
 9007608001089	nudelei breite Bandnudeln bunt
 9007608001171	Nudeln spirale	Wellness nudelei
 9007608001270	nudelei Spaghetti bunt
-9007608002307	Bandnudeln &quot;merry christmas&quot;	nudelei
+9007608002307	Bandnudeln "merry christmas"	nudelei
 90076107	Bier	Ottakringer
 9007611002011	Frischmilch 4% 1 Liter	Sonnenalm
 9007611004022	Bröseltopfen	Sonnenalm
@@ -12586,7 +12586,7 @@
 9008300000240	Zwettler bier	alkfrei
 9008300000295	Mitzi Zitronensaft G'Spritzt	Zwettler
 9008300000318	Zwickl Naturtrüb	Zwettler
-9008300000462	Bockbier &quot;Roter Granat&quot;	Zwettler
+9008300000462	Bockbier "Roter Granat"	Zwettler
 9008300000554	Frei Alkoholfrei	Zwettler
 9008300000608	Moritz	Zwettler
 9008300002503	Dunkles Bier Black Magic	Zettler Creativ
@@ -19345,7 +19345,7 @@
 9120016352809	Marmelade Dirndl
 9120016372081	Pizza Margherita	Pizza&Baguette
 9120016574492	Yumee Quick cooking noodels	yumee
-9120016574577	Reiswein &quot;Ja Fan&quot;	Aoda
+9120016574577	Reiswein "Ja Fan"	Aoda
 9120016580387	Graf Knoblauchwürstel
 9120016580752	Bratenfett nach Winzer-Art	Graf
 9120016580806	Hausblunzn	Graf
@@ -20743,7 +20743,7 @@
 9120068030014	Silber Pfeil
 9120068030106	Enegiedrink Silber Pfeil
 9120068110112	Bio Rote-Rüben Kokos Curry	Iss mich!
-9120068270038	Mix 2 Sprossen &quot;Die Harmonischen&quot;
+9120068270038	Mix 2 Sprossen "Die Harmonischen"
 9120068270045	Sprossenbeutel MUNGO	PepUpLife
 9120068270069	Radieschen Sprossen
 9120068270526	sprossensamen. mix	Pep up life
@@ -20827,8 +20827,8 @@
 9120070510191	Welser Kochkas Chili	Wiesi‘s Naturküche
 9120070510269	Lasagne	Villa Gusto
 9120070510412	Original Welser Kochkäse
-9120070680542	Grüner Veltliner &quot;Tradition&quot; 2024	Siedler
-9120070681914	Cuvée &quot;Sanda&quot; 2021	Siedler
+9120070680542	Grüner Veltliner "Tradition" 2024	Siedler
+9120070681914	Cuvée "Sanda" 2021	Siedler
 9120070712113	spirelli rossa	trummer mühle
 9120070800193	Olivenöl Mandarine	Caesar & Caesar
 9120070880072	Kürbiskerne geröstet	Samenkönig
@@ -21782,7 +21782,7 @@
 9120112890014	1404 Distilled Gin Tonic Classic Dry	1404
 9120112890021	1404 Distilled Gin Cranberry	1404
 9120113314342	Leuchtener Genuss Fruchtaufstrich
-9120113350012	Mind Refreshing Drink &quot;zitronenmelisse&quot;	Mind
+9120113350012	Mind Refreshing Drink "zitronenmelisse"	Mind
 9120113492149	Sharon Kürbis Chutney	Flotte Lotte
 9120113600018	BRüSLi Cranbary Nuss Zimt	Brüsli
 9120113720181	steirisches Kürbiskernöl	familie wild
@@ -22450,7 +22450,7 @@
 9005300011559	Vícezrnný toastový chléb	Ölz
 9005300803321	Cinnamon Rolls	Ölz
 9005545001674	Spaghetti bolognese	M-Classic
-9006403029502	Zotter Chocolate Mitzi Blue &quot;Rock `N Roses&quot; Chocolate	Zotter Chocolates
+9006403029502	Zotter Chocolate Mitzi Blue "Rock `N Roses" Chocolate	Zotter Chocolates
 9006403039457	Mitzi Blue Cloud Nine	Zotter Chocolates
 9006900224929	ACE	Pfanner
 9007833008556	Lait de brebis	I Love My Sheep
@@ -22768,7 +22768,7 @@
 9002859052040	Green Olives Stuffed With Hot Pepper Paste 350g Tin	Don Fernando
 9002859055560	Cherry drops	Woogie
 9002859061240	Röstzwiebeln	WIKO
-9002859063244	Instant Nudeln &quot;	asia gold
+9002859063244	Instant Nudeln "	asia gold
 9002859066603	Mélange de gâteaux	Pâtisserie Mathéo
 9002859074875	Crème aux noisettes et au nougat	Piacelli
 9002859075100	Snack Spicy Cheese Balls Im 125g Beutel Von Snackline	Snackline
@@ -23398,7 +23398,7 @@
 9002859055553	Fine drops	wogie
 9002859056796	Frizzy cola	Woogie
 9002859063374	Marmorkuchen 400g Packung Meister Moulin	Meister Moulin
-9002859064104	Woogie Mint-bonbons &quot	Woogie
+9002859064104	Woogie Mint-bonbons "	Woogie
 9002859064401	Wiener Kaffee Gemahlen 250g Packung Gina	Gina Originale
 9002859069024	Mini Sandwich	feny biscuits
 9002859069239	Gelée Orangen-Zitronen	Sir Charles
@@ -23707,8 +23707,8 @@
 9002600281484	Kokosmilch Light Shan'shi	Shan‘shi
 9002682103414	Tomaten Ketchup Hot	Delikatessa
 9002859019029	Cerises dénoyautées	Piacelli
-9002859042621	Tomaten Geschält &quot;pomodori Pelati&quot; 400g Dose Piacelli	Piacelli
-9002859043062	Glace &quot;aceto Balsamico Di Modena&quot;	Piacelli
+9002859042621	Tomaten Geschält "pomodori Pelati" 400g Dose Piacelli	Piacelli
+9002859043062	Glace "aceto Balsamico Di Modena"	Piacelli
 9002859049354	Onion Rings, Zwiebel	Gunz
 9002859052088	Grüne Oliven - Entsteint 350g Dose Don Fernando	Don Fernando
 9002859052101	Green Olives	Don Fernando
@@ -23716,7 +23716,7 @@
 9002859063770	Cracker Mit Sesam 250g Packung Stiratini	Stiratini
 9002859066054	Belgian praline	gunz
 9002859066474	boules cocos	papagena
-9002859080364	Bruschetta &quot;knoblauch&quot; 240g Packung Stiratini	Stiratini
+9002859080364	Bruschetta "knoblauch" 240g Packung Stiratini	Stiratini
 9002859080395	Schoko lebkuchen	Only
 9002859094354	Onion Rings	Snackline
 9002859094415	Torrone nougat blanc	Sir Charles
@@ -23894,7 +23894,7 @@
 9002490241407	Energy Drink	Red Bull
 9002490250164	Red Bull Green	Red Bull
 9002490264222	Redbull Summer Edition	Red Bull
-9002859038747	Maître truffout &quot	MAÎTRE TRUFFOUT TRUFFES
+9002859038747	Maître truffout "	MAÎTRE TRUFFOUT TRUFFES
 9002859055614	Bonbons aux fruits des bois	Woogie
 9002859062131	mehter truffout	Maitre truffout
 9002975726481	Starmix	Haribo
@@ -24187,7 +24187,7 @@
 9002233061927	Hühnerschnitzel	W. Blasko Convenience Fertiggerichte GmbH
 9002233064126	Marzipan Rohmasse	Billa
 9002490230173	Red bull x6	Red Bull
-9002859042942	Blätterteiggebäck &quot;la Rosa&quot; 225g Blister Piacelli	Piacelli
+9002859042942	Blätterteiggebäck "la Rosa" 225g Blister Piacelli	Piacelli
 9002859051302	Scharfe Chili Sauce In Der 700 Ml Flasche Von Asia Gold	ASIA GOLD
 9002859057236	Chicolate seashells	Maître Truffout
 9002859074455	Zuccherati	Fine Biscuits
@@ -24285,8 +24285,8 @@
 9002859039324	Fine Biscuits, Kirsche	spezialitaten
 9002859044694	Chocolate mints	Maitre Truffout
 9002859045820	Leckeres Spritzgebäck Mit Kakao Im 200g Blister Fine Biscuits	Fine Biscuits
-9002859057618	Gebäck &quot;amarettini&quot; 200g Beutel Piacelli	Piacelli
-9002859064067	Knuspriger &quot;wafer Mix&quot; Von Feiny Biscuits Im 400g Beutel
+9002859057618	Gebäck "amarettini" 200g Beutel Piacelli	Piacelli
+9002859064067	Knuspriger "wafer Mix" Von Feiny Biscuits Im 400g Beutel
 9002859067532	de Mantequilla PATISSERIE MATHEO BUTTER COOKIES pr	Påtisserie Mathéo
 9002859080333	Bruschetta Tomate	Stiratini
 9002859085031	Premium chocolate	Maitre Truffout
@@ -24565,7 +24565,7 @@
 9002355009531	confetura di fragole
 9002859029523	Petits gâteaux secs
 9002859040337	Mais Rings Mit Feinem Pizza-geschmack Im 125g Beutel Von Snackline	Snackline
-9002859042584	Choc\&#039;n rice	Gunz
+9002859042584	Choc\'n rice	Gunz
 9002859043789	cannelloni 250g Pack Piacelli	Piacelli
 9002859045301	Croissant chocolate .
 9002859055591	Zitronen BonBons	Woogie
@@ -24764,7 +24764,7 @@
 9002100033750	Entremets Au Café Docello	Nestlé
 9002233026131	Tiramisu	Billa
 9002490273217	Red Bull	Red Bull
-9002859047565	&quot
+9002859047565	"
 9002859061752	Frites ketchup	Snackline
 9002859119477	Mint liquorice
 9002859121913	Pane Croccante Zwiebel	Stiratini
@@ -24898,7 +24898,7 @@
 9002859045431	Zitronenlimonade XXL Mit Süßungsmitteln 3001ML Pet Flasche
 9002859050305	Chocolats de Noël
 9002859073199	Mignon Hazelnut
-9002859085277	Pralinen &quot;Cake Edition&quot; Zartbitterschokolade Maître Truffout
+9002859085277	Pralinen "Cake Edition" Zartbitterschokolade Maître Truffout
 9002859110290	Wini -rolls milk
 9002859110733	choco-chip cookies
 9002859110993	Ice caffè

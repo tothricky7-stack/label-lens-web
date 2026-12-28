@@ -76,7 +76,7 @@
 5449000000286	Coca Cola	Coca-Cola	Original Taste
 5997148703601	KAKADÁLY QUINOA-VAL	Abonett	CRACKERBREAD WITH QUINOA
 5998828512506	Szentkirályi Cseppség	Szentkirályi
-4056489254157	Био овесени ядки	Crownfield	bio organic oat flakes
+4056489254157	bio organic oat flakes	Crownfield	Био овесени ядки
 40084701	Kinder Schokolade-ból	Ferrero	Kinder-Schokolade
 20859664	Puffasztott kukorica chia maggal és oregánóval	Sondey	Corn Waffles Chia & Oregano
 4056489195917	Fine Oat Flakes	Crownfield	Oat Flakes Fine
@@ -180,7 +180,7 @@
 5998216704803	Vegajo Vegaföl	Fino
 5998400305151	Muzli	Cerbona
 5998824744192	Apenta bodza	Apenta
-5999033885638	5999033885638	SPAR	Görög Stílusú Joghurt
+5999033885638	Görög Stílusú Joghurt	SPAR
 5999033887274	Szezámmagkrémes csicseriborsókrém	Spar	Hummus Sesame, Szezámkrémes csicseriborsókrém szezámmaggal
 5999545592277	Zafír ásványvíz	Zafír
 5999880160988	Kovászos Wellness kenyér	JÓKENYÉR	WELLNESS KENYÉR
@@ -190,7 +190,7 @@
 80177609	Kedves csokoládé	Kinder	Schokolade
 20358457	Ropogós müzli eperrel	Crownfield	CRUNCHY STRAWBERRY MÜSLI
 5449000236623	Fuze Tea Peach Hibiscus	FuzeTea
-7622300134532	Милка тофифи с лешници	Milka	Caramel et Noisettes
+7622300134532	Caramel et Noisettes	Milka	Милка тофифи с лешници
 7622210103253	PHILADELPHIA FÉNY	Mondelez Schweiz GmbH	PHILADELPHIA LIGHT
 20628130	Fiocchi di latte	Milbona	free from lactose cottage cheese
 20364618	Alaska Pollock Filé Adagok	Lidl	Filetti Di Merluzzo D, Fisch
@@ -578,7 +578,7 @@
 5997684510305	Parasztkolbászos kockasajt	Medve
 5997684536299	Medve Natúr	Medve
 5997690702053	kakaóporos, tejcsokoládés mandula	Nobilis Zrt.
-5997805520114	&quot;nagypapa&quot; fokhagymakrém	Noszlopi
+5997805520114	"nagypapa" fokhagymakrém	Noszlopi
 5997880506584	Eritrit és stevia	trendavit	eritrit & stevia
 5997971305430	Fonott kalács	Aranycipó
 5997975350108	Lencse	Paco
@@ -825,7 +825,7 @@
 8009004800496	Bio müzlis keksz	Alce Nero	Frollini con muesli
 80135944	Pocket Coffee	Ferreri
 4056489009214	Tortellini – füstölt sonkás	Chef Select	Premium Tortellini Prosciuttto Crudo
-7622300026752	ميلكا شكولاته ظيزيرت ١٠٠ جرام	Milka	Dessert au Chocolat
+7622300026752	Dessert au Chocolat	Milka	ميلكا شكولاته ظيزيرت ١٠٠ جرام
 7622300735838	Tej csokoládé bár	Cadbury	Dairy milk chocolate bar
 3083680002875	Morzsolt csemegekukorica 340 g	Bonduelle	Sweet Corn 270g
 20039486	Savanyú uborka, negyedelt	Freshona	Gurkensticks
@@ -897,7 +897,7 @@
 4009900484695	Gum	Wrigley's Orbit	Orbit Spearmint XXL Sugarfree Chewing Gum 58 G (42 Pieces)
 4056489332848	Tofu Toscana	Vemondo
 4061462232213	Aszalt füge	Happy Harvest	Getrocknete Soft-Feigen
-4099200255477	Bio Creme mit &quot;Aceto Balsamico di Modena I.G.P.&quot; Classic	Aldi Bio	Creme mit Glassa con &quot;Aceto Balsamico di Modena I.G.P.&quot;
+4099200255477	Bio Creme mit "Aceto Balsamico di Modena I.G.P." Classic	Aldi Bio	Creme mit Glassa con "Aceto Balsamico di Modena I.G.P."
 20220211	Macaroni	Baresa (Lidl)	snabb macaroni
 3850104050565	Ajvár, csípős	Podravka	Ajvar scharf
 5411188120988	Főzés rizs	alpro	Alpro Reis‐Kochcrème Cuisine, 250 ml
@@ -1131,7 +1131,6 @@
 5997991300347	Mikulás szelet
 5998001654375	Kézműves Kolbász	Gyulai
 5998001662790	Gyulai Kolbász	Gyulai
-5998001686352	5998001686352
 5998001691080	Szarvas szalámi - csemege	Gyulai
 5998002016783	Bécsi virsli	KOMETA
 5998002020315	Bécsi virsli	Kométa
@@ -1412,7 +1411,7 @@
 5998334500257	Füstölt ízű tofu	Toffini
 5998501325027	Kristálycukor	Koronás cukor
 5998200567902	S-Fruittissimo málna	S-Fruittissimo
-5998710960545	Нескуик	Nestlé	Nesquik
+5998710960545	Nesquik	Nestlé	Нескуик
 5998815123760	Vita Tigris - Piros Gyümölcs-mix	Sió
 5998985596401	Szamócás desszertöntet	Aro	Strawberry dessert topping
 5999076228379	Vegan Protein Vanilla Cookie Flavoured; Ízesített növényi fehérje italpor quinoával, goji 	BiotechUSA	Vegan Protein Vanilla Cookie Flavoured
@@ -2001,7 +2000,7 @@
 5993330001173	Cappy ICE Fruit Multivtamin	Coca Cola
 5993330001180	Cappy ICE Fruit Alma-körte
 5993330003016	Körte	Cappy
-59939665	„Kojak” nyalóka	Sweet-Food	&quot;Kojak&quot; lollipop
+59939665	„Kojak” nyalóka	Sweet-Food	"Kojak" lollipop
 5994012300201	MemoLife Max	Pharmax
 59940302	Adam Balog
 59946625	Smarties Drazséval Töltött Csokitojás	Nestlé
@@ -2835,7 +2834,7 @@
 5998760904803	Origo narancs	Origo
 5998760906265	Kékforrás alma-mangó ízesítésű víz	Kékforrás
 5998794308035	Kalcium	Naturland
-5998795311522	5998795311522	Pantastico	Pantastico pane Bauletto grand duro
+5998795311522	Pantastico pane Bauletto grand duro	Pantastico
 5998795311614	hamburger buns	pantastico	Classic Hamburger Buns
 5998795355946	Koszorúkalács	pantastico!
 5998795355953	Sós kalács	Aldi
@@ -3202,7 +3201,7 @@
 5999086467966	Csemegeuborka 3-6 cm	Auchan
 5999086468208	Teljes Kiőrlésű Kenyér	Auchan
 5999086470744	Paprikás Nemespenészes Szalámi	Auchan
-5999090106776	Friss pulyka darálthús pulyka alsócombfiléből	Tesco	Pulyka, alsócombfilé, darálthús (zsír&lt;7%)
+5999090106776	Friss pulyka darálthús pulyka alsócombfiléből	Tesco	Pulyka, alsócombfilé, darálthús (zsír<7%)
 5999090110315	Lassan Főzött, Fűszeres, Tépett Sertéshús Csont Nélkül, Mézes BBQ Ízű Szósszal	Tesco
 5999090128259	Klasszikus Marhahúspogácsa	Grill Master - Tesco
 5999091300722	Ropi
@@ -3310,7 +3309,7 @@
 5999139406294	Laktózmentes Vaj	Spar Free From
 5999139406430	Tojássaláta védőgázas csomagolásban – majonézes saláta aprított főtt tojással	Spar
 5999139406515	Olívabogyó	SPAR
-5999139406737	Jázmin Rizs &quot;A&quot; Minőségű	SPAR
+5999139406737	Jázmin Rizs "A" Minőségű	SPAR
 5999139406805	Trappista Sajt	Spar Free From	sajt
 5999139406867	Magyaros Csirkemell Saláta	Spar
 5999139407185	Tonhalas Háromszög Szendvics	SPAR enjoy
@@ -3395,7 +3394,7 @@
 5999549413721	Disznótoros Kóstoló	Friss
 5999549413738	Sült Kolbász	Lidl
 5999550100016	Főzz hejnelkuli szelíd gesztenye
-5999550507693	Darált Sertéshús &gt;10%zsír	Tesco
+5999550507693	Darált Sertéshús >10%zsír	Tesco
 5999550507709	Darált Marhahús	Tesco	Darált Marhahús 20%
 5999550786395	Dolce Vita Csirkemellfilé	Master Good
 5999551073395	medistus
@@ -3574,7 +3573,6 @@
 5999860866497	Zilda Meggyes joghurt
 5999860866503	Zila Sült almás joghurt
 5999860929185	Málna - Lime Szorbé	ANJUNA
-5999861070022	5999861070022
 5999861070060	3in1 Csokoládés Málna	Cafe frei	Csokoládés málna ízesítésű kávéspecialitás
 5999861070299	Toffee Praliné Latte	Café Frei
 5999861418008	Sajtos Rudacska	Bernáth
@@ -3731,7 +3729,7 @@
 5999886475079	Basmati Rice	Riso Lorenzo	Basmati Rizs
 5999886475383	“A” Minőségű Rizs	Riso Lorenzo
 5999886475840	Pörkölt Hajdina	Cereale Lorenzo
-5999886476427	Szatmári szilvalekvár	Csattos	Švestková povodla &quot;Szatmári&quot;
+5999886476427	Szatmári szilvalekvár	Csattos	Švestková povodla "Szatmári"
 5999886692711	Klasszikus Gyümölcsleves	Convifood
 5999886759421	Sós karamell ízű datolyaszelet	Ecofamily
 5999886783211	Libazsír	Grand Fett
@@ -4506,7 +4504,6 @@
 5998403700137	Kukorica és öröm		corn & joy
 5998479301764	Zsetonok		Chips
 5998202964020	Nádudvarii pistás kenőmás		Nádudvari erős pistás kenőmájas
-5999571055012	5999571055012
 5997100003886	Pickwick zöld tea mangó & jázmin 20 db	Pickwick	Pickwick Green Tea Mango & Jasmine 20 Stuks
 5999561570495	RÁGÓTABLETTA VÁLOGATOTT	idk	RÁGÓTABLETTA
 5999886193430	Fehér kenyér-gyichuzsin		Gluténmentes fehér kenyér
@@ -5790,7 +5787,7 @@
 5997523314972	Miso Zöldség Csésze Tészta Ramen Stílus	Nissin	Miso Vegetable Cup Noodles Ramen Style
 5997523315399	Csésze tészta	Nissin	Cup noodles
 5997523315498	Cup tészta Veggie Miso		Cup noodles Veggie Miso
-5997523315573	'Prodhead'&gt;soba Cup Curry	Nissin
+5997523315573	'Prodhead'>soba Cup Curry	Nissin
 5997523315597	Nissin Soba Cup tészta Thai	Nissin	Nissin Soba Cup Noodle Thai
 5997523315696	Stove thalï	Nissin	Soba thaï
 5997523315719	Soba Sukiyaki marhahús	Nissin	Soba Sukiyaki Beef
@@ -5805,13 +5802,13 @@
 5997523317294	Veggie Miso japán leves		Veggie Miso soupe a la japonaise
 5997523319335	Azonnali tészta	Nissin	Nouilles instantanées
 5997523324322	Soba Wok stílus Teriyaki	Nissin	Soba Wok Style Teriyaki
-5997523324346	Nissin Soba táska curry, 9er csomag &#40;9 x 108 G&#41	Nissin	Nissin Soba Bag Curry, 9er Pack &#40;9 x 108 G&#41
+5997523324346	Nissin Soba táska curry, 9er csomag (9 x 108 G)	Nissin	Nissin Soba Bag Curry, 9er Pack (9 x 108 G)
 5997523324414	Nissin Soba Wok Stílus Hot & Fűszer	Nissin	Nissin Soba Wok Style Hot & Spicy
 5997523328177	Ázsiai ebéd	Nissin	Asian Lunch
 5997523328238	Teriyaki ízesített tészta	Soba	Teriyaki flavored noodles
 5997523328252	Thai Curry Soba Wok stílus	Nissin	Thai Curry Soba Wok-Style
 5997523329075	Soba curry	Nissin
-5997523329099	'Prodhead'&gt;soba Thai táska	Nissin	'Prodhead'&gt;soba Thai Bag
+5997523329099	'Prodhead'>soba Thai táska	Nissin	'Prodhead'>soba Thai Bag
 5997523329112	Yakitori csirke	Nissin	Yakitori Chicken
 5997523335175	Garnéla leves	Nissin	Soupe crevette
 5997523335199	Azonnali Ramen A Kimchi-ben	Nissin	Ramen Instantané Au Kimchi
@@ -6192,7 +6189,7 @@
 5998038316826	Zab rudi
 5998038316888	Zabrudi	Cornexi
 5998038317007	Zabrudi
-5998038317304	CORNEXI CHOC ZAB ROLL W- CO 30G &quot;IMP*		CORNEXI CHOC OAT ROLL W- CO 30G &quot;IMP*
+5998038317304	CORNEXI CHOC ZAB ROLL W- CO 30G "IMP*		CORNEXI CHOC OAT ROLL W- CO 30G "IMP*
 5998038317335	CORNEXI SLT CRML OATY ROLL 30G
 5998038317366	Oaty Roll málna imp		Oaty Roll Raspberry imp
 5998038317397	Zabrudi gyerekek epres kougármentes kibontás	Cornexi	Zabrudi kids epres joghurtos bevonattal
@@ -6567,7 +6564,6 @@
 5998207909736	جبن مثلثات جبنه فونك	مول كركوك 1	جبن مثلثات جبنه مطبوخه فونك
 5998207909743	فونك جبن غم غم غم 180		فونك جبن قابل للدهن 180 غم
 5998207909767	Feldolgozott Spereadable sajt	Vonk	Processed Spreadable cheese
-5998207909774	59988207909774		5998207909774
 5998207909958	پ (rely) ₹/ordeb		پەنیری ڤۆنک 200 غم
 5998207910053	هاجدو
 5998207910480	جبن فونك مربعات صغير	Vonk
@@ -6592,7 +6588,6 @@
 5998207917526	جبنة فونك مربعات
 5998207917816	Burger sajt szeletek	Vonk	Burger cheese slices
 5998207918073	هاجو
-5998207918097	5998207918097
 5998207919162	Labnita
 5998207919179	Grillsajt, Burger	Hajdú
 5998207919452	Edelrad sajt	Hajdú	Edelrad Cheese
@@ -6618,7 +6613,6 @@
 5998207928720	جبنة الخمس بقرات 500		جبنة الخمس بقرات 500غ
 5998207930181	Alrahma krémsajt	al rahma	alrahma cream cheese
 5998207931096	Burger szeletek ost		Burger slices ost
-5998207932017	5998207932017
 5998207932031	لبنە الرحمە	alrahma
 5998207933311	Knuuz
 5998207934356	Kashkawan
@@ -6641,7 +6635,6 @@
 5998207939658	الرحمە نابلوس
 5998207939863	Félkemény Sajtkorong	Buda
 5998207939931	Grillezés		Grillsajt
-5998207940074	5998207940074
 5998207940654	Spreadable krémes sajt	Al Safwa	Spreadable creamy cheese
 5998207940890	الكنوز جبنة مطبوخة		الكنوز جبنة شيدر مطبوخة
 5998207941163	Duplaban cheddar		doubleban cheddar
@@ -6766,7 +6759,7 @@
 5998304250250	Uborka földgömb nagy és kis sima skó	Globus	огурцы глобус большие и маленькие смотка смотка
 5998304255521	Letscho -t	Globius	Letscho
 5998304295404	Bébiráb	Globus	Bébirépa
-5998304295824	Saldieji Kukurūzai - Szálláshelyek	Steamed	Saldieji Kokorūzai &quot;Globus&quot;
+5998304295824	Saldieji Kukurūzai - Szálláshelyek	Steamed	Saldieji Kokorūzai "Globus"
 5998304295923	Párolt Saldieji Kukurūzai	Globus	Steamed Saldieji Kukurūzai
 5998304296470	Lencse		Lentilles
 5998304296647	Kukorica	Globus	Corn
@@ -7629,7 +7622,7 @@
 5999076206827	Zab dió	BiotechUSA	Oat nuts
 5999076209248	Bcaa Shot - Zero Carb Biotech - értékelés	BiotechUSA	Bcaa Shot - Zero Carb Biotech
 5999076209330	2 X Tribooster - 120 tabletta (Biotech USA)	BiotechUSA	2 X Tribooster - 120 Tabletten (Biotech USA)
-5999076209576	Biotech Usa Hyper Mass 5000 - 1170G &quot;Csokoládé íz Only&quot;	BiotechUSA	Biotech Usa Hyper Mass 5000 - 1170G &quot;Chocolate Flavour Only&quot;
+5999076209576	Biotech Usa Hyper Mass 5000 - 1170G "Csokoládé íz Only"	BiotechUSA	Biotech Usa Hyper Mass 5000 - 1170G "Chocolate Flavour Only"
 5999076209613	BCAA + B6 - 340 Tablet (Biotech USA)	Biotech usa	BCAA + B6 - 340 Tablets (Biotech USA)
 5999076209705	ESSENTIAL AMINO	BiotechUSA	AMINO ESSENTIELS
 5999076209934	Ultra veszteség		Ultra loss
@@ -7846,7 +7839,6 @@
 5999076223190	Izomtömeg	BiotechUSA	Muscle mass
 5999076223220	AZ IZOMTÖMEG	BiotechUSA	MUSCLE MASS
 5999076223237	Izomtömeg	BiotechUSA	Muscle Mass
-5999076223244	5999076311040	BiotechUsa
 5999076223251	Fehérje keverék	BiotechUSA	Muscle Mass
 5999076223329	100% -ban tiszta, miért ízesítetlen fehérje	BiotechUSA	100% Pure Whey Nature
 5999076223343	Bcaa nulla	BiotechUSA	Bcaa zero
@@ -8144,7 +8136,7 @@
 5999076238064	Whey	Biotech USA
 5999076238071	100% tiszta tejsavó	BioTechUSA	Pure whey
 5999076238095	100% tiszta tejsavó	Bio Tech Usa	100% pure whey
-5999076238101	&quot;100% Pure Whey&quot; Biológiailag aktív élelmiszer-adalékanyag	BioTechUSA	&quot;100% Pure Whey&quot; Биологически активная добавка к пище
+5999076238101	"100% Pure Whey" Biológiailag aktív élelmiszer-adalékanyag	BioTechUSA	"100% Pure Whey" Биологически активная добавка к пище
 5999076238118	100% tiszta tejsavó	BioTechUSA	100%pure whey
 5999076238125	Whey (Tej Rizs Ízesített)	BioTechUSA	Whey (Milk Rice Flavoured)
 5999076238132	100% tiszta tejsavó	BioTechUSA	100%PURE WHEY*
@@ -8621,7 +8613,7 @@
 5999086514981	Magvas cipo
 5999090110278	Sertés-marha darálhús	TESCO	Sertés-marha darálthús
 5999090110766	Tokaj furmint
-5999090300105	Friss őrölt marha &lt;20%	Húsfarm	Fresh ground beef &lt;20%
+5999090300105	Friss őrölt marha <20%	Húsfarm	Fresh ground beef <20%
 5999090300228	Friss Marhahús Marha Hamburger Pogácsa
 5999091306236	Jeleuri fără zahăr
 5999091306465	Pisztácásis étcsoki		Pisztáciás étcsoki
@@ -9931,8 +9923,6 @@
 5999571050505	Jég tea eper ízesített jeges tea	XIXO	Xixo Ice Tea Jahoda
 5999571050659	Hell Zero piros ribizli grapefruit	hell	hell zero red currant grapefruit
 5999571051120	Energia ital	HELL	Energy Drink
-5999571051250	5999571051250
-5999571051274	5999571051274
 5999571051311	Jég kávé latte	Hell Beverages	Ice Coffee Latte
 5999571051328	Jég kávé karcsú vanília	Ice Coffee	Ice coffee slim vanilla
 5999571051335	JÉG KÁVÉ CAPPUCCINO		ICE COFFE CAPPUCCINO
@@ -11140,7 +11130,7 @@
 20154400	Hengeres Chips	Snack Day	Paprika Stapelchips
 20215248	Sertéssonka paprikás szegéllyel	Dulano
 20302313	Kid	Freshona	kidney bonen en mais in tomaten saus
-20499822	Tortellone with Ricotta, &quot;Gorgonzola PDO&quot; & Walnuts	Italiamo	Tortelloni ricotta et noix
+20499822	Tortellone with Ricotta, "Gorgonzola PDO" & Walnuts	Italiamo	Tortelloni ricotta et noix
 20586591	Tejföl 12%	Pilos
 20933937	Ínyenc Mix	Alesto	Mélange de fruits secs et pétales chocolat
 20948825	Bio babakeksz	Lupilu
@@ -11225,8 +11215,8 @@
 4056489184089	Sertésrudacska sertéscombból (füstölt)	Pikok Pure
 4056489318293	Kockázott Bacon	Dulano	Bacon en tiras ahumado 2x125 g
 4058172217432	Reis Drink Natur	DmBio
-4061461427023	Grill lazac &quot;Korzika&quot;, olajos-mustáros	Almare
-4099200011417	Grill lazac „Korzika”	BBQ	Grill-Lachs &quot;Korsika&quot;
+4061461427023	Grill lazac "Korzika", olajos-mustáros	Almare
+4099200011417	Grill lazac „Korzika”	BBQ	Grill-Lachs "Korsika"
 4099200015279	Előfőzött, előgőzölt barnarizs főzőtasakban	Happy Harvest
 4099200040721	Csemege sonka, natúr	Aldi
 4099200044118	Prémium sertés combsonka	Ponnath
@@ -11603,7 +11593,7 @@
 4056489306078	Tomato Ketchup	Kania
 4056489664543	Folyékony édesítőszer	LIDL	Edulcorante de mesa a base de ciclamatos y sacarinas
 4056489774747	Juharszirup	MCENNEDY	Maple Syrup
-4056489936428	Friss sertés darálthús &lt;20℅ zsír	Lidl
+4056489936428	Friss sertés darálthús <20℅ zsír	Lidl
 4099200017150	Paprika ízű burgonyasnack	Snack Fun	Staps Paprika
 4099200034966	Müzli, gyümölcsös	Happy Harvest	Vollkorn Müesli
 4099200075617	Pizza & Pomodoro - Classico	Cucina Nobile	Pizza & Pomodoro – Classico
@@ -11627,7 +11617,7 @@
 4058172307584	Soja creme cuisine	DmBio	Soja Creme
 4062300313149	hipp alma	hipp
 40895505	Colombian Supremo őrölt kávé	Bellarom
-4099200011431	Grill lazac &quot;borsos&quot;	BBQ
+4099200011431	Grill lazac "borsos"	BBQ
 4099200011479	Makrélafilé bőr és szálka nélkül, paradicsomszószban, főtt	Almare Seafood	Makrelenfilets in Tomatensauce ohne Haut und Gräten
 4099200013343	Basmati rizs	Happy Harvest	Basmati Reis
 4099200182902	Crunchy Granola Bites Heidelbeere	Finest Bakery
@@ -11913,7 +11903,7 @@
 4335619030350	Frozen Smoothie Stick	Vemondo
 5010338202118	Tojásos tészta, 6 fészek	AB foods	makaron pszenny jajeczny
 5900020027696	Nestle musli cherry	Nestlé	Neste. musli CHERRY ARE OATS
-5906827016611	&quot;CRISPY&quot; - napraforgómagos, szezámmagos, lenmagos tönkölybúza lapkenyér	Melvit
+5906827016611	"CRISPY" - napraforgómagos, szezámmagos, lenmagos tönkölybúza lapkenyér	Melvit
 8586010382685	UHT Tej 1,5% Mlieko Mléko Tej Lapte
 9001736201892	Nuss Strudel	Thurner
 9008700108393	Happy Day	rauch	Happy Day Pink Grapefruit
@@ -12063,7 +12053,7 @@
 4250262708077	Puszta Salat	Spreewald Feldmann	Puszta-Salat
 4335619100602	Saltes Caramel Fudge	Belbake	Salted Caramel Fudge
 4335619135413	Teriyaki Kit	Kania	Teriyaki Chicken Soße
-4337256575652	4337256575652	San fabio	Mozzarella By San Fabio
+4337256575652	Mozzarella By San Fabio	San fabio
 5051007106023	Grana Padano	Tesco
 5900396034229	Almás fahéjas tea	Loyd
 5901069005522	Pirat hering olajban	Pirat	Hering olajban
@@ -12485,7 +12475,7 @@
 4002624008741	Mandel Gehobelt
 4003490079484	Kaffeeglück kávétejszín	Hochwald
 4006067084188	DAVIDOFF RICH AROMA
-4006446008132	&quot;ARANYNAL&quot; TELI BŐRÖND MINŐSÉGI TEJCSOKOLÁDÉ	Heidel
+4006446008132	"ARANYNAL" TELI BŐRÖND MINŐSÉGI TEJCSOKOLÁDÉ	Heidel
 4006714001483	Licor Mojito	Lidl
 4007872101008	ecsetkészlet 210100	Emil Lux GmbH & Xo. KG
 4007875811799	Füldugó SNR=29,6dB S-L méretű 10db 581179 EN 352-2:2002	Emil-Lux GmbH
@@ -13027,7 +13017,6 @@
 5000112682465	Őszibarack Rózsa	Fuze Tea
 5000112683141	Vegyes gyümölcsnektár trópusi ízzel	Cappy
 5000112683431	cappy Ice fruit mango 1,5l
-5000112694246	5000112694246
 5000112696011	cappy limonade sargabarack
 5000112696806	cappy 0,5l citrus
 5000112704129	fanta zero citrom 0,33l
@@ -13685,7 +13674,6 @@
 9044400808102	Pez szőlőcukorka	Pez
 90456039	Red Bull Sugarfree	Red Bull
 9066001871903	Bergbaron Scheiben	Schärdinger
-9066001881803	9066001881803
 9067469475993	Low Sugar Protein Bar Strawberry & Yoghurt Flavour	MultiNorm
 9100000020952	Sadni napitek	Spar
 9100000046242	Bergkäse – zsíros kemény oasztrák sajt silómentes tejből	S-Budget	Bergkäse
@@ -13999,7 +13987,7 @@
 7622210248671	Mmmax choco zselé	Milka	Mmmax choco jelly
 8000500350768	Gyerekek meglepődnek	Kinder	Kinder Überraschung
 8001300800675	savoiardi	DESPAR
-80895237	Нутела	Ferrero	Nutella
+80895237	Nutella	Ferrero	Нутела
 8428532230078	Mandula ital Kalcium	Ecomil	Boisson Amande Calcium
 8588002356506	Tatratea 62% -os	Karloff	Tatratea 62%
 8594199375251	Avokádó olaj spray	Vilgain	Avocado oil spray
@@ -14361,7 +14349,6 @@
 7999833877800	Spar
 8606017432777	Macho bela cokolada	Frikom
 0648436310425	Zöld tea tészta	paldo	Green Tea Noodle
-0853244003029	0853244003029
 20247874	Grüne Spitzpaprika		Gelbe Spitzpaprika
 4823036503392	Füstölt moszkvai kolbász		ковбаса сирокопчена московська
 4820069930454	Kék jód		Синий йод

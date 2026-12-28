@@ -928,7 +928,7 @@
 4061462529290	Tomatenmark	Bio
 4065019005558	Protein Joghurt Peach-Orange	Aldi
 4066447717945	Rote Linsen	dmBio
-4067796195385	Schokolade, &quot;Sierra Leone&quot; Feine Bitter	dmBio
+4067796195385	Schokolade, "Sierra Leone" Feine Bitter	dmBio
 4070308029214	Falafel Balls	REWE Bio
 4071800001012	Harry Brot Vital + Fit	Harry
 4088600506340	Colossal olives	Aldi
@@ -1238,7 +1238,7 @@
 4061458024839	Rinderhackfleisch	Bio
 4061458027397	Graved Lachs	Aldi
 4061458038584	Crème fraîche, 30 % Fett	Milsani
-4061458044622	Hofburger Schmelzscheiben &quot;Allgäuer Art&quot;	Hofburger
+4061458044622	Hofburger Schmelzscheiben "Allgäuer Art"	Hofburger
 4061458046725	Käsesnack in Würfeln - Maasdamer & Butterkäse	Hofburger
 4061458047159	Ziegenkäse in Scheiben - Bockshornklee	Meine Käsetheke
 4061458193948	Bio-Fruchtjoghurt Heidelbeer-Holunderbeere	Aldi
@@ -2581,7 +2581,7 @@
 4056489418580	Knuspermüsli Triple Choc	Crownfield
 4056489424475	Saure Sahne	Milbona
 4056489483489	Vegane Tortelloni Fleischalternative	Vemondo	Vegan tortelloni with meat alternative filling
-4056489498018	Hähnchen-Käse-Ecken &quot;Nacho Style&quot;	El Tequito
+4056489498018	Hähnchen-Käse-Ecken "Nacho Style"	El Tequito
 4056489579106	Currywurst Original Curry Bockwurst/Bratwurst	Chef select
 4056489579113	Original Curry Bratwurst	Chef Select
 4056489618331	Salami Soppressate	Dulano
@@ -3041,7 +3041,7 @@
 4006789312569	Edamer mild und zart	Tilbury
 4006868630614	Kochkäse	Bönsel
 4006888000565	Joghurt mild	Dobler Milchbauernhof
-4006922001008	Heringsfilets in Tomaten-Creme &quot;heimische Gartenkräuter&quot;	Hawesta
+4006922001008	Heringsfilets in Tomaten-Creme "heimische Gartenkräuter"	Hawesta
 4006922001503	Heringsfilets - Paprika-Creme	Hawesta
 4006922003002	Bratheringe in Marinade nach Hausfrauenart	Hawesta
 4006922007178	Thunfisch in Olivenöl	Hawesta
@@ -3200,7 +3200,7 @@
 4014500509372	Joghurt Dessert	Mertinger Milchhof
 4014500518688	Sahne Joghurt mild	Zott
 4014522180306	Euka-Menthol Bonbons	Biodeta
-4014829927123	Echt &lt;Hällisches Salzfleisch	Schwäbisch Hall
+4014829927123	Echt <Hällisches Salzfleisch	Schwäbisch Hall
 4014829927536	Dosenwurst Schinkenwurst	Bäuerliche Erzeugergemeinschaft Schwäbisch Hall
 4014857212536	Farmer Kochschinken	Bösinger
 4014972150218	Bratwurst im Naturdarm	Kinnius
@@ -4155,7 +4155,7 @@
 4751007738088	Geräucherte Sprotten	Dovgan
 4901002075415	Golden Curry Mild	S&B
 4901002106553	Original Wasabi Sauce	S&B	Sauce wasabi
-4901335003963	Chips &quot;Sweet & Sour pickled Plum&quot;	Koikeya	Chips à la prune marinée aigre-douce
+4901335003963	Chips "Sweet & Sour pickled Plum"	Koikeya	Chips à la prune marinée aigre-douce
 4901335006070	Potechi Wasabi Nori	Koike-ya	Original Premium Japanese Potato Chips Wasabi Nori
 4902713131544	Instant Miso Suppe Tofu	Marukome
 49818888	4 Dinkel Steinofenbrötchen zum Aufbacken	Premieur
@@ -4378,7 +4378,7 @@
 4006451006369	Makrelenfilet geräuchert	Krone
 4006495562050	Pikanter Alaska-Seelachssalat	coop Feine Lebensmittel
 4006624070708	Putenstreifen Pfanne mit Gnocchi & knackigem Gemüse in cremiger Joghurt-Sosse	Apetito
-4006624070715	Geschnetzeltes &quot;Züricher Art&quot;	Apetito
+4006624070715	Geschnetzeltes "Züricher Art"	Apetito
 4006639026509	Hähnchenbrust - Jalapeño	Stockmeyer
 4006639061609	Premium Bierschinken	Stockmeyer
 4006639085704	Gebackenes Hähnchenbrust Duo	Stockmeyer
@@ -5197,7 +5197,7 @@
 4260055881016	Joghurt mild mit Heidelbeeren	Hemme Milch
 4260057842008	Deutsche Markenbutter
 4260074317916	Wasner Vegetarischer Leberkas Paprika	Wasner
-4260075727592	Kaisersülze &quot;Hausmacher Art&quot;	Basedahl
+4260075727592	Kaisersülze "Hausmacher Art"	Basedahl
 4260075727660	Paprikaschmalz	Basedahl
 4260091350095	MispelZimt Fruchtaufstrich	Demeter
 4260098264753	Leberwurst	Torney
@@ -5531,7 +5531,7 @@
 4337256058346	Rewe Bio Camembert	Rewe
 4337256060189	Kräuterquark	ja!
 4337256068017	KRÄUTER QUARK	Ja!
-4337256073950	Sushi-Box &quot;Hana&quot;	Natsu
+4337256073950	Sushi-Box "Hana"	Natsu
 4337256077675	Mandelmus	REWE Bio
 4337256081610	Kürbiskerne	REWE Bio
 4337256082020	Speisequark	REWE Bio
@@ -5565,7 +5565,7 @@
 4337256727648	Thunfisch Steaks	REWE Beste Wahl
 4337256751353	Alpenkäse Paprika-Zwiebel	Bergader
 4337256815932	Dänische Regenbogenforellenfilets, buchenholzgeräuchert	Rewe
-4337256858236	Geflügelschnitte &quot;Cordon bleu Art&quot;	REWE Bio
+4337256858236	Geflügelschnitte "Cordon bleu Art"	REWE Bio
 4337256894111	Garnelen Classic	Ja!
 4337256954754	Münchner Weißwurst	REWE Bio
 4376268488895	fettarmer Joghurt mild	Gutes Land
@@ -6105,7 +6105,7 @@
 4337185443381	Kochhinterschinken	K-Classic
 4337256499170	MÜRITZER HERZHAFT 55% Fett i. Tr.	MILRAM	Müritzer Herzhaft
 4000508076688	Krönung	Classic
-4001337101558	Hackepeter vom Schwein &quot;Sächsische Art&quot;	Gut Erkenloh
+4001337101558	Hackepeter vom Schwein "Sächsische Art"	Gut Erkenloh
 4009233014002	Piccolinis Salami	WAGNER PICCOLINIS	WAGNER PICCOLINIS Piccolini salami
 4009418316655	Balkankäse mild&würzig	TIP
 4013608017840	Tomate-Rucola-Käse & Natur-Pur-Käse	Herzgut
@@ -6221,7 +6221,7 @@
 4003160219103	Oblaten Lebkuchen	Weissella
 4003160270302	gefüllte Lebkuchenherzen mit Aprikosen-Fruchtfüllung, Zartbitter	Weiss
 4003160288109	Weiche Lebkuchen Herzen Sterne Brezeln	Weiss
-4003171034009	WieHähnchenbrust &quot;gebraten&quot;	Gutfried
+4003171034009	WieHähnchenbrust "gebraten"	Gutfried
 4003171036379	Wie Fleischwurst	Gutfried
 4003171043377	WieRäucherlaxx	Gutfried
 4003240918001	Sauerkirsch-Nektar	albi
@@ -6366,7 +6366,7 @@
 4009900508599	Extra Professional White	Wrigley's
 4009900508629	Extra Professional Strong Mint 50er Dragees Dose	Wrigley's
 4010491002946	Auenwald Zero|a	Auenwald
-4011800523718	Müsliriegel &quot;Blueberry-Chia&quot;	Corny
+4011800523718	Müsliriegel "Blueberry-Chia"	Corny
 4011800527211	Cocos Riegel	Corny
 4011800548810	nussvoll Nuss-Quartett & Traube	Corny
 4011800572211	Corny free Haselnuss	Corny
@@ -6418,10 +6418,10 @@
 4017194464613	Fruchtjoghurt	Schrozberger
 4017194468932	Saisonjoghurt Holunderblüte-Lemon	Schrozberger Milchbauern
 4018077012853	Saltletts TASTY ROLLS JALAPEÑO CHEESE STYLE	Lorenz
-4018077015021	Crunchips Fan Edition &quot;Mexican Salsa Style&quot;	Lorenz
+4018077015021	Crunchips Fan Edition "Mexican Salsa Style"	Lorenz
 4018077606991	Snack-Hits	Lorenz
 4018077669897	Crunchips Western Style	Lorenz
-4018077714351	Naturals Chips &quot;fein gesalzen&quot;	Lorenz
+4018077714351	Naturals Chips "fein gesalzen"	Lorenz
 4018077741555	Erdnuss Locken Jumbo	Lorenz
 4018077812798	Basilikum Pesto	Lorenz
 4018077822438	Crunchips Cream and Mild Wasabi	Lorenz
@@ -6456,7 +6456,7 @@
 4025700001450	Schokolade Joghurt	Milka
 4026584133640	Bio Falafel	Organic Veggie Food GmbH
 4027400172805	Ketchup	Hela
-4027900612047	Curry indisch &quot;Pirat&quot;	Fuchs
+4027900612047	Curry indisch "Pirat"	Fuchs
 4028900003903	Apfel-Birnen Joghurt	Milchwerke Schwaben
 4028900007284	Vanille Joghurt	Weideglück
 4028900018105	Grieß-Dessert	Milchwerke Schwaben
@@ -6567,7 +6567,7 @@
 4056489189251	Riegel	Milch & Schokoladen	Cœur au lait & Chocolat MAXI
 4056489203513	Butterkäse	Milbona
 4056489206071	Bio Bratwurst	Landjunker
-4056489207016	Klopse &quot;Königsberger Art&quot;	Chef Select
+4056489207016	Klopse "Königsberger Art"	Chef Select
 4056489207801	Butterwaffeln mit Karamell	Sondey	Stroopwafels
 4056489208914	Zarte Hertingsfilets in Tomatensauce	Lidl
 4056489215233	Spekulatiuscreme mit Stücken	Mister CHOC
@@ -7123,7 +7123,7 @@
 4260335831380	Bio Haferflocken	KoRo
 4260335834763	linsen rot corail	KoRo	Lentilles corail bio
 4260350922018	Linsenchips - Meersalz	Heimatgut
-4260402484501	Gummibärchen &quot;Saurer Mix&quot;	Veganz
+4260402484501	Gummibärchen "Saurer Mix"	Veganz
 4260407950018	Koawach Klassik	Koawach
 4260407953804	Koawach weisse schoko	Koawach
 4260484418135	Tasty Donut Flavour Kaugummi	bilou
@@ -7581,7 +7581,7 @@
 4337256511063	Pizza Diavola vegan	REWE Beste Wahl
 4337256571005	Hafer Drink ohne Zucker	REWE Bio
 4337256637848	Jamón Serrano	Wilhelm Brandenburg
-4337256661294	HÄHNCHEN SCHNITTE &quot;CORDON BLEU&quot;	JT Global Food GmbH
+4337256661294	HÄHNCHEN SCHNITTE "CORDON BLEU"	JT Global Food GmbH
 4337256670685	Kalamata Oliven ohne Stein	REWE Bio
 4337256742658	Laugenbrezel	REWE Beste Wahl
 4337256763189	Ziegenkäsesalat	REWE to go
@@ -7823,7 +7823,7 @@
 4045357001986	Bresso mit Meersalz	Bresso
 4045357004383	ALDI BRESSO Frischkäse-Spezialität Feine Kräuter Aus der Kühlung 150g Becher 1.11€ 1kg 7.4	Bresso
 4045800235258	WALTER POPP's Fleischsalat 4045800235258 Feinster Kräuter-Fleischsalat	WALTER POPP's
-4045992026788	Vegane Sticks &quot;Chicken&quot;	Green legend
+4045992026788	Vegane Sticks "Chicken"	Green legend
 40466408	Schoko Pudding aus basis von hafer	Milram
 4047241131212	Parmigiano Reggiano	Cucina Nobile
 4047247000642	Schokodatteln mit ganzer Mandel gefüllt - Zartbitter	Aldi
@@ -7845,7 +7845,7 @@
 4056489013051	Bio Süßrahm-Butter	Milbona
 4056489028192	Sauerkirschen	Beste Ernte
 4056489054016	Heumilch Bergkäse	Milbona
-4056489098898	Marmellata	Italiamo	Marmellata di &quot;Limone di Siracusa I.G.P.&quot;
+4056489098898	Marmellata	Italiamo	Marmellata di "Limone di Siracusa I.G.P."
 4056489102335	Starland	Sweet Corner
 4056489115861	Grobe Bratwurst	Metzgerfrisch
 4056489115984	Hähnchenflügel	Landjunker
@@ -7942,7 +7942,7 @@
 4058172958670	Kokosblüten Zucker	dmBio
 4058700705233	Manzanilla Oliven mit Chili Creme	Kattus
 4059300008519	Frischer Eiersalat	Merl
-4059699060082	Alaska-Seelachsfilet &quot;Müllerin&quot;	eismann
+4059699060082	Alaska-Seelachsfilet "Müllerin"	eismann
 4061458002684	Jasminreis	BON-RI
 4061458004107	Mandarinen Orangen	Sweet Valley
 4061458004312	Champignons in Scheiben 1. Wahl	Aldi
@@ -8110,7 +8110,7 @@
 4066447602845	Vegane Peanut Butter Cups	dmBio	Košíčky s arašídovým máslem
 4066447712865	Waffeln, Dinkel Frischei	dmBio
 4067796007602	Nudeltasse Tomatensauce	DmBio
-4068706351181	Geschnetzeltes &quot;Paprika&quot;	Meine Metzgerei
+4068706351181	Geschnetzeltes "Paprika"	Meine Metzgerei
 4068706625435	Duo Vla	Milsani
 4069384080035	Fjord Lachsfilet Mediterran mariniert	MOWI
 4071800003870	Vital Brot	Harry
@@ -8231,7 +8231,7 @@
 4311501496480	Hinterkochschinken	Edeka
 4311501498743	Bio Frucht mus Apfel-Erdbeere	Edeka Bio
 4311501626474	Heringssalat	Gut & Günstig
-4311501629802	Ice Cream American Style &quot;Cookie Dough First!&quot;	Edeka
+4311501629802	Ice Cream American Style "Cookie Dough First!"	Edeka
 4311501637456	GUT&GÜNSTIG Tortilla Chips Hot Chili 300g 1.59€ 1kg 5.30€ (2023 300g 1.92€ 1kg 6.19€)	Edeka
 4311501646571	4 Cupcakes	Edeka
 4311501647219	Rapskernöl	Edeka
@@ -8765,7 +8765,7 @@
 4002575311129	Erdbeer Konfitüre	Landliebe
 4002575327595	Marmelade	Zentis
 4002575475142	Erdbeermarmelade	Landliebe
-4002575475166	Fruchtcreme Himbeeren -&gt; Marmelade	Landliebe
+4002575475166	Fruchtcreme Himbeeren -> Marmelade	Landliebe
 4002575511338	Bel Choco Winter-Nougat	Zentis
 4002575514506	Sonnen Früchte Heidelbeere	Zentis
 4002575514735	75% Frucht Erdbeere	Zentis
@@ -9050,7 +9050,7 @@
 4006986015102	Spinat-Spätzle	Settele
 4006986018103	Spätzle - G'schabte Spätzle	Settele
 4006986021707	Eierspätzle (Knöpfle)	Settele
-4006986035100	Dampfnudeln &quot;Hefeklöße&quot;	Settele
+4006986035100	Dampfnudeln "Hefeklöße"	Settele
 4006986040104	Tagliatelle	Settele
 4006986060102	Tortellini con carne	Settele
 4006986064100	Gnocchi	Settele
@@ -9115,7 +9115,7 @@
 4008355011654	Feinste Nürnberger Walnuss-Elisen Lebkuchen	Wicklein
 4008355030037	Nuss Pur Elisen-Lebkuchen	Wicklein
 4008355030211	HEY! Elisenlebkuchen mit viel dunkler Schokolade	Wicklein
-4008355032598	Mini Elisen &quot;Every Day&quot; mit Marzipan	Wicklein
+4008355032598	Mini Elisen "Every Day" mit Marzipan	Wicklein
 4008355033113	Wicklein mit Mandelkrokant	HEY!
 4008366007318	Tortellini Tomaten-Sahne Vegetarisch	Frosta
 4008366010165	Rahm Markt Gemüse	Frosta
@@ -9139,7 +9139,7 @@
 4008400301327	Duplo	Ferrero
 4008400399324	Fresh orange	Tic Tac
 4008400441023	Kinder Happy Hippo Cacao	Ferrero
-4008400511528	Schokolade &quot;Weihnachtsmann&quot;	Ferrero	Kinder mini moulage confiserie en forme de personnage recouverte de chocolat superieur au 
+4008400511528	Schokolade "Weihnachtsmann"	Ferrero	Kinder mini moulage confiserie en forme de personnage recouverte de chocolat superieur au 
 4008400522524	Kinder Osterhase	Kinder
 4008400621722	Kinder Schoko-Bons	Kinder
 4008400621920	Schoko Bons	Kinder
@@ -9328,7 +9328,7 @@
 4010442458594	Schoko lata Bitter-Sweet	Farmer's Snack
 4010534012291	Franken Frühstück	Mehlig & Heller
 4010534013342	Opa‘s Weißer	Mehlig & Heller
-4010955135258	&quot;Königsberger Bruch&quot; Marzipan, geflämmt	Odenwälder Marzipan
+4010955135258	"Königsberger Bruch" Marzipan, geflämmt	Odenwälder Marzipan
 4011053200701	25 Tacoshells	Mex-Al
 4011364586051	Puten-Hackfleisch	K-Purland
 4011420355102	Krabben Chips	Werner Lauenroth
@@ -9408,7 +9408,7 @@
 4012359110206	Tofu natur	Taifun
 4012359113108	Räuchertofu Mandel-Sesam	Taifun
 4012359130006	Tofu Brat- und Grillwurst	Taifun
-4012359135001	Tofu Puszta-Wiener	Taifun	Tofu &quot;Viennoises&quot; à la Hongroise
+4012359135001	Tofu Puszta-Wiener	Taifun	Tofu "Viennoises" à la Hongroise
 4012359138101	Räucherknacker Sojawürstchen	Taifun
 4012359711106	Räuchertofu	Tukan
 4012359715005	Seidentofu	Taifun
@@ -9501,7 +9501,7 @@
 4013423918131	Bio Spiralen	Riesa
 4013423958113	Wokstar - Mie-Nudeln	Riesa
 4013557082470	Alter Schwede Nordisch-Pikant	Rücker
-4013593202153	Chorizo &quot;dulce&quot;	Hans Kremers SLU
+4013593202153	Chorizo "dulce"	Hans Kremers SLU
 40137254	Edel-Vollmilch	Gabor
 4013752040244	Mini Zwieback Vollmilch Schoko	Brandt
 4013752080004	Dinkelzwieback	Brandt
@@ -9526,7 +9526,7 @@
 4014400928211	Mint Chocs	Storck
 4014400928631	Merci petits	Storck
 4014400928648	Milk et cream	Storck
-4014400930207	Lachgummi &quot;Märchen Prinzen&quot;	Storck
+4014400930207	Lachgummi "Märchen Prinzen"	Storck
 4014400930702	Ganze Mandel in Vollmilchschokolade	Storck
 4014400931365	Lachgummi Funfari	Storck
 4014437425905	Marshmallow Barbecue Bag inkl. Holzspieße	Mellow Mellow
@@ -10043,7 +10043,7 @@
 4042874010019	Auberginen Creme	Ergüllü
 4042874010613	Haydari Creme	Ergüllü
 4042874011122	Ergüllü Sweet Chili Creme 4042874011122 Würziger Brotaufstrich	Ergüllü
-4043362208161	Hähnchenschnitte &quot;Cordon Bleu Art&quot;	Meine Fleischerei
+4043362208161	Hähnchenschnitte "Cordon Bleu Art"	Meine Fleischerei
 4043362425681	Cowboy Ribs	Axels
 4043362517348	Toasty - Cheese	Tillman's
 4043362664240	Pulled Chicken	Tillmans
@@ -10775,7 +10775,7 @@
 4099200235059	XXL Chorizo Burger	Good Choice
 4099200241722	Puten-Frankfurter	FairHof
 4099200245324	Quetschie Fruchtsnack	zurück zum Ursprun
-4099200255477	Creme mit Glassa con &quot;Aceto Balsamico di Modena I.G.P.&quot;	Aldi Bio
+4099200255477	Creme mit Glassa con "Aceto Balsamico di Modena I.G.P."	Aldi Bio
 4099200400112	Weissmehl	Happy Harvest
 4099200400129	Weissmehl	Aldi
 4099200405858	Bündnerfleisch	Aldi	Viande des grisons
@@ -11242,7 +11242,7 @@
 4260248511249	Luve	Made with luve
 4260248512932	Lupinen tagliatelle	Made with luve
 4260249140257	Freche Freunde Apfel, Banane & Himbeere	Erdbär
-4260249140486	&quot;Rosinchen&quot; Fruchtmix	Freche Freunde
+4260249140486	"Rosinchen" Fruchtmix	Freche Freunde
 4260249142329	Freche Freunde	Erdbär
 4260249142343	Apfel, Banane mit Spinat & Gurke	Erdbär	Fruchtquatsch
 4260254440090	Rotkohl mit Apfel	Nordseeküstengenuss
@@ -12946,7 +12946,7 @@
 4006894139204	Honig-Saftprinten	Lambertz
 4006894179002	Lebkuchen Herzen mit Aprikosenfruchtfüllung	Lambertz
 4006894251302	Aachener Dominos	Lambertz
-4006894276800	Chocolats &quot;Mozart&quot;	Lambertz
+4006894276800	Chocolats "Mozart"	Lambertz
 4006894388701	Lebkuchen Zartbitter Schokolade	Henry Lambertz
 4006894480108	Kaffee Moment	Lambertz
 4006894501001	Bio Keks Variationen	Lambertz
@@ -13101,7 +13101,7 @@
 4009286154328	Beef Buns	BLOCK HOUSE
 4009286231029	Burger	BLOCK HOUSE
 4009300002307	Früchtemischung	Herba
-4009300013006	Tee&quot;Basisch & Vital&quot;	Teekanne
+4009300013006	Tee"Basisch & Vital"	Teekanne
 4009309542675	Erbsen im Glas	Marschland Naturkost
 4009309654521	Bio Zuckermais	Marschland Naturkost
 4009335077837	Puten Brustschinken	Höhenrainer
@@ -13259,7 +13259,7 @@
 4012371661809	Jagdwurst	Eberswalder
 4012371684204	Knacker	Eberswalder
 4012371684709	Katenrauchwurst	Eberswalder
-4012481521031	Schlemmer-Scholle &quot;Müllerin Art&quot;, gefüllt mit Dijon-Senfsauce	Femeg
+4012481521031	Schlemmer-Scholle "Müllerin Art", gefüllt mit Dijon-Senfsauce	Femeg
 4012481986557	Heringsfilets grüne Heringe	Femeg
 4012665402408	Schinkenkrakauer	Harzer Spezialitäten
 4012682014059	Land-Sülzwurst	Halberstädter
@@ -13625,7 +13625,7 @@
 4026571000948	Bärlauch aufstrich	Pflaums
 4026571009361	Wraps - Caesar Chicken	Wojnar's
 4026584133534	Falafel Sesam-Minze	SOTO
-4026584133558	Falafel &quot;Deluxe&quot;	Soto
+4026584133558	Falafel "Deluxe"	Soto
 4026584135248	Bio-Spinat-Cashew-Röllchen	Lotus Natur
 4026701001500	Quitten Gelee Extra	Mühlhäuser
 4026701001524	Premium Gelee Rote Johannisbeere	Mühlhäuser
@@ -14419,7 +14419,7 @@
 4063367154584	Erdnussmus	K-take it veggie
 4063367155994	Gerstensalat Snack Bowl	Kaufland
 4063367157776	Griecher Feta	K Bio
-4063367157981	Frische Hähnchen-Ministeaks &quot;Honey-BBQ&quot;	K Purland
+4063367157981	Frische Hähnchen-Ministeaks "Honey-BBQ"	K Purland
 4063367185359	Pasta Salat Caprese	K to go
 4063367185397	Cashewkerne	K-Classic
 4063367186509	Baked Beans	K-Bio
@@ -14939,8 +14939,8 @@
 4260360271960	sauerkirschen	Nur Puur
 4260363484251	Protein Cream Hazelnut	Foodspring	Protein Cream
 4260372062921	Mochi Mango	eat happy
-4260372484341	Ur-Dinkelmehl hell &quot;Roter Tiroler&quot;	Saatengold
-4260374770305	Frischkäsezubereitung &quot;Rucola&quot;	FjM
+4260372484341	Ur-Dinkelmehl hell "Roter Tiroler"	Saatengold
+4260374770305	Frischkäsezubereitung "Rucola"	FjM
 4260374990598	Dietpro (Erdbeere)	Zec + Nutrition
 4260374991441	connection Professional (Orange)	Zec + Nutrition
 4260376840129	Himbeere Erdbeere Granola Knuspermüsli	Lycka
@@ -15567,7 +15567,7 @@
 4337185592140	Halloumi	K-Favourites
 4337185593215	Choco Happs	K Classic
 4337185654145	Grüne Peperoni mit Frischkäsecreme	K Favourites
-4337185657221	Frische Hähnchen-Minutenschnitzel &quot;Knoblauch-Pfeffer&quot;	Purland
+4337185657221	Frische Hähnchen-Minutenschnitzel "Knoblauch-Pfeffer"	Purland
 4337185665714	Frischkäse	Kaufland
 4337185670268	Griechische Oliven gefüllt mit Chili	K-Favourites
 4337185670282	Griechische Kalamata Oliven Getrocknet	Kaufland
@@ -15589,7 +15589,7 @@
 4337256021807	Nuss-Frucht-Mix	Rewe Beste Wahl
 4337256031905	Bergblumenkäse	Rewe Feine Welt
 4337256041423	Brookie	REWE
-4337256043977	Sushi-Box &quot;Mizu&quot;	Natsu
+4337256043977	Sushi-Box "Mizu"	Natsu
 4337256055017	Olivenmix mit Kräutern	Rewe Bio/Optima Feinkost
 4337256060790	Geriebener Mozzarella	ja!
 4337256064880	Jodsalz	REWE
@@ -16493,7 +16493,7 @@
 4388860559743	Eier	REWE BESTE WAHL
 4388860587371	Mandarinorangen	ja!
 4400065403109	Pfefferminz	Nordbrand Nordhausen
-4600823143203	schockolade	АО Кондитерский концерн &quot;Бабаевский&quot;	Шоколад горький Бабаевский 58.8%
+4600823143203	schockolade	АО Кондитерский концерн "Бабаевский"	Шоколад горький Бабаевский 58.8%
 4744698010038	Rice and Veggies	Tactical Foodpack
 4901614003622	Miso Paste	Shinjyo
 49181173	Wasabi powder	S&B
@@ -16777,7 +16777,7 @@
 4250038940670	Quinoa gepufft	Clasen bio
 4250041680969	Bio Lakritz Bären	Welt Partner
 4250368104926	Dastchin Datteln	PAMIR
-4250389318975	Paprika &quot;edelsüß&quot;	Bremer Gewürzhandel
+4250389318975	Paprika "edelsüß"	Bremer Gewürzhandel
 4250589702482	Brat- und Frittieröl	Gefro
 4250632904238	Beerenmix	Frutania
 4250665326618	Total Protein Cremige Honig-Milch	More Nutrition
@@ -17150,7 +17150,7 @@
 4014500516288	Monte	Zott
 4014522180405	Multi-Furcht Bonbons	Biodeta
 4015481253995	Hackfleisch gemischt (Bio)	LFW Ludwigsluster Fleisch- & Wurstspezialitäten
-4016337912455	Bibigo Dumplings &quot;Huhn und Gemüse & quot 560g 1kg	Bibigo
+4016337912455	Bibigo Dumplings "Huhn und Gemüse & quot 560g 1kg	Bibigo
 4016512062364	Himalaya Ur-Salz grob	Erntesegen
 4017100110016	Leibniz Kakaokeks	Leibniz
 4017100759000	NicNac's	Lorenz
@@ -17444,7 +17444,7 @@
 4001242003626	Popcorn Süß	Chio
 4001242105931	Tortillas - Wild Paprika	Chio
 4001242108352	Chio Tortillas	Chio
-4001257152005	Tee &quot;Milde Hagebutten-Mischung&quot;	60cm
+4001257152005	Tee "Milde Hagebutten-Mischung"	60cm
 4001257153002	Pfefferminztee	Meßmer
 4001257157000	Tee - Fenchel wohltuend	Meßmer
 4001450143725	Schoko-Butterkeks	K-Classic
@@ -17709,7 +17709,7 @@
 4014400904352	Kau Früchtchen	Storck
 4014400914818	Lachgummi	Storck
 4014400918007	Mamba	Storck
-4014400923209	Dickmann's &quot;Berliner&quot;	Dickmann's
+4014400923209	Dickmann's "Berliner"	Dickmann's
 4014400932263	Lachgummi Funfari	Storck
 4014400932362	Knoppers Erdnuss 8er-Pack	Knoppers
 4014400933642	Caramel Bites Crunchy	Storck
@@ -18598,7 +18598,7 @@
 4067796181487	Haferflocken feinblatt	dmBio
 4067796191325	Dinkel Flatbread	dm
 4067796194722	Beeren Crunchy	dmBio
-4067796195408	Schokolade, &quot;Sierra Leone&quot; Feine Bitter mit Kokoschips	dmBio
+4067796195408	Schokolade, "Sierra Leone" Feine Bitter mit Kokoschips	dmBio
 4067796195781	Gruselpasta	dmBio
 4067796236194	Nudeln, Tortellini Gemüse	dmBio
 4068134005915	Protein Waffeln aus Linsen	Genuss Plus
@@ -19423,7 +19423,7 @@
 4770190119986	Teigtaschen mit Gemüse	Viči
 4770299043069	Quarkriegel, Kondensmilch	Schwinn	Curd, Glazed Cheese Buratino With Condensed Milk (box30)45g
 4823086113060	Eis Pistachio	Three Bears
-4823086115026	Eis Monaco Mango	Three Bears	Морозиво &quot;Monaco Mango-Ruby&quot;, зі смаком манго та суниці, з комбінованим складом 
+4823086115026	Eis Monaco Mango	Three Bears	Морозиво "Monaco Mango-Ruby", зі смаком манго та суниці, з комбінованим складом 
 4901002133535	Curry Saucen Mischung	S&B	ゴールデンカレー 辛口
 4902201180771	matcha latte	KitKat
 4902663015550	Miso soup	Hikari Miso
@@ -20583,7 +20583,7 @@
 4388860393651	Gemüsepfanne Winter	Rewe Beste Wahl
 4388860436532	Frucht Schnitten	Ja!
 4550583825058	Marshmallows mit Himbeer-Geschmack	Muji
-4770190060370	Surimi Stäbchen mit Cocktail-Dip	JSC &quot;Plunges kooperatine prekyba&quot;
+4770190060370	Surimi Stäbchen mit Cocktail-Dip	JSC "Plunges kooperatine prekyba"
 4901002887032	Wasabi	S&B	本生 本わさび
 4901335134889	Karamucho Sticks	湖池屋	カラムーチョ ホットチリ味
 4901458003642	Sesamöl	かどや	かどやの純正ごま油
@@ -21386,7 +21386,7 @@
 4006639069506	Ferdi Fuchs	Ferdi Fuchs
 4006639124281	Auslese Napoli Style	Stockmeyer
 4006639127695	Teewurst grob, Rügenwalder Art	Stockmeyer
-4006639143497	&quot;Die Grobe&quot; Teewurst	Stockmeyer
+4006639143497	"Die Grobe" Teewurst	Stockmeyer
 4006639172503	Baguette-Salami	Premieur
 4006639194000	Gourmet Salami	Stockmeyer
 4006639207892	Mini Würstchen	Stockmeyer
@@ -21429,7 +21429,7 @@
 4006952003089	Café Kränze Classic	Coppenrath
 4006952006936	Choco Cookies	Coppenrath
 4006952007728	Speku-Duett Mandelcreme	Coppenrath
-4006986021301	Eier-Spätzle &quot;Knöpfle&quot;	Settele
+4006986021301	Eier-Spätzle "Knöpfle"	Settele
 4006986219753	Schupfnudeln	Ulmer FrischNudel Spatz
 4007384000806	Feines Schaumgebäck	Busch
 4007482361168	Altbier Bonbons	Delicious Memories
@@ -21800,11 +21800,11 @@
 4011800089818	Blaubeer Marmelade	Schwartau
 4011800103927	Haselnuss Creme	Mövenpick
 4011800107314	Extra Schwarze Johannisbeere	Schwartau
-4011800161217	Samt Brombeere -&gt; Marmelade	Schwartau
+4011800161217	Samt Brombeere -> Marmelade	Schwartau
 4011800171117	pura Erdbeere	Schwartau
 4011800176914	Samt Schwarz Früchte	Schwartau
 4011800177416	Samt Erdbeere	Schwartau
-4011800178413	Samt Erdbeere +10% Gratis -&gt; Marmelade	Schwartau
+4011800178413	Samt Erdbeere +10% Gratis -> Marmelade	Schwartau
 4011800181017	Samt Erdbeere	Schwartau
 4011800183615	Himbeere und Mango	Schwartau
 4011800183714	Samt Audrey Cherry Berry	Schwartau
