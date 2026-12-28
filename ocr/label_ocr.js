@@ -393,6 +393,15 @@
     }
   };
 
+  // The user skipped the reading, or it took too long: stop the engine. The
+  // next reading starts a new one (the language data is already in the cache).
+  window.labelLensOcrCancel = function () {
+    progressCb = null;
+    const p = workerPromise;
+    workerPromise = null;
+    if (p) p.then((w) => w.terminate()).catch(() => {});
+  };
+
   // For tuning: the picture as a pass sees it (only with labelLensOcrDebug set).
   window.labelLensOcrPrep = async function (imageUrl, side, flat, invert) {
     if (!window.labelLensOcrDebug) return '';
