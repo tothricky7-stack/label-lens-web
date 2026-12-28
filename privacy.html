@@ -33,7 +33,7 @@
 
 <section id="hu" class="card">
 <h1>Adatvédelmi tájékoztató</h1>
-<p class="muted">Label Lens tesztváltozat · Hatályos: 2026. december 27. · Verzió: 2026-12-27</p>
+<p class="muted">Label Lens tesztváltozat · Hatályos: 2026. december 28. · Verzió: 2026-12-28.2</p>
 
 <h2>Ki kezeli az adataidat?</h2>
 <p>Adatkezelő: Tóth Erik (Label Lens). Kapcsolat: <a href="mailto:labellens40@gmail.com">labellens40@gmail.com</a></p>
@@ -51,11 +51,15 @@
 <li><b>Visszajelzés:</b> ha az appban üzenetet küldesz nekünk (hiba, ötlet), a szövegét, az időpontot és az app nyelvét a véletlen azonosítódhoz kötve tároljuk. Kérjük, ne írj bele személyes adatot.</li>
 <li><b>Névtelen használati számlálók.</b> Az app naponta összesített számlálókat küld (például hány beolvasás, appindítás és hozzáadott termék volt, és az app használatának összesített ideje). Ezekhez nem kötünk azonosítót, IP-címet vagy eszközadatot, így belőlük nem derül ki, ki vagy te. A számlálók a termék fejlesztését szolgálják.</li>
 <li><b>Nem talált vonalkódok.</b> Ha egy vonalkódot nem találunk, a vonalkódot és az országot (pl. HU) számoljuk, hogy tudjuk, melyik termékeket érdemes először pótolni. Ezekhez nem kötünk azonosítót, IP-címet vagy eszközadatot, így nem derül ki belőlük, ki vagy te.</li>
-<li>A szerver a működéshez technikai naplót vezet (például IP-cím, időpont), amelyet a tárhelyszolgáltató rövid ideig őriz.</li>
+<li><b>Technikai adatok.</b> A véletlen azonosítód (vagy a fiókod) belépéséhez a szerver eltárolja az IP-címedet, a böngésződ típusát és az időpontot. Ez addig marad meg, amíg az azonosítód létezik, és az Adataim törlése gomb ezt is törli. Ezen felül a tárhelyszolgáltató rövid ideig őrzött technikai naplót vezet.</li>
+<li><b>Címkefotó.</b> A képről a szöveget a telefonod olvassa ki, nem a szerverünk. A fotó csak akkor kerül fel hozzánk, ha beküldöd a terméket.</li>
 <li><b>Egészségügyi beállítások.</b> Az allergia-, intolerancia-, étrend- és cukorbetegség-beállításaid, valamint a testadataid kizárólag a telefonodon tárolódnak, a szerverünkre nem kerülnek fel. Telefoncsere után újra be kell állítanod őket.</li>
 </ul>
 <p><b>Amit nem küldünk el:</b> az allergia- és étrendbeállításaid csak a telefonodon maradnak, az előzményeid pedig csak akkor kerülnek a szerverre, ha regisztrálsz. Nincs reklám, nincs követés, és adatot nem adunk el.</p>
 <p>Kérjük, csak a csomagolást fényképezd, embereket ne.</p>
+
+<h2>Mit tárol az app a telefonodon?</h2>
+<p>Sütit (cookie-t) nem használunk. Az app a böngésződ helyi tárhelyén őrzi, ami a működéséhez kell: a nyelvet és az országot, a beállításaidat, a heti ellenőrzőt, a belépésedet és az utoljára megnézett termékeket, hogy azok net nélkül is meglegyenek. Reklám- vagy követőkód nincs benne. Az első képernyőkön csak a választott nyelvet jegyezzük meg, a szerverünkhöz az app csak azután kapcsolódik, hogy elfogadtad ezt a tájékoztatót. Mindezt az Adataim törlése gomb vagy a böngésző webhelyadatainak törlése eltávolítja.</p>
 
 <h2>Mire használjuk?</h2>
 <ul>
@@ -71,24 +75,25 @@
 <ul>
 <li><b>Supabase</b> (adatbázis és fotótárhely), szerverek Frankfurtban (EU).</li>
 <li><b>Brevo</b> (e-mail küldés, Franciaország, EU): ha regisztrálsz, rajta keresztül küldjük a fiókoddal kapcsolatos leveleket (pl. jelszó-visszaállítás). Csak az e-mail-címedet és a levél tartalmát kapja meg.</li>
-<li><b>RevenueCat</b> (előfizetések kezelése, USA): a véletlen azonosítódat és a vásárlásaid adatait kapja meg. Az adattovábbítás az EU általános szerződési feltételei (SCC) és az EU–USA adatvédelmi keretrendszer alapján történik.</li>
+<li><b>RevenueCat</b> (előfizetések kezelése, USA): csak akkor kapcsolódunk hozzá, ha megnyitod az előfizetési ajánlatot, vagy ha elindul a fizetés. Ekkor a véletlen azonosítódat és a vásárlásaid adatait kapja meg. Az adattovábbítás az EU általános szerződési feltételei (SCC) és az EU–USA adatvédelmi keretrendszer alapján történik.</li>
 <li><b>Apple</b>, <b>Google</b> vagy <b>Stripe</b> (webes fizetés): a fizetést ők bonyolítják a saját adatvédelmi szabályaik szerint.</li>
 <li>A <b>GitHub Pages</b> és a <b>Cloudflare Pages</b> szolgálja ki a tesztváltozat weboldalát, és mindkettő rögzítheti az IP-címet.</li>
-<li><b>Open Food Facts</b>: ha egy terméket nem találunk a saját adatbázisunkban, a telefonod közvetlenül tőlük kérdezi le a vonalkódot.</li>
+<li><b>Open Food Facts</b>: ha egy terméket nem találunk a saját adatbázisunkban, a telefonod közvetlenül tőlük (Franciaország) kérdezi le a vonalkódot. A legtöbb termékfotót is az ő szerverükről tölti be az app, ezért ők látják az IP-címedet és azt, melyik képet kérted le.</li>
+<li><b>Google (Gmail)</b>: ha e-mailt írsz nekünk, a leveled a Gmail-fiókunkba érkezik.</li>
 </ul>
 
 <h2>Meddig őrizzük?</h2>
-<p>Amíg nem törlöd, vagy legfeljebb 12 hónapig, ha nem használod az appot. A hozzáadott termékek az adataid törlése után is megmaradnak, de már nem kapcsolódnak hozzád.</p>
+<p>Amíg nem törlöd, vagy legfeljebb 12 hónapig, ha nem használod az appot. A hozzáadott termékek az adataid törlése után is megmaradnak, de már nem kapcsolódnak hozzád. Hetente biztonsági mentés készül az adatbázisról, és mindig a legutóbbi négyet tartjuk meg, ezért a törölt adat a mentésekből legfeljebb kb. egy hónap múlva tűnik el.</p>
 
 <h2>Jogaid</h2>
-<p>Kérheted az adataid másolatát, javítását vagy törlését, és tiltakozhatsz a kezelésük ellen. Törlés az appban: <b>Profilom → Adataim törlése</b>. Bármi másért írj a fenti címre, 30 napon belül válaszolunk. Panaszt tehetsz a Nemzeti Adatvédelmi és Információszabadság Hatóságnál (<a href="https://naih.hu">naih.hu</a>).</p>
+<p>Kérheted az adataid másolatát, javítását vagy törlését, és tiltakozhatsz a kezelésük ellen. Törlés az appban: <b>Profilom → Adataim törlése</b>. Bármi másért írj a fenti címre, 30 napon belül válaszolunk. Panaszt tehetsz a Nemzeti Adatvédelmi és Információszabadság Hatóságnál (<a href="https://naih.hu">naih.hu</a>), vagy ha más EU-országban élsz, az ottani hatóságnál.</p>
 <p>Az app 16 éven felülieknek szól.</p>
 </section>
 
 <!-- TODO before launch: have a lawyer review this German translation (legal text). -->
 <section id="de" class="card">
 <h1>Datenschutzerklärung</h1>
-<p class="muted">Label Lens Testversion · Gültig ab 27. Dezember 2026 · Version 2026-12-27</p>
+<p class="muted">Label Lens Testversion · Gültig ab 28. Dezember 2026 · Version 2026-12-28.2</p>
 
 <h2>Wer ist für deine Daten verantwortlich?</h2>
 <p>Verantwortlicher: Tóth Erik (Label Lens). Kontakt: <a href="mailto:labellens40@gmail.com">labellens40@gmail.com</a></p>
@@ -106,11 +111,15 @@
 <li><b>Feedback:</b> Wenn du uns in der App eine Nachricht sendest (einen Fehler, eine Idee), speichern wir ihren Text, die Uhrzeit und die Sprache der App, verknüpft mit deiner zufälligen ID. Bitte gib keine persönlichen Daten an.</li>
 <li><b>Anonyme Nutzungszähler.</b> Die App sendet tageweise Summen (z. B. wie viele Scans, App-Starts und hinzugefügte Produkte es gab, sowie die gesamte Nutzungsdauer). Dabei werden keine Kennung, keine IP-Adresse und keine Gerätedaten gespeichert, sodass daraus nicht hervorgeht, wer du bist. Die Zähler dienen der Verbesserung der App.</li>
 <li><b>Nicht gefundene Barcodes.</b> Wenn ein Barcode nicht gefunden wird, zählen wir nur den Barcode und das Land (z. B. DE), um zu wissen, welche Produkte wir zuerst ergänzen sollten. Es werden keine Kennung, keine IP-Adresse und keine Gerätedaten gespeichert, sodass daraus nicht hervorgeht, wer du bist.</li>
-<li>Der Server führt technische Protokolle (zum Beispiel IP-Adresse und Uhrzeit), die der Hosting-Anbieter kurze Zeit aufbewahrt.</li>
+<li><b>Technische Daten.</b> Zur Anmeldung deiner zufälligen ID (oder deines Kontos) speichert der Server deine IP-Adresse, die Art deines Browsers und die Uhrzeit. Diese Angaben bleiben, solange deine ID besteht, und werden mit „Meine Daten löschen“ entfernt. Außerdem führt der Hosting-Anbieter technische Protokolle, die er kurze Zeit aufbewahrt.</li>
+<li><b>Etikettenfoto.</b> Den Text auf dem Bild liest dein Telefon aus, nicht unser Server. Das Foto wird erst hochgeladen, wenn du das Produkt absendest.</li>
 <li><b>Gesundheitseinstellungen.</b> Deine Einstellungen zu Allergien, Unverträglichkeiten, Ernährung und Diabetes sowie deine Körperdaten werden nur auf deinem Telefon gespeichert und nie an unseren Server gesendet. Nach einem Telefonwechsel musst du sie neu einstellen.</li>
 </ul>
 <p><b>Was wir nicht senden:</b> Deine Allergie- und Ernährungseinstellungen bleiben nur auf deinem Telefon, und dein Scanverlauf geht nur dann an den Server, wenn du dich registrierst. Keine Werbung, kein Tracking, und wir verkaufen niemals Daten.</p>
 <p>Bitte fotografiere nur die Verpackung, keine Personen.</p>
+
+<h2>Was die App auf deinem Telefon speichert</h2>
+<p>Wir verwenden keine Cookies. Die App legt im lokalen Speicher deines Browsers ab, was sie zum Funktionieren braucht: Sprache und Land, deine Einstellungen, den Wochen-Check, deine Anmeldung und die zuletzt angesehenen Produkte, damit sie auch ohne Internet da sind. Werbe- oder Tracking-Code gibt es nicht. Auf den ersten Bildschirmen merken wir uns nur die gewählte Sprache; mit unserem Server verbindet sich die App erst, nachdem du dieser Erklärung zugestimmt hast. All das entfernst du mit „Meine Daten löschen“ oder indem du die Websitedaten im Browser löschst.</p>
 
 <h2>Wie wir sie verwenden</h2>
 <ul>
@@ -126,14 +135,15 @@
 <ul>
 <li><b>Supabase</b> (Datenbank und Fotospeicher), Server in Frankfurt, EU.</li>
 <li><b>Brevo</b> (E-Mail-Versand, Frankreich, EU): Wenn du dich registrierst, werden Konto-E-Mails (zum Beispiel zum Zurücksetzen des Passworts) darüber gesendet. Brevo erhält nur deine E-Mail-Adresse und den Nachrichteninhalt.</li>
-<li><b>RevenueCat</b> (Abonnementverwaltung, USA) erhält deine zufällige ID und deine Kaufdaten. Die Übermittlung stützt sich auf die EU-Standardvertragsklauseln und das EU-US Data Privacy Framework.</li>
+<li><b>RevenueCat</b> (Abonnementverwaltung, USA): Verbunden wird nur, wenn du das Abo-Angebot öffnest oder sobald Zahlungen eingeschaltet sind. Dann erhält der Dienst deine zufällige ID und deine Kaufdaten. Die Übermittlung stützt sich auf die EU-Standardvertragsklauseln und das EU-US Data Privacy Framework.</li>
 <li><b>Apple</b>, <b>Google</b> oder <b>Stripe</b> (Zahlungen im Web) wickeln die Zahlung nach ihren eigenen Datenschutzerklärungen ab.</li>
 <li><b>GitHub Pages</b> und <b>Cloudflare Pages</b> stellen die Test-Web-App bereit und können IP-Adressen protokollieren.</li>
-<li><b>Open Food Facts</b>: Wenn ein Produkt nicht in unserer eigenen Datenbank ist, fragt dein Telefon den Strichcode direkt dort ab.</li>
+<li><b>Open Food Facts</b>: Wenn ein Produkt nicht in unserer eigenen Datenbank ist, fragt dein Telefon den Strichcode direkt dort (Frankreich) ab. Auch die meisten Produktfotos lädt die App von deren Server, daher sehen sie deine IP-Adresse und welches Bild du abgerufen hast.</li>
+<li><b>Google (Gmail)</b>: Wenn du uns eine E-Mail schreibst, landet sie in unserem Gmail-Postfach.</li>
 </ul>
 
 <h2>Wie lange wir sie speichern</h2>
-<p>Bis du sie löschst, spätestens aber 12 Monate nach der letzten Nutzung der App. Von dir hinzugefügte Produkte bleiben nach dem Löschen deiner Daten ohne Verbindung zu dir erhalten.</p>
+<p>Bis du sie löschst, spätestens aber 12 Monate nach der letzten Nutzung der App. Von dir hinzugefügte Produkte bleiben nach dem Löschen deiner Daten ohne Verbindung zu dir erhalten. Wir sichern die Datenbank wöchentlich und behalten die letzten vier Sicherungen, gelöschte Daten verschwinden daher spätestens nach etwa einem Monat auch daraus.</p>
 
 <h2>Deine Rechte</h2>
 <p>Du kannst eine Kopie deiner Daten, eine Berichtigung oder Löschung verlangen und der Verwendung widersprechen. Löschen in der App: <b>Mein Profil → Meine Daten löschen</b>. Für alles Weitere schreibe an die oben genannte Adresse; wir antworten innerhalb von 30 Tagen. Du kannst dich bei der ungarischen Datenschutzbehörde NAIH beschweren (<a href="https://naih.hu">naih.hu</a>) oder bei der Aufsichtsbehörde deines Wohnsitzlandes, in Österreich bei der Datenschutzbehörde (<a href="https://www.dsb.gv.at">dsb.gv.at</a>), in Deutschland bei der Datenschutzbehörde deines Bundeslandes.</p>
@@ -142,7 +152,7 @@
 
 <section id="en" class="card">
 <h1>Privacy policy</h1>
-<p class="muted">Label Lens test version · Effective 27 December 2026 · Version 2026-12-27</p>
+<p class="muted">Label Lens test version · Effective 28 December 2026 · Version 2026-12-28.2</p>
 
 <h2>Who is responsible for your data?</h2>
 <p>Controller: Tóth Erik (Label Lens). Contact: <a href="mailto:labellens40@gmail.com">labellens40@gmail.com</a></p>
@@ -160,11 +170,15 @@
 <li><b>Feedback:</b> if you send us a message in the app (a bug, an idea), we store its text, the time and the app language, linked to your random ID. Please don't include personal details.</li>
 <li><b>Anonymous usage counters.</b> The app sends daily totals (for example how many scans, app starts and added products there were, and the total time the app was used). No identifier, IP address or device data is attached or stored, so they cannot show who you are. They are used to improve the app.</li>
 <li><b>Barcodes not found.</b> When a barcode is not found, we count only the barcode and the country (for example HU), so we know which products to add first. No identifier, IP address or device data is attached or stored, so it cannot show who you are.</li>
-<li>The server keeps technical logs (for example IP address and time) that the host keeps for a short time.</li>
+<li><b>Technical data.</b> To sign in your random ID (or your account), the server stores your IP address, your browser type and the time. This stays as long as your ID exists, and Delete my data removes it too. The hosting provider also keeps technical logs for a short time.</li>
+<li><b>Label photos.</b> Your phone reads the text on the picture, not our server. The photo is uploaded only when you submit the product.</li>
 <li><b>Health settings.</b> Your allergy, intolerance, diet and diabetes settings, and your body data, are stored only on your phone and never sent to our server. After changing phones you set them up again.</li>
 </ul>
 <p><b>What we don't send:</b> your allergy and diet settings stay on your phone only, and your scan history goes to the server only if you register. No ads, no tracking, and we never sell data.</p>
 <p>Please photograph only the packaging, not people.</p>
+
+<h2>What the app stores on your phone</h2>
+<p>We don't use cookies. The app keeps what it needs to work in your browser's local storage: language and country, your settings, the weekly check, your sign-in, and the products you looked at last, so they are there without internet. There is no advertising or tracking code. On the first screens we only remember the language you picked; the app connects to our server only after you accept this policy. Delete my data, or clearing the site data in your browser, removes all of it.</p>
 
 <h2>How we use it</h2>
 <ul>
@@ -180,17 +194,18 @@
 <ul>
 <li><b>Supabase</b> (database and photo storage), servers in Frankfurt, EU.</li>
 <li><b>Brevo</b> (email delivery, France, EU): if you register, account emails (for example password reset) are sent through it. It receives only your email address and the message content.</li>
-<li><b>RevenueCat</b> (subscription management, USA) receives your random ID and your purchase details. Transfers rely on the EU Standard Contractual Clauses and the EU–US Data Privacy Framework.</li>
+<li><b>RevenueCat</b> (subscription management, USA): we connect to it only when you open the subscription offer, or once payments are switched on. It then receives your random ID and your purchase details. Transfers rely on the EU Standard Contractual Clauses and the EU–US Data Privacy Framework.</li>
 <li><b>Apple</b>, <b>Google</b> or <b>Stripe</b> (web payments) process the payment under their own privacy policies.</li>
 <li><b>GitHub Pages</b> and <b>Cloudflare Pages</b> serve the test web app and may log IP addresses.</li>
-<li><b>Open Food Facts</b>: when a product isn't in our own database, your phone looks the barcode up with them directly.</li>
+<li><b>Open Food Facts</b>: when a product isn't in our own database, your phone looks the barcode up with them (France) directly. The app also loads most product photos from their server, so they see your IP address and which picture you requested.</li>
+<li><b>Google (Gmail)</b>: if you email us, your message arrives in our Gmail account.</li>
 </ul>
 
 <h2>How long we keep it</h2>
-<p>Until you delete it, or at most 12 months after you stop using the app. Products you added stay after you delete your data, with no link to you.</p>
+<p>Until you delete it, or at most 12 months after you stop using the app. Products you added stay after you delete your data, with no link to you. We back up the database weekly and keep the last four copies, so deleted data is gone from the backups after about a month at most.</p>
 
 <h2>Your rights</h2>
-<p>You can ask for a copy of your data, a correction or deletion, and you can object to its use. Delete in the app: <b>My profile → Delete my data</b>. For anything else, email the address above; we reply within 30 days. You can complain to the Hungarian data protection authority, NAIH (<a href="https://naih.hu">naih.hu</a>).</p>
+<p>You can ask for a copy of your data, a correction or deletion, and you can object to its use. Delete in the app: <b>My profile → Delete my data</b>. For anything else, email the address above; we reply within 30 days. You can complain to the Hungarian data protection authority, NAIH (<a href="https://naih.hu">naih.hu</a>), or to the authority of the EU country you live in.</p>
 <p>The app is for people aged 16 and over.</p>
 </section>
 </main>
