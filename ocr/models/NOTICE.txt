@@ -1,0 +1,4 @@
+det.onnx, rec.onnx and chars.json: PP-OCRv6 small text detection and recognition
+models by the PaddlePaddle / PaddleOCR authors (https://github.com/PaddlePaddle/PaddleOCR),
+Apache License 2.0 (LICENSE.txt). Changed for this app: only the Latin characters are
+kept and the weights are stored in 16 bits. See tools/ocr/models/make_models.py.
