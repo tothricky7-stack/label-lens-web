@@ -107574,7 +107574,7 @@ else{k=""+k
 k=b3.n(k+" more for a free Premium month.","M\xe9g "+k+" pont egy ingyenes Premium h\xf3napig.","Noch "+k+" f\xfcr einen kostenlosen Premium-Monat.")}k=A.a([m,B.b2,l,A.k(k,a4,a4,a4,a4,A.cz(a4,a4,B.h.aq(0.9),a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,a4,!0,a4,a4,a4,a4,a4,a4,a4,a4),a4,a4)],n)
 m=b4.cy
 if(m>0){m="+"+m
-k.push(new A.a7(B.mF,A.k(b3.n(m+" points waiting for checks",m+" pont ellen\u0151rz\xe9sre v\xe1r",m+" Punkte warten auf Pr\xfcfungen"),a4,a4,a4,a4,B.vS,a4,a4),a4))}m=Date.now()
+k.push(new A.a7(B.mF,A.k(b3.n(m+" points waiting for checks (usually 3 to 5 days)",m+" pont ellen\u0151rz\xe9sre v\xe1r (\xe1ltal\xe1ban 3\u20135 nap)",m+" Punkte warten auf Pr\xfcfung (meist 3 bis 5 Tage)"),a4,a4,a4,a4,B.vS,a4,a4),a4))}m=Date.now()
 l=b4.CW
 if(new A.b7(m,0,!1).ee(l)){m=A.tQ(l)
 k.push(new A.a7(B.dk,A.k(b3.n("Premium until "+m,"Premium eddig: "+m,"Premium bis "+m),a4,a4,a4,a4,B.aTc,a4,a4),a4))}q=A.a([A.d_(a4,A.aP(k,B.A,a4,B.i,B.j),B.D,a4,new A.cj(a4,a4,a4,q,o,new A.lT(B.en,B.q6,B.fC,p,a4,a4),B.ai),a4,a4,a4,B.a1W,a4),new A.cI(B.br,a4,a4,A.hI(B.a8b,B.aY4,A.k(b3.n("How do points work?","Hogyan m\u0171k\xf6dnek a pontok?","Wie funktionieren Punkte?"),a4,a4,a4,a4,a4,a4,a4),new A.b__(b6),a4),a4),B.bz,new A.b_3(this,b4,b3,b5).$3(b3.n("1 month of Premium","1 h\xf3nap Premium","1 Monat Premium"),300,!1)],n)
