@@ -25888,142 +25888,145 @@ if(r==null){r=A.bEs(a,b)
 s.p(0,p,r)
 p=r}else p=r
 return p},
-bEs(d6,d7){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,d0=null,d1="sugars_100g",d2=d6.d,d3=A.DX(d2),d4=d3.a,d5=d4.length!==0
-if(d5){if(!d3.r){s=d6.z.h(0,d1)
+bEs(d8,d9){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,d0=null,d1="sugars_100g",d2="en:cheeses",d3="proteins_100g",d4=d8.d,d5=A.DX(d4),d6=d5.a,d7=d6.length!==0
+if(d7){if(!d5.r){s=d8.z.h(0,d1)
 r=!0
-if((s==null?0:s)>=20)if(!J.o_(d6.x,B.R4.gcE(B.R4))){s=$.bqG().b
-if(!s.test(d6.c))s=s.test(d6.b)
+if((s==null?0:s)>=20)if(!J.o_(d8.x,B.R4.gcE(B.R4))){s=$.bqG().b
+if(!s.test(d8.c))s=s.test(d8.b)
 else s=r}else s=r
 else s=!1}else s=!1
 q=!s}else q=!1
-s=d6.e
+s=d8.e
 r=t.N
 p=A.cK(new A.a1(s,A.bEV(),A.V(s).i("a1<1,f>")),r)
-p.O(0,d3.b)
-o=A.bEd(d6)
+p.O(0,d5.b)
+o=A.bEd(d8)
 n=!q
 m=!1
-if(n)if(o==null){l=d6.x
+if(n)if(o==null){l=d8.x
 k=J.b5(l)
-if(!k.k(l,"en:cheeses")){j=$.bcS()
-j=!j.b.test(d6.b.toLowerCase())}else j=!0
-if(j)if(k.bz(l,B.Rn.gcE(B.Rn)))if(!k.bz(l,B.Rc.gcE(B.Rc))){l=$.bd6()
-if(!l.b.test(d6.b.toLowerCase()))if(s.length===0){l=d6.y
-if((l==null?1:l)<=3){l=d6.z.h(0,d1)
-l=(l==null?0:l)<=6}else l=m}else l=m
+if(!k.k(l,d2)){j=$.bcS()
+j=!j.b.test(d8.b.toLowerCase())}else j=!0
+if(j)if(k.bz(l,B.Rn.gcE(B.Rn)))if(!k.bz(l,B.Rc.gcE(B.Rc))){j=$.bd6()
+if(!j.b.test(d8.b.toLowerCase()))if(s.length===0){j=d8.y
+if((j==null?1:j)<=3){j=d8.z
+i=j.h(0,d1)
+if((i==null?0:i)<=6){if(k.k(l,d2)){l=j.h(0,d3)
+l=(l==null?20:l)<10}else l=!1
+l=!l}else l=m}else l=m}else l=m
 else l=m}else l=m
 else l=m
 else l=m
 m=l}else m=!0
-i=!n||s.length!==0||m
-s=d3.r
+h=!n||s.length!==0||m
+s=d5.r
 l=!(s||p.bz(0,B.Rl.gcE(B.Rl)))
-h=!1
-if(l){k=d6.x
+g=!1
+if(l){k=d8.x
 j=J.cs(k)
 if(j.bz(k,B.Re.gcE(B.Re))){if(!j.bz(k,B.R2.gcE(B.R2))){k=$.bq2()
-if(!k.b.test(d6.b.toLowerCase())){k=d6.z
+if(!k.b.test(d8.b.toLowerCase())){k=d8.z
 if(k.h(0,d1)!=null){k=k.h(0,d1)
 k.toString
-k=k<=6}else k=h}else k=h}else k=h
-h=k}}g=d6.gBj()&&!h
-f=B.b.dS(B.ahv,new A.b4P(d6))
-if(!f)d4=q&&d4.length>1
-else d4=!0
-if(d4)e=d0
-else e=o==null?d0:o.c
-d=new A.b4Z(d6,e)
-c=d.$1(d1)
-b=d.$1("salt_100g")
-a=d.$1("saturated-fat_100g")
-d4=d6.z
-a0=d4.h(0,"energy-kcal_100g")
-a1=d4.h(0,"fiber_100g")
-a2=d4.h(0,"proteins_100g")
-a3=g?B.aKm:B.aJA
-a4=a3.a
-a5=a3.b
-if(g){a6=!0
-if(l){if(!J.o_(d6.x,B.Rh.gcE(B.Rh)))if(n)if(!((c==null?0:c)>2.5)){d4=$.bqH()
-d4=d4.b.test(d6.b.toLowerCase())}else d4=a6
-else d4=!1
-else d4=a6
-a6=d4}}else a6=!1
-d4=!a6
-if(d4)if(g){l=(c==null?0:c)>5
-a7=l}else a7=!1
-else a7=!0
-if(g){a8=c==null&&a6?1:A.DS(c,0.5,8)
-a9=B.e.dt(50-35*a8-10*A.DS(a0,5,45)-5*A.DS(b,0.3,1.5),0,50)}else{l=A.DS(c,a4,a5)
-k=A.DS(b,0.3,1.5)
-j=A.DS(a,1.5,5)
-b0=A.DS(a0,150,500)
-b1=Math.min(1,(a1==null?0:a1)/6)
-a9=B.e.dt(40-15*l-10*k-10*j-5*b0+5*b1+5*Math.min(1,(a2==null?0:a2)/10),0,50)}l=A.v(p)
+k=k<=6}else k=g}else k=g}else k=g
+g=k}}f=d8.gBj()&&!g
+e=B.b.dS(B.ahv,new A.b4P(d8))
+if(!e)d6=q&&d6.length>1
+else d6=!0
+if(d6)d=d0
+else d=o==null?d0:o.c
+c=new A.b4Z(d8,d)
+b=c.$1(d1)
+a=c.$1("salt_100g")
+a0=c.$1("saturated-fat_100g")
+d6=d8.z
+a1=d6.h(0,"energy-kcal_100g")
+a2=d6.h(0,"fiber_100g")
+a3=d6.h(0,d3)
+a4=f?B.aKm:B.aJA
+a5=a4.a
+a6=a4.b
+if(f){a7=!0
+if(l){if(!J.o_(d8.x,B.Rh.gcE(B.Rh)))if(n)if(!((b==null?0:b)>2.5)){d6=$.bqH()
+d6=d6.b.test(d8.b.toLowerCase())}else d6=a7
+else d6=!1
+else d6=a7
+a7=d6}}else a7=!1
+d6=!a7
+if(d6)if(f){l=(b==null?0:b)>5
+a8=l}else a8=!1
+else a8=!0
+if(f){a9=b==null&&a7?1:A.DS(b,0.5,8)
+b0=B.e.dt(50-35*a9-10*A.DS(a1,5,45)-5*A.DS(a,0.3,1.5),0,50)}else{l=A.DS(b,a5,a6)
+k=A.DS(a,0.3,1.5)
+j=A.DS(a0,1.5,5)
+i=A.DS(a1,150,500)
+b1=Math.min(1,(a2==null?0:a2)/6)
+b0=B.e.dt(40-15*l-10*k-10*j-5*i+5*b1+5*Math.min(1,(a3==null?0:a3)/10),0,50)}l=A.v(p)
 k=l.i("ad<1>")
 j=l.i("f2<1,hR>")
 b2=A.U(new A.f2(new A.ad(p,$.y8().gQa(),k),new A.b4Q(),j),j.i("K.E"))
 B.b.da(b2,new A.b4R())
 j=A.V(b2).i("ad<1>")
-b0=j.i("K.E")
-b3=A.U(new A.ad(b2,new A.b4S(),j),b0)
-b4=A.U(new A.ad(b2,new A.b4T(),j),b0)
+i=j.i("K.E")
+b3=A.U(new A.ad(b2,new A.b4S(),j),i)
+b4=A.U(new A.ad(b2,new A.b4T(),j),i)
 l=l.i("f2<1,f>")
 b5=A.U(new A.f2(new A.ad(p,new A.b4U(),k),new A.b4V(),l),l.i("K.E"))
 B.b.ii(b5)
-b6=i?Math.max(0,25-B.b.tD(b2,0,new A.b4W())-b5.length):10
-l=d6.y
-if(l==null)l=d5&&n?d0:d3.f
+b6=h?Math.max(0,25-B.b.tD(b2,0,new A.b4W())-b5.length):10
+l=d8.y
+if(l==null)l=d7&&n?d0:d5.f
 if(l==null)l=m&&o!=null?o.a:d0
-if(l==null){if(m)l=J.o_(d6.x,B.R3.gcE(B.R3))?1:3
+if(l==null){if(m)l=J.o_(d8.x,B.R3.gcE(B.R3))?1:3
 else l=d0
 b7=l}else b7=l
-if(b7==null)b7=!d4||J.o_(d6.x,B.R8.gcE(B.R8))?4:d0
-d4=b7==null
-if(d4)b8=5
+if(b7==null)b7=!d6||J.o_(d8.x,B.R8.gcE(B.R8))?4:d0
+d6=b7==null
+if(d6)b8=5
 else{l=B.az2.h(0,b7)
 b8=l==null?5:l}b9=!n||m?10:4
 c0=A.a([],t.F6)
-if(!d3.w)if(m){l=o==null?d0:o.b
+if(!d5.w)if(m){l=o==null?d0:o.b
 l=l===!0}else l=!1
 else l=!0
 if(l){b9-=5
 c0.push(B.Qa)}else if(s){b9-=2
-c0.push(B.Qb)}if(d3.x){b9-=5
-c0.push(B.uJ)}if(d3.y){b9-=3
+c0.push(B.Qb)}if(d5.x){b9-=5
+c0.push(B.uJ)}if(d5.y){b9-=3
 c0.push(B.Qc)}b9=Math.max(0,b9)
-if(a7)c0.push(B.Qd)
-c1=g?d0:A.bE0(d6,s)
+if(a8)c0.push(B.Qd)
+c1=f?d0:A.bE0(d8,s)
 s=c1!=null
 if(s)c0.push(c1)
 l=A.am(t.TJ)
 if(n&&!m)l.C(0,B.iN)
-if(f)l.C(0,B.kJ)
-if(d4)l.C(0,B.LZ)
-c2=B.e.aU(a9+b6+b8+b9)
-if(a7)c2=Math.min(c2,49)
-if(s){d4=c1===B.oy||c1===B.uK?45:40
-c2=Math.min(c2,d4)}c3=new A.b4Y()
-d4=c3.$3(c,a4,a5)
-s=c3.$3(b,0.3,1.5)
-n=c3.$3(a,1.5,5)
-k=g?c3.$3(a0,15,45):c3.$3(a0,150,500)
-c4=A.a([new A.jY("sugar",c,"g",d4),new A.jY("salt",b,"g",s),new A.jY("satFat",a,"g",n),new A.jY("calories",a0,"kcal",k)],t.u5)
-k=A.cK(d6.f,r)
-if(d5)k.O(0,d3.c)
-d4=A.cK(d6.r,r)
-if(d5)d4.O(0,d3.d)
-d4.nC(k)
-if(!B.b.k(d6.w,"en:non-vegan"))c5=d5&&!d3.e
+if(e)l.C(0,B.kJ)
+if(d6)l.C(0,B.LZ)
+c2=B.e.aU(b0+b6+b8+b9)
+if(a8)c2=Math.min(c2,49)
+if(s){d6=c1===B.oy||c1===B.uK?45:40
+c2=Math.min(c2,d6)}c3=new A.b4Y()
+d6=c3.$3(b,a5,a6)
+s=c3.$3(a,0.3,1.5)
+n=c3.$3(a0,1.5,5)
+k=f?c3.$3(a1,15,45):c3.$3(a1,150,500)
+c4=A.a([new A.jY("sugar",b,"g",d6),new A.jY("salt",a,"g",s),new A.jY("satFat",a0,"g",n),new A.jY("calories",a1,"kcal",k)],t.u5)
+k=A.cK(d8.f,r)
+if(d7)k.O(0,d5.c)
+d6=A.cK(d8.r,r)
+if(d7)d6.O(0,d5.d)
+d6.nC(k)
+if(!B.b.k(d8.w,"en:non-vegan"))c5=d7&&!d5.e
 else c5=!0
 s=t.wz
 c6=A.a([],s)
 c7=A.a([],s)
-for(s=d7.a,s=s.gV(s);s.q();){r=s.gL()
+for(s=d9.a,s=s.gV(s);s.q();){r=s.gL()
 if(k.k(0,r))c6.push(new A.kX("allergen",r,d0))
-else if(d4.k(0,r))c7.push(new A.kX("trace",r,d0))}c8=d2.toLowerCase()
-c9=(d6.b+" "+c8).toLowerCase()
-for(d2=d7.d,d2=d2.gV(d2);d2.q();){s=d2.gL()
+else if(d6.k(0,r))c7.push(new A.kX("trace",r,d0))}c8=d4.toLowerCase()
+c9=(d8.b+" "+c8).toLowerCase()
+for(d4=d9.d,d4=d4.gV(d4);d4.q();){s=d4.gL()
 r=!1
 switch(s){case"lactose":if(!k.k(0,"en:milk")){n=$.bpP()
 n=n.b.test(c8)}else n=!0
@@ -26035,13 +26038,13 @@ break
 case"polyols":if(!p.bz(0,$.bkV.gcE($.bkV))){r=$.bqe()
 r=r.b.test(c8)}else r=!0
 break
-default:break}if(r)c6.push(new A.kX("intolerance",s,d0))}if(d7.e){d2=A.blD(d6).a
-if(d2===B.k3)c7.push(B.aGH)
-else if(d2===B.e7)c7.push(B.aGI)}if(d7.b&&c5)c6.push(B.aGJ)
-if(d7.c&&c!=null&&c>a5)c6.push(new A.kX("sugar",d0,c))
-if(c6.length===0)d2=c2
-else{d2=B.b.dS(c6,new A.b4X())?40:10
-d2=Math.min(c2,d2)}return new A.fw(c2,d2,A.a([new A.rP("nutrition",a9,50),new A.rP("additives",b6,25),new A.rP("processing",b8,15),new A.rP("quality",b9,10)],t.rH),b3,b4,b5,c0,c4,b7,d6.gBj(),f,a7,l,k,d4,c6,c7)},
+default:break}if(r)c6.push(new A.kX("intolerance",s,d0))}if(d9.e){d4=A.blD(d8).a
+if(d4===B.k3)c7.push(B.aGH)
+else if(d4===B.e7)c7.push(B.aGI)}if(d9.b&&c5)c6.push(B.aGJ)
+if(d9.c&&b!=null&&b>a6)c6.push(new A.kX("sugar",d0,b))
+if(c6.length===0)d4=c2
+else{d4=B.b.dS(c6,new A.b4X())?40:10
+d4=Math.min(c2,d4)}return new A.fw(c2,d4,A.a([new A.rP("nutrition",b0,50),new A.rP("additives",b6,25),new A.rP("processing",b8,15),new A.rP("quality",b9,10)],t.rH),b3,b4,b5,c0,c4,b7,d8.gBj(),e,a8,l,k,d6,c6,c7)},
 yu:function yu(a,b){this.a=a
 this.b=b},
 vk:function vk(a,b){this.a=a
@@ -144426,7 +144429,7 @@ s($,"bOD","bde",()=>A.a2("cukor|zucker|sugar|(?<!\\p{L})(?:sucre|zucchero|az[u\x
 s($,"bNN","bd7",()=>A.a2("er[iy]th?rit|x[iy]lit|stevi|szt\xedvia|allulos|birken|ny\xedrfa|sweetener|s\xfc\xdfstoff|\xe9des\xedt\u0151szer|zuckerfrei|zuckerersatz|ohne zucker|sugar[- ]?free|cukormentes|cukorhelyettes\xedt\u0151|bonbon|cukorka|dragee|muffin|salat|sal\xe1ta|(?<!\\p{L})mix(?!ed)|vegane? hon|m[u\xfc]e?sli|m\xfczli|senf|mustard|must\xe1r|sauce|sz\xf3sz|schrift",!0,!1,!0))
 s($,"bOJ","bqL",()=>A.a2("(?:ahorn|agaven?|reis|zuckerr\xfcben|kokosbl\xfcten|dattel|grafschafter)[- ]?(?:sirup|syrup|dicksaft)|(?:maple|agave|rice|golden|date) syrup|(?:juhar|ag\xe1v\xe9|rizs|datolya)[- ]?szirup|sirop d.(?:\xe9rable|agave)|sciroppo d.(?:acero|agave)",!0,!1,!0))
 s($,"bMy","bpb",()=>A.a2("^[^,]*(?:datteln|(?<!\\p{L})dates|dattes|datolya|datle|getrocknete|sz\xe1r\xedtott|dried)",!0,!1,!0))
-s($,"bNM","bd6",()=>A.a2("margarin|spread|blend|kever\xe9k|kr\xe9m|\xedzes\xedt|flavou?r|fokhagym|garlic|herb|gy\xf3gyn\xf6v\xe9ny|light|k\xf6nny\u0171|cs\xf6kkentett|reduced|with |\xedz\u0171|\\+|olvasztott|\xf6mlesztett|processed|gy\xfcm\xf6lcs|fruit|van\xedlia|vanill|csokol|choco|kaka\xf3|puding|pudding|desszert|dessert|n\xf6v\xe9nyi|veg\xe1n|vegan|plant|anal\xf3g|k\xe1v\xe9|coffee|eper|barack|m\xe1lna|\xe1fonya|m\xe9zes|\xe9des\xedtett|sweetened|geschmack|aroma|zubereitung|mischung|streichzart|streichfein|schmelz|frucht|erdbeer|himbeer|heidelbeer|kirsch|marille|pfirsich|aprikose|banane|mango|zitrone|vanill|schoko|kakao|kaffee|honig|karamell|stracciatella|ges\xfc\xdft|gezuckert|pflanzlich|ersatz|frisch ?k\xe4se-?zub",!0,!1,!0))
+s($,"bNM","bd6",()=>A.a2("margarin|spread|blend|sauce|so\xdfe|sosse|sz\xf3sz|dip(?!\\p{L})|m\xe1rtogat\xf3s|kever\xe9k|kr\xe9m|\xedzes\xedt|flavou?r|fokhagym|garlic|herb|gy\xf3gyn\xf6v\xe9ny|light|k\xf6nny\u0171|cs\xf6kkentett|reduced|with |\xedz\u0171|\\+|olvasztott|\xf6mlesztett|processed|gy\xfcm\xf6lcs|fruit|van\xedlia|vanill|csokol|choco|kaka\xf3|puding|pudding|desszert|dessert|n\xf6v\xe9nyi|veg\xe1n|vegan|plant|anal\xf3g|k\xe1v\xe9|coffee|eper|barack|m\xe1lna|\xe1fonya|m\xe9zes|\xe9des\xedtett|sweetened|geschmack|aroma|zubereitung|mischung|streichzart|streichfein|schmelz|frucht|erdbeer|himbeer|heidelbeer|kirsch|marille|pfirsich|aprikose|banane|mango|zitrone|vanill|schoko|kakao|kaffee|honig|karamell|stracciatella|ges\xfc\xdft|gezuckert|pflanzlich|ersatz|frisch ?k\xe4se-?zub",!0,!1,!0))
 s($,"bMG","bcS",()=>A.a2("kr\xe4uter|knoblauch|b\xe4rlauch|schnittlauch|chili|pfeffer|paprika|tr\xfcffel|tomate|gew\xfcrz|(?<!\\p{L})mit(?!\\p{L})",!0,!1,!0))
 s($,"bNO","bq3",()=>A.a2("(?<!\\p{L})mix|kever\xe9k|keny\xe9r|bread|brot|ravioli|tortell|gnocchi|instant|sz\xf3sz|sauce|so\xdfe|sosse|pesto|sajt|cheese|k\xe4se|huhn|chicken|csirk|asia|\xe1zsiai|(?<!\\p{L})ei(?!\\p{L})|(?<!\\p{L})eier|uovo|toj\xe1s|egg|creme|cream|krem|p\xf6rk\xf6lt|ger\xf6stet|roasted|gebrannt|salz|salted|s\xf3zott|s\xf3s|drink|gelier|dragee|cukorka|riegel|bar(?!\\p{L})|snack|chips|waffel|puffer|pudding|zitron|lemon|citrom|minze|mint|ingwer|ginger|gy\xf6mb\xe9r|probier|cappuc|latte",!0,!1,!0))
 s($,"bNL","bq2",()=>A.a2("kaka\xf3|kakao|cocoa|choco|csoki|schoko|k\xe1v\xe9|kaffee|coffee|latte|cappuc|vanil|eper|erdbeer|strawberr|ban\xe1n|banan|gy\xfcm\xf6lcs|frucht|fruit|zab|hafer|soja|sz\xf3ja|mandel|mandula|kokos|k\xf3kusz|(?<!\\p{L})reis|rizs",!0,!1,!0))
