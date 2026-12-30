@@ -9,7 +9,7 @@
 20171841	tartines croustillantes au seigle	Maître Jean Pierre
 20095291	Schokolade Ecuador Edelbitter 70% Cacao	J. D. Gross (Lidl)	Cioccolato fondente
 20003166	Haferflocken	Crownfield
-20002183	Зърнесто прясно сирене	Milbona
+20002183	Cottage cheese	Milbona
 20815394	Nuss-Frucht-Mix	Alesto	Mix di frutta secca
 4014400400007	Toffifee 15er	Storck
 4335619185227	Agavensirup	Maribel	Sirop d'Agave du Mexique
@@ -56,7 +56,7 @@
 20159917	Cornflakes	Crownfield
 20534455	Dried Soft Apricots	Alesto
 4056489254157	bio organic oat flakes	Crownfield
-20816445	LIDL Alesto Nuts Royal XXL naturbelassen 500g 5.49€ 1kg 10.98€	Alesto
+20816445	LIDL Alesto Nuts Royal XXL naturbelassen 500g	Alesto
 40084701	Kinder-Schokolade	Ferrero
 4056489424925	Creamy peanut butter	Maribel	Smooth Peanut Butter
 20166090	Kidney Bohnen	Freshona
@@ -165,7 +165,7 @@
 4056489027263	Apfelmus	Vergers Gourmands
 4068706894343	Highprotein Crunchy Muesli White Chocolate with Sweetener & Blueberry	Golden Bridge	Crunchy muesli
 20026370	Weinblätter gefüllt	Eridanous
-20164041	LIDL FRESHONA ITALIAMO Sugo al pomodoro con basilico 700g 0,89€ 1l 1.27€	Italiamo
+20164041	LIDL FRESHONA ITALIAMO Sugo al pomodoro con basilico 700g	Italiamo
 4001954161010	Irische Butter	Kerrygold
 20856090	Mais Kasten 04	Dennree	Maïs doux bio Freshona
 4003247102304	Vita Coco	FAUSER VITAQUELLWERK Kommanditgesellschaft (GmbH & Co.)
@@ -216,7 +216,7 @@
 20425562	Pesto Rosso	Deluxe
 20475598	Chickpeas in Water	Freshona
 4056489135623	Rapsöl	Vita d'Or
-4104420231658	Alnatura Linsenwaffeln 4104420231658 Bio Linsenwaffeln mit Salz, glutenfrei	Alnatura
+4104420231658	Alnatura Linsenwaffeln	Alnatura
 4335619337817	Almond Drink plant-based	Vemondo
 20051389	Delikatess Mayonnaise	Kania	Mayonnaise
 40193151	Der Sahnige	Exquisa
@@ -258,11 +258,11 @@
 20918279	Bio Knäckebrot	Lidl
 4008258107010	Cashew Kerne Nüsse	Seeberger
 4008400401829	Nutella Nuss-Nugat-Creme	Ferrero
-4056489764762	Maribel/Lidl Heidelbeer Konfitüre extra 4056489764762	Maribel
+4056489764762	Maribel/Lidl Heidelbeer Konfitüre extra	Maribel
 4061458055734	Eiweißbrot	Goldähren
 4066447646283	Kokosöl	dmBio
 3281780893915	Mon Taboulé Oriental	Pierre Martinet
-20017675	Butter salzig (0%		Pilos unt sarat
+20017675	Butter salty 80%		Pilos unt sarat
 4000607852008	Dark Chocolate	Schogetten
 4012200040263	Gurkentopf	Kühne
 4017100370007	Leibniz Butterkeks	Bahlsen
@@ -273,7 +273,7 @@
 20042905	Butterkeks der Klassiker	Sondey	Petit beurre
 20143855	Champignons geschnitten 3. Wahl	Freshona
 20198114	Double Concentré de Tomates	Baresa	Tomatenpuree
-20333737	Alesto Cashew-Erdnuss-Mix Honig & Salz 200g 2.29€ 1kg 11.45€	Alesto
+20333737	Alesto Cashew-Erdnuss-Mix Honig & Salz 200g	Alesto
 40084725	Milchschnitte Einzelpackung	Kinder
 4068706894350	HIGH PROTEIN CRUNCHY MUESLI	Golden Bridge
 4335619096431	Soja Classic Ohne Zuckerzusatz	LIDL
@@ -286,7 +286,7 @@
 3229820019307	Flocons d'avoine	Bjorg
 20003937	Bolognese	Combino
 20103347	Frischkäse	Milbona	Ervas finas
-20110970	Сусамов тахан	Kania
+20110970	Tahini	Kania
 20144302	Natural Yogur
 20226572	Kräuter - Salatkräuter, gefriergetrocknet	Kania	Persillade provençale
 4056489369820	fromage de chèvre	Chêne D'argent
@@ -321,7 +321,7 @@
 3272770015523	FETA AOP GRECQUE	ISLOS
 8000500435731	Eat Natural Protein Erdnüsse, Mandeln & Salted Caramel	Eat Natural	Protéines cacahuètes, amandes, caramel & sel de mer
 20004279	Stangenspargel	Freshona	White Asparagus
-20431488	Доматен сос със сирене Пекорино Романо ЗНП	Combino
+20431488	Pastasauce alla Calabrese	Combino
 20561338	Kokosmilch fettreduziert	Freshona	coconut milk
 4000405004968	Veganer Schinken-Spicker Mortadella	Rügenwalder Mühle
 4008258150108	Nüsse-Nusskernmischung	Seeberger
@@ -367,7 +367,7 @@
 20507664	Olive oil	Primadonna
 4008258158005	Trail Mix Salzig-Fruchtig	Seeberger
 4014500520179	Protein pudding Caramel	Zott
-4017100376108	Bahlsen Kipferl 4017100376108 Haselnuss-Mürbegebäck mit Vanillegeschmack	Bahlsen
+4017100376108	Bahlsen Kipferl	Bahlsen
 4019300168095	Milder Sky	Exquisa
 4056489192930	Rest Parmigiano Reggiano gehobelt	Milbona	Parmigiano Reggiano AOP en copeaux
 4056489440628	Instant Kaffee	Bellarom
@@ -437,7 +437,7 @@
 4335619030954	NO MILK HAFER 3,5% Fett	Vemondo
 4335619030961	No Milk	Vemondo
 4335619375895	Körniger Frischkäse	Milbona
-20110475	Παστέλι με σουσαμι	Eridanous
+20110475	Sesame bar	Eridanous
 20196301	Cornichons	Freshona
 4000405005026	Veganes Mühlen Cordon Bleu	Rügenwalder Mühle
 4000446011376	High Protein Eiweißbrot	Mestemacher
@@ -451,7 +451,7 @@
 4002971283808	High Protein Chocolate Mousse	Ehrmann
 4008100151611	Chucrut al estilo bávaro	Hengstenberg GmbH & Co. KG
 4013159604599	Nudeln Spaghetti	BARESA
-4068706493409	TRADER JOE'S Cranberries Gesüßt und getrocknet. Dauertiefpreis 1.99€ 200g Beutel 1kg 9.95€	Trader Joe's
+4068706493409	TRADER JOE'S Cranberries Gesüßt und getrocknet. Dauertiefpreis	Trader Joe's
 40879260	Bonbons à l'eucalyptus	Amanie
 4104420054004	Maiswaffeln	Alnatura
 4104420239340	Mais Chips natur	ALNATURA
@@ -467,7 +467,7 @@
 4003586101310	Chipsfrisch ungarisch	funny-frisch
 4008258120002	Just roasted not salted	Seeberger
 40084015	Duplo Einzelriegel	Ferrero
-4026913121706	Öma California Bio-Frischkäse 4026913121706 Bio-Frischkäse Doppelrahmstufe 70% Fett	Oma	Oma California smeerkaas natuur
+4026913121706	Öma California Bio-Frischkäse	Oma	Oma California smeerkaas natuur
 4056489142560	Kurkuma gemahlen	Kania
 4056489187813	Bio Körniger Frischkäse	Milbona
 4056489329954	Tortitas Bolachas de Arroz con Sal	LIDL
@@ -491,14 +491,13 @@
 20005627	Salzstangen	Snack Day
 20026752	Piri-Piri	Sol&Mar
 20202866	Premium Müsli mit Früchten und Kernen		premium müsli
-20531072	Готварска сметана 22%	Milbona
 20561864	Soba Nudeln	Vitasia
 20713232	Rote Beete Bio	Bio Organic	Betteraves rouges bio
 20917289	Fettarmer Kefir mild 1,5% Fett	Milbona
 4000417018007	Alpenmilch	Ritter Sport
 4000417026002	Nugat	Ritter Sport
 4001518117316	Prinzenrolle Schoko	De Beukelaer
-4017100706004	Lorenz Saltletts Sticks 250g 0.99€ 1kg 3.96€	Lorenz
+4017100706004	Lorenz Saltletts Sticks 250g	Lorenz
 4044889004106	Edel Bitter 100% + cacao nibs	Vivani
 4056489110125	Creme Joghurt Stracciatella	Envia
 4056489737483	Feta	LIDL
@@ -570,7 +569,7 @@
 4056489206026	Eiweißreiches Weizenvollkornbrot	Grafschafter
 4056489264705	Thyme Honey from the Aegean Islands	Eridanous
 4056489406846	High protein vanilla pudding	Milbona
-4056489441007	ITALIAMO Crema Orange 250-ml Flasche 1.69€ 1l 6.76€	Italiamo	Crema con « aceto balsamico di modena I.G.P » all’ arancia
+4056489441007	ITALIAMO Crema Orange 250-ml Flasche	Italiamo	Crema con « aceto balsamico di modena I.G.P » all’ arancia
 4056489703969	Magertopfen	Milbona
 4056489996835	High Protein Pudding Chocolate	LIDL
 4104060030772	Bio-Skyr Natur	ANDECHSER NATUR
@@ -641,7 +640,7 @@
 4056489510680	Pistachios with milk chocolate	Italiamo
 4056489541806	Tahini, Sesammus mit Honig	Eridanous
 4056489762294	Sport mix Nussmischung	Alesto
-4061462542046	ALDI MILSANI Speisequark Magerstufe 0,3 % Fett Aus der Kühlung 0.99€ 500g Becher 1kg 2.98€	Milsani
+4061462542046	ALDI MILSANI Speisequark Magerstufe 0,3 % Fett Aus der Kühlung	Milsani
 4099498000063	Vegane Salami Baguette-Style	Billie Green
 4335619007680	High protein granola	Crownfield
 4335619129115	Mandel blanchiert & gemahlen	Belbake
@@ -666,7 +665,7 @@
 4056489796404	ricoota lidl	LIDL
 4056489896364	Low Fat Cottage Cheese	Lidl
 4061458021630	Edelbitter-Schokolade 85 % Cacao	Moser Roth
-4061459133271	ALDI MYVAY Bio-Haferdrink Natur Kontrolliert ökologische Erzeugung 0.90€ 1-L-Packung Liter	ALDI MYVAY
+4061459133271	ALDI MYVAY Bio-Haferdrink Natur Kontrolliert ökologische Erzeugung	ALDI MYVAY
 4067796000283	Müsli Crunchy, Hafer	dmBio
 4335619069961	Bio Organic Ketchup	Kania
 4337256112925	Körniger Frischkäse	REWE Bio
@@ -715,7 +714,7 @@
 4056489687610	Bio Hafer Drink - Kakao	Vemondo	Boisson au cacao et à l'avoine
 4056489687665	Bio Vanille	Vemondo
 4056489973935	High protein cottage cheese	Milbona
-4061462842986	Milsani H-Vollmilch 3,5 % Fett 4061462842986 H-Vollmilch	Milsani
+4061462842986	Milsani H-Vollmilch 3,5 % Fett	Milsani
 4061464811218	Haferdrink ungesüßt	Aldi
 4065019146282	High protein pudding	Milsani
 4066447530209	Müsli Beeren Crunchy	dmBio	beeren crunchy
@@ -744,7 +743,7 @@
 20300623	Arrabbiata	Combino
 20332419	Salmone selvaggio rosso affumicato Sockeye	Nautica
 20422684	Müsli-Riegel Schoko	Crownfield
-20469320	LIDL ITALIAMO Kirschtomaten-Sauce Salsa di pomodoro 330g Flasche 1.29€ 1kg 3.91€	Italiamo	Cherry tomaten saus
+20469320	LIDL ITALIAMO Kirschtomaten-Sauce Salsa di pomodoro 330g Flasche	Italiamo	Cherry tomaten saus
 20621377	Choco Shells	Crownfield
 4000400002686	Brunch - Feine Kräuter	Brunch
 4000405002476	Vegane Mühlen Salami - Feinschmecker Art	Rügenwalder Mühle
@@ -860,7 +859,7 @@
 5411188119098	Natur mit Kokosnuss	alpro
 20009687	Tomato Puree Double Concentrate	Baresa
 20240059	Strauchtomaten	Bio Organic
-20382506	Kondensmilch, gezuckert 2*	Kuljanka
+20382506	Kondensmilch, gezuckert 2	Kuljanka
 20404987	Alaska Seelachs	Ocean Sea
 4000405001684	Vegane Mühlen Frikadellen	Mühlen
 4000405004982	Veganer Schinken Spicker Bunte Paprika	Rügenwalder Mühle
@@ -868,7 +867,7 @@
 4002359016745	Nouilles en nid	SUZI WAN
 4002724000775	Alsan Bio-Margarine (gold)	Alsan
 4008404001018	Brot Mein Knusperbrot Roggen	Leicht & Cross
-4009491022016	VALENSINA Orange 100 % Saft aus Konzentrat -48 % UVP 2.49€ 1.29€ 1-L-Flasche Liter 1.29€ Z	Valensina
+4009491022016	VALENSINA Orange 100 % Saft aus Konzentrat -48 % UVP	Valensina
 4009900546089	Skittles Taste The Rainbow Fruits 136g	Skittles
 4017100122910	Butterkeks 30% weniger Zucker	Leibniz
 40198668	Burger Style Chipotle	Kühne
@@ -889,7 +888,7 @@
 4067796194685	Knuspermüsli, Kerne & Saaten Granola	dmBio
 4067796251999	Tofu, natur	dmBio
 4068261049769	skyr Maracuja High Protein	Milsani	High Protein Skyr Maracuja
-4071800047812	Harry Dinkel Sandwich 4071800047812 Dinkelsandwichbrot	Harry
+4071800047812	Harry Dinkel Sandwich	Harry
 4104420139565	Mais Amaranth Waffeln	Alnatura
 4260463470116	Duo Creme	Gamberina
 4335619015005	Gefüllte Frischei Waffeln mit Kakao-Haselnussgeschmack-Füllung	Lidl	Гофрети с глазура
@@ -1034,19 +1033,19 @@
 4075600058634	Gemüse-Maultaschen	Bürger
 4099498000018	Vegane Salami - Klassik	Billie Green
 4104420180369	Beerenmüsli	Alnatura
-4260718292487	rossmann KoRo Bio Oat Bar Peanut Chocolate 60 g (1 kg = 33,17 €) 1.99€	KoRo
+4260718292487	rossmann KoRo Bio Oat Bar Peanut Chocolate 60 g	KoRo
 4335619023352	Crunchy Burger con lenticchie, zucca e pomodori secchi	Vemondo
 4335619096455	Soja Heidelbeere	Vemondo
-4337256447584	REWE Bio Hafer Cookies 4337256447584 Knusprige Cookies mit Bio Haferflocken	REWE Bio
+4337256447584	REWE Bio Hafer Cookies	REWE Bio
 4388844216297	Edel-Bitter Schokolade Kakao 85 %	REWE Bio
 5449000223555	Coca-Cola Zero Koffeinfrei	Coca-Cola Company	Coca Cola Zéro Sucres Zéro Caféine
 5411188110835	Alpro Mandeldrink, Original 1L	Danone Belux nv
 5411188112709	Geröstete Mandel Ohne Zucker	alpro
 5411188118961	Alpro Joghurtalternative auf Sojabasis, Natur mit Mandeln, 500 g, 31	Danone Belux nv	Nature aux Amandes - Végétal soja & amande
-3800102702010	Тунквана вафла с какаова глазура	Боровец
+3800102702010	Wafer Boroves	Боровец
 20002602	Schmelzkäse	Milbona
 20003142	Weizenmehl Type 405	Belbake
-20034177	LIDL Realforno Cantuccini sweet biscuits with almonds 300g 1.69€ 1kg 5.63€	Italiamo	Cantuccini alle mandorle
+20034177	LIDL Realforno Cantuccini sweet biscuits with almonds 300g	Italiamo	Cantuccini alle mandorle
 20103606	Asia - Bambus Sprossen	Vitasia
 20115777	Milchschokoladen Reiswaffeln	Sondey	Gallette di riso - Cioccolato al latte
 20118761	Macadamia		Орехи макадамия
@@ -1077,7 +1076,7 @@
 4056489872788	5 Cereales	LIDL
 4056489978916	High Protein napój mleczny smak waniliowy	Pilos
 4056489996828	HIGH PROTEIN PUDDING VANILLA FLAVOUR	Milbona
-4061458176323	GOLDÄHREN Das Pure 400 g € 1,99 Packung (1 kg = € 4,98) inkl. MwSt. Haferbrot Je 400-g-Pac	Goldähren
+4061458176323	GOLDÄHREN Das Pure 400 g	Goldähren
 4061461724146	Greek Style Flame Baked Flatbreads	Village Bakery
 4066447584059	Reiswaffeln, Sesam	dmBio
 4066447673012	Mandelmus Braun	dmBio
@@ -1144,12 +1143,12 @@
 41047231	bayrisch süßer Hausmachersenf	Händlmaier
 4335619082526	Cookies Double Chocolate	Sondey
 4335619185586	Barista Hafer	Vemondo
-3023470001015	St Michel Galettes au bon beurre 3023470001015 Galette mit reiner Butter (Butterkekse)	saint michel	Galettes St Michel au beurre 4X5 - 130g
+3023470001015	St Michel Galettes au bon beurre	saint michel	Galettes St Michel au beurre 4X5 - 130g
 3564700568903	primfrais	Les Croisés
 5410126004021	DINOSAURUS Chocolat	Lotus
 8410076801180	Crunchy oats&honey	Nature Valley
 8000500426494	Nutella Plant-Based	Ferrero
-3178530402988	Bonne Maman Tartelettes citron 3178530402988 Zitronentörtchen	Bonne Maman	Tartelettes Citron
+3178530402988	Bonne Maman Tartelettes citron	Bonne Maman	Tartelettes Citron
 87157215	Tomato Ketchup	Heinz
 3245412542657	Sardinen Fisch in Sonnenblumenöl	Carrefour	Sardines à l'huile de tournesol
 20005795	Edelrahm-Ganze-Mandel	Fin Carré
@@ -1164,7 +1163,7 @@
 4000539670602	Goldhasen Edelbitter 60%	Lindt
 4000539671203	Goldhase	Lindt GOLDHASE
 4001242108239	Hot Cheese Dip!	Chio
-4001518117019	Griesson Chocolate Mountain Cookies Crispy Brownie 4001518117019 Mürbegebäck mit Zartbitte	Chocolate Mountains
+4001518117019	Griesson Chocolate Mountain Cookies Crispy Brownie	Chocolate Mountains
 40081410	KNAX Gewürzgurken	Hengstenberg
 4008366015498	Tagliatelle Wildlachs	Frosta
 4008400301020	Duplo Riegel 10er-Pack	Ferrero
@@ -1189,7 +1188,7 @@
 4056489884255	Alpenmilch	Milbona
 4056489957706	Thunfisch filets	Nixe
 4056489994350	Dinkel Sandwich	Gräfschaftter
-4061458028820	Milsani Joghurt mild 3,5 % Fett 4061458028820	Milsani
+4061458028820	Milsani Joghurt mild 3,5 % Fett	Milsani
 4061458244404	Griechischer Joghurt	Aldi
 4061459208078	Edelbitter- Schokolade	Aldi
 4061459957396	4 High Protein Flame Baked Flatbreads	Village Bakery
@@ -1252,7 +1251,7 @@
 40874807	Hähncheninnenfilets	Metzgerfrisch
 4099200018850	Gorgonzola	Cucina nobile	Gorgonzola dolce
 4099200401355	6 Eier	Aldi	Eier
-4104060011245	Andechser Natur Jogurt mild - Natur 3,8 % Fett 4104060011245 demeter Joghurt mild mit 3,8 	Andechser Natur
+4104060011245	Andechser Natur Jogurt mild - Natur 3,8 % Fett	Andechser Natur
 4104060028656	Reibekäse, würzig, 45 % (Bio) Laktosefrei	Andechser Molkerei Scheitz GmbH
 4104420071940	Pink Grapefruit Direktsaft	Alnatura
 4104420073746	Weidemilch Schlagsahne	Alnatura
@@ -1351,7 +1350,7 @@
 4388844018549	Schmand 24% Fett	REWE Bio
 4388844280625	Hirschmedaillons	REWE Feine Welt
 4000393061028	Salami-Scheibchen	Redlefsen
-4000398255101	LIDL Dorfmühle Oberschwäbische Land-Nudeln Dinkel 500g 1.99€ 1kg 3.98€	Buck Nudelspezialitäten
+4000398255101	LIDL Dorfmühle Oberschwäbische Land-Nudeln Dinkel 500g	Buck Nudelspezialitäten
 4000405003084	Mühlen Mett Zwiebelmettwurst	Rügenwalder Mühle
 4000789209713	Frisch vom Hähnchen - Unterschenkel	Gut Ponholz
 4000789418634	Chicken Wings. Hähnchenflügel, geteilt, gewürzt, frisch	Geflügelschlachterei Steinfeld
@@ -1440,12 +1439,12 @@
 4008366017171	Frosta Veggie Hähnchen Paella	Frosta
 4008466077013	Frankfurter Würstchen	Heinz Wille
 4008467033353	Garnelen Classic	Costa
-4008471492825	Söbbeke Bio Rahmjoghurt mild 10 % 4008471492825 Bio Rahmjoghurt mild 10 % Fett	Paul Söbbeke
+4008471492825	Söbbeke Bio Rahmjoghurt mild 10 %	Paul Söbbeke
 4008471500216	Bio Speisequark Magerstufe	Söbbeke
 4008471500223	Bio Speisequark 40% Fett i. Tr.	Söbbeke
 4008471500575	Bio Schmand	Söbbeke
-4008471503996	Söbbeke Bio-Joghurt mild Vanille 4008471503996 Bio-Joghurt mild Vanille	Söbbeke
-4008471507925	Söbbeke Bio Cremejoghurt mild Himbeere 4008471507925 Bio Joghurt mild Himbeere	Söbbeke
+4008471503996	Söbbeke Bio-Joghurt mild Vanille	Söbbeke
+4008471507925	Söbbeke Bio Cremejoghurt mild Himbeere	Söbbeke
 4008471510086	Bio Gouda	Söbbeke
 4008471510406	Bio Gouda gerieben	Söbbeke
 4008533208142	Sport-Salami	Bauerngut
@@ -1648,7 +1647,7 @@
 4101720003084	Feinster Lachs Gravad	Stührk
 4101720003305	Feinster Lachs gravad	Stührk
 4103550018016	Pesca d'oro	Flott
-4104060000065	Andechser Natur 3,8 % Bio-Joghurt 4104060000065 Bio-Joghurt mild mit 3,8 % Gett	Andechser
+4104060000065	Andechser Natur 3,8 % Bio-Joghurt	Andechser
 4104060011641	Bio Camembert	Andechser Natur
 4104060025990	Bio-Schmand	Andechser Natur
 4104060028243	Bio-Jogurt mild Blaubeere	Andechser Natur
@@ -1685,7 +1684,7 @@
 4250421973254	Fruchtjoghurt mild Sauerkirsche	Lobetaler Bio
 4250996901621	Bulgarischer Ziegenkäse	Donka
 4251099500353	Milasam	Alete
-4260026010636	6 Bio-Eier, M 4260026010636	Erzeugergemeinschaft Fürstenhof
+4260026010636	6 Bio-Eier, M	Erzeugergemeinschaft Fürstenhof
 4260026432506	Gläserne Molkerei Bio süßrahmbutter	Gläserne Mölkerei
 4260026433510	Weichkäse	Gläserne Molkerei
 4260046740377	Bio Räucherlachs	Norfisk Delikatessen
@@ -1905,7 +1904,7 @@
 4000405001752	Vegane Mühlen Bratwurst	Rügenwalder Mühle
 4000405003435	Rügenwalder Grobe Teewurst	Rügenwalder
 4000405005231	Vegetarische Mühlen Frikadellen - auf Basis von Weizen	Rügenwalder Mühle
-4000417932006	61%	Ritter sport
+4000417932006	Schokolade Cacao selection	Ritter sport
 4000417938008	81% Die Starke mit Kakao aus Ghana	Ritter Sport	Ritter sport cacao selection
 4000446016456	Weizen Pita	Mestemacher
 4000503282008	Curry King XXL Extra viel	Meica
@@ -1978,7 +1977,7 @@
 4008088520591	Sesamsaat geschält	Kluth
 4008100168565	Tomaten-Sugo Kräuter	Oro di Parma
 4008258293003	Datteln	Seeberger
-4008258528020	EDEKA hayunga Seeberger Popcorn-Mais 500g 2,19 € 4,38 €/kg	Seeberger
+4008258528020	EDEKA hayunga Seeberger Popcorn-Mais 500g	Seeberger
 4008298013104	Pikantes Schweinefilet in Aspik	Bedford
 4008366009473	Gemüse Mix italienische Küche	FRoSTA
 4008366014712	Suppengrün	Frosta
@@ -2003,7 +2002,7 @@
 4011800523312	Haferkraft Cranberry Kürbiskern	Schwartauer Corny
 4011800841911	Konfitüre Wildbeeren Gelee Marmelade	Schwartau
 4011808071563	bunte Bio Eier	Westerwald Bio Färberei
-4011932228284	Dallmann’s Salbei-Bonbons 4011932228284 Hals- und Hustenbonbons aus der bewährten Salbeipf	Dallmann’s
+4011932228284	Dallmann’s Salbei-Bonbons	Dallmann’s
 4012263013907	Milchbrötchen AUS ENTRAHMTER MILCH NATUR	IBIS
 4012263019428	Milchbrötchen mit Schokostückche	Ibis
 4012263025566	Sandwich Baguettes	Ibis
@@ -2171,7 +2170,7 @@
 4061458153638	Mortadella mit Trüffel	Frutti dei Sogni s.r.l.
 4061458156189	Lachsfilet in herzhafter Tomaten-Sauce	Almare
 4061458215879	Bio-Vanillejoghurt	Aldi
-4061458219198	ALDI HOFBURGER Käse Gouda gerieben 250g 1.99€ 1kg 3.96€	Hofburger
+4061458219198	ALDI HOFBURGER Käse Gouda gerieben 250g	Hofburger
 4061458268295	Hähnchen-Brühwurst-Roulade mit Putenfleisch und buntem Paprika	Aldi
 4061458284011	The Wonder Hack	Mein Veggie Tag
 4061458298360	Garnelen Aioli-Kräuter	Aldi
@@ -2241,7 +2240,7 @@
 4104420207240	Spaghetti 100% blé dur Nudeln	Alnatura
 4104420209152	Senf mittelscharf	Alnatura
 4104420214040	Hefeflocken	Alnatura
-4104420225640	Alnatura demeter Sahnejoghurt griechische Art 10% 4104420225640 Bio Sahnejoghurt mild grie	Alnatura
+4104420225640	Alnatura demeter Sahnejoghurt griechische Art 10%	Alnatura
 4104420225770	Hafer Riegel Heidelbeere	Alnatura
 4104420230224	Kichererbsen	Alnatura
 42096221	Vielfrucht Riegel	Alnatura
@@ -2498,7 +2497,7 @@
 4008164732894	Mr. Happy Carrot	the veggie family
 4008298081103	Hubertus Schmalz aus Gänse- und Schweineschmalz	Bedford
 4008366001187	Veggie Schlemmerfilet à la Bordelaise	Frosta
-4008366008582	Hühnerfrikassee 4008366008582 Klassisches Reisgericht mit Huhnfleisch, Karotten und Erbsen	Frosta
+4008366008582	Hühnerfrikassee	Frosta
 4008366009336	Gemüse Pfanne Style Asia Curry Frosta	Frosta
 4008366009909	Frosta Gemüsepfanne Mediterranea	FRoSTA
 4008366011940	Backofen Fisch	FROSTA
@@ -2518,7 +2517,7 @@
 4014303101018	Halloren Kugeln Classic Sahne-Cacao	Halloren
 4014303121757	Halloren Caramel und Sea Salt	Halloren
 4014500059570	Sahne-Joghurt mild Amarena-Kirsche	Zott
-4014500059617	Zott Sahne Joghurt mild Erdbeere 4014500059617 Sahnejoghurt mild mit Erdbeeren. 10% Fett i	Zott
+4014500059617	Zott Sahne Joghurt mild Erdbeere	Zott
 4014500234915	Mozarella	Zott
 4014500511481	Sahne-Joghurt mild - Bratapfel	Zott
 4018077714313	Naturals - Meersalz und Pfeffer	Lorenz
@@ -2623,7 +2622,7 @@
 4061458040730	Walnusskerne	Aldi
 4061458042109	Asia Chicken & Shrimp Red Curry	Aldi
 4061458042963	Vollmilchschokolade Alpenmilch	Choceur
-4061458043229	ROI DE TREFLE Käse Französischer Weichkäse 200g 1.98€ 1kg 9.90€	Aldi
+4061458043229	ROI DE TREFLE Käse Französischer Weichkäse 200g	Aldi
 4061458044295	Cremiger Weichkäse - Pfeffer	Hofburger
 4061458044356	Cremiger Weichkäse - Natur	Aldi
 4061458045841	Glutenfreies Brot	Aldi
@@ -2681,7 +2680,7 @@
 42399773	Granduo Double Choc	Grandiso
 4250073450639	Thunfisch Filet im eigenen Saft	followfood
 4260030823161	Landhähnchen-Haxen	Landpute
-4260095520111	famila Berief Bio Tofu geräuchert 350g 2.99€ 1kg 8.54€	Berief
+4260095520111	famila Berief Bio Tofu geräuchert 350g	Berief
 4260192730024	Linsen Späths Alblinse II Die Kleine	Alb-Leisa
 4260192730031	Linsen	Alb-Leisa
 4260229231838	Amy Apple	Foodloose
@@ -2765,7 +2764,7 @@
 4316268599900	Frikadellen	Hofmaier
 4316268602662	Cremiger Bio-Joghurt mild, 3,8% Fett	BioBio
 4316268604895	Gouda / Käse	Gutes Land
-4316268609944	BioBio Rote Beete gekocht 500g 0,74€ 1kg 1.48€	BioBio
+4316268609944	BioBio Rote Beete gekocht 500g	BioBio
 4316268609968	Fruchtjoghurt 15% Frucht Kirsche	BioBio
 4316268610513	Wiener Würstchen	BioBio
 4316268616270	Studentenfutter Classic	BioBio
@@ -2944,7 +2943,7 @@
 4003436019284	Der Norderneyer mit Pfeffer	Norderneyer Schinken GmbH & Co KG
 4003467052168	Schoko-knusperstäbchen	parlasca
 4003473020502	Paprika Gulasch	Eifeler Fleischwaren
-4003490323693	Elinas Joghurt griechischer Art Blutorange Granatapfel 4003490323693 Joghurt nach griechis	ELINAS
+4003490323693	Elinas Joghurt griechischer Art Blutorange Granatapfel	ELINAS
 4003490332787	Leichter Joghurt, Natur	ELINAS
 4003561015212	grillbratwürstchen	Meister
 4003655015128	Back-Camembert	Coburger
@@ -3084,7 +3083,7 @@
 4008452031487	Frucht Buttermilch Erdbeere	Weihenstephan
 4008452035751	Rahmjoghurt Heidelbeere	Weihenstephan
 4008452036659	Mascarpone-Joghurt auf Pfirsich-Aprikose	Weihenstephan
-4008471486510	Söbbeke Bio Joghurt mild Mango-Vanille 4008471486510 Bio-Joghurt mild Mango-Vanille	Paul Söbbecke
+4008471486510	Söbbeke Bio Joghurt mild Mango-Vanille	Paul Söbbecke
 4008471492849	Dein NRW Joghurt mild Natur	Söbbeke Joghurt mild Natur
 4008471493587	Mango cremejoghurt mild	Söbbeke
 4008471500124	Bio Joghurt mild stichfest 3,8%	Söbbeke
@@ -3095,7 +3094,7 @@
 4008471501619	Bio Sahnekefir auf Pfirsich-Maracuja	Söbbeke
 4008471501664	Sahnekefir auf Pflaume-Walnuss	Söbbeke
 4008471501701	Sahnekefir auf Himbeere	Söbbeke
-4008471505006	Söbbeke Bio Weidenmilch Joghurt mild ABC 4008471505006 Bio-Joghurt mild 3,8% Fett	SÖBBEKE
+4008471505006	Söbbeke Bio Weidenmilch Joghurt mild ABC	SÖBBEKE
 4008471507383	Grießpudding Traditionell	Söbbeke
 4008471507505	Milchreis natur	Söbbeke
 4008471507932	Bio joghurt mild stracciatella	Söbbeke
@@ -3150,7 +3149,7 @@
 4011800844219	Fruchtaufstrich Extra weniger Zucker passiert	Schwartau
 4011849185007	Gnocchi tradizionali	Pasta Nuova GmbH
 4011932229335	Salbei-Bonbons	Dallmann's
-4011932236012	ALDI Dallmann's Ingwer Salbei-Bonbons mit Vitamin C - 20 St. 2.49€ 3x37g 1kg 22.43€	ALDI Dallmann's
+4011932236012	ALDI Dallmann's Ingwer Salbei-Bonbons mit Vitamin C - 20 St.	ALDI Dallmann's
 4012263025504	Crêpes Schokocrème	Ibis
 4012359110107	Tofu Natur	Taifun
 4012359114501	Tofu Curry-Mango	Taifun Tofu
@@ -3215,7 +3214,7 @@
 4015637843131	Apfel Banane Mus	Bauck Hof
 4016241040008	Magerquark 0,3%	HANSANO
 4016241040619	Skyr Himbeer & Cranberry	Arla
-4016241060006	EDEKA BUTTER Hansano Butter 250g 2.29€ 1kg 9.16€	Edeka
+4016241060006	EDEKA BUTTER Hansano Butter 250g	Edeka
 4016249013615	Duetto zarbitter mit Amaranth	Allos
 4016249131876	Hildegard Dinkel-Müsli mit Amaranth	Allos
 4016249173906	Linsen-Aufstrich Rote Linse Chili	Allos
@@ -3372,7 +3371,7 @@
 4036300068262	Buttermilch Waldfrucht	Milram
 4036300109965	Kefir aromatisé	Milram
 4036300117410	Käse Tomate-Basilikum	Milram
-4036300135933	Buttjer 4036300135933 Butterkäse	MILRAM
+4036300135933	Buttjer	MILRAM
 4036300140258	Goldene Grütze	Osterland
 4036300146366	Rahmkäse	DMK
 4036300150837	Nordlicht sanft & würzig	MILRAM
@@ -3428,7 +3427,7 @@
 4047247145091	Bücklingsfilets mit Pfeffer, in Aufguss und eigenem Saft	Almare
 4047247145107	Bücklingsfilets Geräucherte Heringsfilets in pikanter Tomaten-Creme mit Pusztasalat	Almare
 4047247198004	Pastrami mit Pefferkruste	Gut drei Eichen
-4047247250023	ALDI CUCINA NOBILE Prosciutto / Prosciutto Crudo Verschiedene Sorten und Gewichte Aus der 	ALDI CUCINA NOBILE
+4047247250023	ALDI CUCINA NOBILE Prosciutto / Prosciutto Crudo Verschiedene Sorten und Gewichte Aus der	ALDI CUCINA NOBILE
 4047247423762	Matjesfilets mit Gartenkräutern	Almare Seafood
 4047247423908	Delikatess Bratheringsfilet	Almare Lidl
 4047247520461	Bio-Gyros zum Braten	Aldi
@@ -3906,7 +3905,7 @@
 4311501676806	Getrocknete Tomaten	Edeka
 4311501685778	Gouda Holland Jung	Edeka
 4311501688526	Milder Edamer in Scheiben	Edeka
-4311501711057	EDEKA Herzstücke Irish Angus Burger 300g 4.99€ 1kg 16.63€	Edeka
+4311501711057	EDEKA Herzstücke Irish Angus Burger 300g	Edeka
 4311501711224	Fleischwurst	Edeka
 4311501713754	Bio Schweizer Zartbitter	Edeka
 4311501720707	Kesselchips Salt & Vinegar	GUT&GÜNSTIG
@@ -3964,7 +3963,7 @@
 4316268516983	Gouda Holland Mittelalt, G. G. a 48% Fett I. TR	Gutes Land
 4316268546041	Nudelsauce Bolognese	Mondo Italiano
 4316268571647	Butterkäse	Gutes Land
-4316268571685	Käse Aufschnitt (3x Gouda, 2x Tilsiter, 2x Maasdamer	Leichter Genuss
+4316268571685	Käse Aufschnitt (3x Gouda, 2x Tilsiter, 2x Maasdamer)	Leichter Genuss
 4316268579926	Junge Erbsen, tiefgefroren	BioBio
 4316268582308	Gouda gerieben	GutesLand
 4316268584999	Vollkorn-Penne	BioBio
@@ -4151,7 +4150,6 @@
 4388860704020	Butter Chicken	REWE Beste Wahl
 4388860704051	Chicken Curry	REWE Beste Wahl
 4400050600308	Knoblauchgurken	Willi Markus
-4601780002565	Мука пшеничная хлебопекарная высший сорт	Макфа
 4751007738088	Geräucherte Sprotten	Dovgan
 4901002075415	Golden Curry Mild	S&B
 4901002106553	Original Wasabi Sauce	S&B	Sauce wasabi
@@ -4248,7 +4246,7 @@
 4002334110482	Der große Bauer XL Banane	Bauer
 4002334110802	Joghurt Mild nach Griechischer ART	SERAPHOS
 4002334110994	Der Große Bauer Mango Müsli	Bauer
-4002334111601	Mövenpick Pudding - Bourbon-Vanille mit Schokostückchen 4002334111601	4002334111601
+4002334111601	Mövenpick Pudding - Bourbon-Vanille mit Schokostückchen	4002334111601
 4002334111892	Feinjoghurt - Summer Edition Rhabarber -Vanille	Mövenpick
 4002334111915	Der kleine Bauer Himbeere	Bauer
 4002334111946	Feinjoghurt Summer Edition - Mango Litschi	Mövenpick
@@ -4422,7 +4420,7 @@
 4008071090711	Früchte parade	Goldmännchen-Tee
 4008100120587	Essig - Balsamico di Modena	Hengstenberg
 4008100168039	Tomaten stückig	Hengstenberg
-4008100168695	famila Nord Oro di Parma Tomatenmark scharf 200g 1.29€ 1kg 6.45€ GTIN 4008100168695	Oro di Parma
+4008100168695	famila Nord Oro di Parma Tomatenmark scharf 200g	Oro di Parma
 4008155022775	Venezuela Edel Vollmilch Chocolade	Hachez
 4008258055014	Pistazienkerne, grüne	Seeberger	Pistaches décortiquées
 4008258533017	Seeberger Mikrowellen-Popcorn mit Salz-Pfeffer-Geschmack	Seeberger
@@ -4480,7 +4478,7 @@
 4008724007486	Matjes in Honig-Senf-Sauce	Beeck
 4008759115729	wiesenblumenkäse	Heiderbeck
 4008759118270	Orangen-Pfeffer	Blütenhof
-4008960005758	Rücker Friesischer Hirtenkäse in Öl mit Kräutern Salatwürfel 4008960005758	48% Rapsöl
+4008960005758	Rücker Friesischer Hirtenkäse in Öl mit Kräutern Salatwürfel	48% Rapsöl
 4009176565470	American Cookies	Linda natura
 4009228023040	Teinacher Medium Wasser	Teinacher
 4009239509496	Räucher - Garnele	Deutsche See
@@ -4517,7 +4515,7 @@
 4010355321886	Datteln Entsteint	DmBio
 4010355325235	Gemüse Brühwürfel	DmBio
 4010355338730	Hafer Flocken Feinblatt	Bio DM
-4010355418418	Babylove Kindermenue, Karottenreis Mit Mango-kokos. ..	Babylove
+4010355418418	Babylove Kindermenue, Karottenreis Mit Mango-kokos.	Babylove
 4010355479655	Sonnenblumen Kerne	dmBio
 4010355479754	Leinsamen Gold	dmBio
 4010355479891	Backpulver mit Reinweinstein	DmBio
@@ -4745,7 +4743,7 @@
 4030800080472	Milde Heringsfilet-Streifen in Sahnesauce mit Apfel umd Birne	NORDSEE
 4030800199358	Homann Metzger Kräuter Fleischsalat	Homann
 4030917039707	Brotaufstrich Antipasti Tomate	Sanchon
-4030957081353	Gesalzene Heringshappen ';K kartoschke'; in Öl	Viči
+4030957081353	Gesalzene Heringshappen "K kartoschke" in Öl	Viči
 4031339005851	Rote	Thomas Kurz
 4031829230206	Bratwürstchen	Ökoland
 4031829232804	Chili con Carne	Ökoland
@@ -4766,7 +4764,7 @@
 4035626100298	Feine Sauerrahm Butter	bioladen
 4035626101271	Agavendicksaft	bioladen
 4035626101462	Feine Süßrahmbutter	bioladen
-4035626110754	Datteln-2,28€/12.9.22	bioladen*
+4035626110754	Datteln	bioladen*
 4035626110938	Cashew-Bruch	bioladen*
 4035626111140	Walnusskerne	Bioladen (SBM)
 4035626111614	Mozzarella	Bioladen
@@ -4846,7 +4844,7 @@
 4046300874305	Dessert Pudding Panna Cotta	Rottaler
 4046408013699	Bio Geflügel Hamburger Patties	Biofino
 4046653545167	Lachsschinken	Schildauer
-4046700006184	Schwarzwaldmilch BIO Joghurt 4046700006184	Schwarzwaldmilch
+4046700006184	Schwarzwaldmilch BIO Joghurt	Schwarzwaldmilch
 4046700006306	BIO-Fruchtjoghurt Erdbeere	Schwarzwaldmilch
 4046700006399	Bio Fruchtjoghurt Schwarze Johannisbeere - Bourbon Vanille	Schwarzwaldmilch
 4046700007549	Weidemilch Joghurt Natur 3,5% Fett	Schwarzwaldmilch
@@ -4947,7 +4945,7 @@
 4058204561038	Geschnetzeltes aus Putenbrustfilet	Gut Ponholz
 4058700705387	Oliven ohne Stein	Kattus
 4058700706858	Grüne Oliven mit Serrano-Schinkenpaste	Kattus
-4061458004534	Glas mittel ALDI GUT BIO-Kerne Sonnenblumenkerne, 650g 1.75€ 1kg 2.69€	Aldi
+4061458004534	Glas mittel ALDI GUT BIO-Kerne Sonnenblumenkerne, 650g	Aldi
 4061458010177	Frucht auf Joghurt	Desira
 4061458016056	Rinder Saftschinken	Böklunder
 4061458016582	Tapitas Jamon Serrano	Aldi
@@ -4987,7 +4985,7 @@
 4061458133432	Nori-Lachs mit Wasabi Sauce	Gourmet Finest Cuisine
 4061458144407	Röllchen aus Räucherlachs-Zubereitung gefüllt mit Meerrettich-Frischkäsecreme	Aldi
 4061458145510	Salame Cremona IGP	Aldi
-4061458160452	Eigen Rind Küchenfertige Fondue Schale vom Rind 500g 5.49€ 1kg 10.98€	Meine Metzgerei
+4061458160452	Eigen Rind Küchenfertige Fondue Schale vom Rind 500g	Meine Metzgerei
 4061458168953	Grieß-Dessert	Milsani
 4061458193276	Prosciutto Verona	Aldi
 4061458221375	Raclettekäse - Knoblauch	Aldi
@@ -5002,7 +5000,7 @@
 4061458290319	Bio-Lachsfilets XXL - mit Haut, naturbelassen	Aldi
 4061459138627	Schwarze türkische Oliven	I. Schroeder
 4061461505905	Lachsfilet-Seite mit Haut - mediterran	Aldi
-4061461577629	ALDI Nord KÄSE CUCINA Gorgonzola D.O.P. Original italienischer Blauschimmelkäse; Piccante 	ALDI Nord KÄSE CUCINA
+4061461577629	ALDI Nord KÄSE CUCINA Gorgonzola D.O.P. Original italienischer Blauschimmelkäse; Piccante	ALDI Nord KÄSE CUCINA
 4061462395635	Mazafati-Datteln mit Stein, naturbelassen	Die Frischebox
 4061462491276	Fruchtjoghurt Mango	Milfina
 4061462765308	Hähnchenschenkelsteak	Gut bio
@@ -5206,7 +5204,6 @@
 4260137370209	Joghurt Vanille	Hofmolkerei Schmid
 4260139550111	Fleischsalat	Fleischerei Emmerich
 4260168021729	Geflügel Salami	Rewe
-4260168543641	Творог	Родная деревня
 4260176723042	Halkidiki Oliven	Herr Edelmann
 4260188780514	Cranberry Pistazie Müsliriegel	mymuesli
 4260192841010	Bio Basmati Reis Natur	Planet Nature
@@ -5307,7 +5304,7 @@
 4311501346389	Erdbeer Fruchtjoghurt	EDEKA Bio
 4311501346419	Pfirsich-Maracuja Fruchtjoghurt	EDEKA Bio
 4311501358498	Kalifornische Mandeln	Edeka
-4311501358511	Edeka Kalifornische Mandeln 60g 1.49€ 1kg 24.83€	Edeka
+4311501358511	Edeka Kalifornische Mandeln 60g	Edeka
 4311501358566	Walnusskerne	Edeka
 4311501369401	Rahm Tilsiter in Scheiben	Edeka
 4311501369555	Puten-Filetsteaks	Gut & Günstig
@@ -5347,7 +5344,7 @@
 4311501496268	Brombeeren	Edeka
 4311501600337	Hartweizen Griess	Gut & Günstig
 4311501601259	milde Schweizer Edel Zartbitterschokolade	Edeka
-4311501601662	K-Speisequark-0,99€/2.9	Gut & Günstig
+4311501601662	K-Speisequark	Gut & Günstig
 4311501604977	Knusper müsli	Gut & Günstig
 4311501606254	Skyr Natur	Edeka Gut & Günstig
 4311501611661	Baguette Salami	Edeka
@@ -5702,13 +5699,13 @@
 4000874760105	Zwiebeln Klasse II	Böhmer
 4000915600551	Hummus-Tahini	natur-Gourmet
 4000930534046	Hähnchenbrustfilez	PONNATH DIE MEISTERMETZGER
-4001513000613	EDEKA hayunga Getränke GEROLSTEINER Wasser Sprudel Kiste Classic mit viel Kohlensäure (sil	EDEKA hayunga GEROLSTEINER Wasser
+4001513000613	EDEKA hayunga Getränke GEROLSTEINER Wasser Sprudel Kiste Classic mit viel Kohlensäure (silber) 12x1l	EDEKA hayunga GEROLSTEINER Wasser
 4001762010029	Hochzeit Nudeln	Zabler
 4002624036041	Suppen Gemüse Mischung	HES
 4002631016715	Mixery Iced Blue	Karlsberg
 4003171000349	Hähnchenbraten	Gutfried
 4003419002562	Schwarzwälder-Schinken	Familie Wein
-4003490323525	Elinas Himbeer Feige Panna Cotta 4003490323525 Joghurt nach griechischer Art	Elinas
+4003490323525	Elinas Himbeer Feige Panna Cotta	Elinas
 4003655825215	Camembert	frija
 4003655825222	Camembert	frija
 4006040431442	Steinsalz	Rapunzel
@@ -5751,7 +5748,7 @@
 40436012	Harzer	Loose
 4044019390031	Kokoscreme	MorgenLand
 4044889001006	Zartbitter-Schokolade Feine Bitter mit 71 % Kakao	Vivani	Feine Bitter - Chocolat noir
-4044889002720	White Vanilla -vegan-	Ichoc
+4044889002720	White Vanilla -vegan	Ichoc
 4045357009494	Milkana Schmelzkäse	Milkana
 4046700003091	Frische Buttermilch	Schwarzwaldmilch
 4049164123572	Pfeffer schwarz ganz	BioWagner
@@ -5805,7 +5802,7 @@
 4260659570354	Austernpilze	Frietsch
 4260659570361	Tomaten getrocknet	Frietsch
 4270000598210	Organic Plantain Chips Paprika	El Origen
-4280000878991	Little Lunch Bio Little Marokko 4280000878991 Bio-Eintopf mit Gemüse und Gewürzen marokkan	Little Lunch
+4280000878991	Little Lunch Bio Little Marokko	Little Lunch
 4300175318914	Feldsalat	Kaufland
 4305615307923	Enerbio Bio Cornflakes	Rossmann
 4305615677156	Kirschen in weißer Joghurtschokolade	enerBIO
@@ -5943,7 +5940,7 @@
 4260642750107	6 frische Bio-Eier	Henniziete
 4262387480073	Datteln	Kartago
 4300175131575	Französischer Weichkäse	K-Classic
-4305615711751	Rossmann EnerBio Wald Honig 4305615711751	Rossmann
+4305615711751	Rossmann EnerBio Wald Honig	Rossmann
 4306528802789	Schweine-Hackfleisch zum Braten	K-Purland
 4311501456194	Deutsche Markenbutter	Edeka
 4311501484463	Sahne Joghurt	Gut & günstig
@@ -5988,7 +5985,6 @@
 4022381027496	Braunhirsemehl	Spielberger Mühle
 4026367041575	Bio Schlagsahne	Upländer Bauernmolkerei
 4026427020106	Tofu Natur	KATO
-4030011180282	Творог деревенский	Milochka
 4041272003272	Pfälzer Blutwurst	Edeka
 4043149369979	vegan protein	goodme
 4046896126109	Französischer Bio-Brie	Vallée Verte
@@ -6225,7 +6221,7 @@
 4003171036379	Wie Fleischwurst	Gutfried
 4003171043377	WieRäucherlaxx	Gutfried
 4003240918001	Sauerkirsch-Nektar	albi
-4003490323617	Elinas Joghurt nach griechischer Art Honig 4003490323617 Joghurt nach griechischer Art mit	Elinas
+4003490323617	Elinas Joghurt nach griechischer Art Honig	Elinas
 4003490323709	Joghurt nach griechischer Art Kirsche	Elinas
 4003586000347	Salziges, Riffels Naturell	funny-frisch
 4003586002914	Kesselchips Sweet Chili & Red Pepper	funny-frisch
@@ -6333,7 +6329,7 @@
 4008400605623	apple mix	Tic Tac
 4008467016264	Spaghetti mit Garnelen - Mediterrane Art	Costa
 4008471492122	Pfirsich -Maracuja	Paul Söbbeke
-4008471492870	Söbbeke Rahmjoghurt mild griechischer Art 4008471492870 Bio Rahmjoghurt mild 10% griechisc	Söbbeke
+4008471492870	Söbbeke Rahmjoghurt mild griechischer Art	Söbbeke
 40084909	Kinder Überraschung	Kinder
 4008534039998	Ayran (original türkische Art)	Körtez
 4008577006681	Mandarinen-Frischkäse Torte	Conditorei Coppenrath & Wiese
@@ -6355,7 +6351,7 @@
 4009286210192	Carpaccio vom Rind	Block House
 4009300017530	Frio Rhabarber Kirsch Tee	Frio
 4009300020837	Figur Balance Tee	Teekanne
-4009337863834	Steinhaus Elsässer Flammkuchen 4009337863834 Elsässer Flammkuchen	Steinhaus
+4009337863834	Steinhaus Elsässer Flammkuchen	Steinhaus
 4009418283476	Apfelmus	TiP
 4009491088616	Limette Pur	Hitchcock
 4009700035783	Fruchtzwerge	Danone
@@ -6377,7 +6373,7 @@
 4012263029533	Crunchy Fruits - Cranberries & Haferflocken	Ibis
 4012263030256	Proteinbrötchen Soja/Leinsamen/Sesam	IBIS
 4012359114303	Tofu rosso	Taifun	Tofu rosso olives et tomates
-4012359713100	Tukan Rauchertofu Sesam Mandel 4012359713100	Taifun
+4012359713100	Tukan Rauchertofu Sesam Mandel	Taifun
 4012836000570	Zitrone Waffeln	Spree Waffel
 4012836000907	KAKAO Waffeln	SPREEwaffel
 4012839467158	Scomber Mix à la Provence	Rügen Fisch
@@ -6527,7 +6523,7 @@
 4047247831987	Bio Landhähnchen-Schenkelsteaks gewürzt	Aldi
 4047435627750	Schinkenwurst	Gustoland
 4048517679230	Mango Maracuja Vanilla Passion	Granini
-40555232	ALDI BIHOPHAR Blütenhonig-Spezialität Gelée Royale -33 % 4.99€ UVP 7.49€ 500-g-Glas 1kg = 	ALDI BIHOPHAR Blütenh
+40555232	ALDI BIHOPHAR Blütenhonig-Spezialität Gelée Royale -33 %	ALDI BIHOPHAR Blütenh
 4056489008590	Burguer Buns Brioche	Tastino	4 Hamburger buns brioche
 4056489009207	Tortelloni Funghi Porcini	LIDL
 4056489009214	Premium Tortellini Prosciuttto Crudo	Chef Select
@@ -6749,7 +6745,7 @@
 4061458030236	Feta	LYTOS
 4061458030939	ALDI EIS MUCCI Swip ORANGE je 6 Stück 1.99 6x110-ml-Packung Liter = 3.02 Tiefkühlprodukt	Aldi
 4061458032223	Kartoffelknödel mit Brotwürfelfüllung halb & halb	Landfreude
-4061458032247	ALDI MILSANI Speisequark 20 % Fett i. Tr. 0.69€ 250-g-Packung 1kg = 2.76€ Gekühltes Produk	Milsani
+4061458032247	ALDI MILSANI Speisequark 20 % Fett i. Tr.	Milsani
 4061458032544	Pfannengemüse - Feinschmecker Art	Aldi
 4061458034838	Riesengarnelenschwänze - Provencale	Golden Seafood
 4061458038768	Erdnusscreme Creamy	AMERICAN
@@ -6760,7 +6756,7 @@
 4061458043298	Der französische Camembert	Aldi
 4061458044554	Schmelzkäsezubereitung - Kräuter	Aldi
 4061458045773	Hamburgerbrötchen	Goldähren
-4061458045797	ALDI GOLDÄHREN Wraps Mehrkorn Mit Leinsamen 6 Stück 1.29€ 372g Packung 1kg 3.47€	Aldi
+4061458045797	ALDI GOLDÄHREN Wraps Mehrkorn Mit Leinsamen 6 Stück	Aldi
 4061458046114	Cremia - Kräuter	Bonifaz Kohler GmbH
 4061458046367	Emmentaler in Scheiben	Goldsteig
 4061458046619	Französische Schnittkäsezubereitung mit Kürbiskernen	Roi de trefle
@@ -6835,7 +6831,7 @@
 4061458268066	Schweinerücken-Steak mit Kürbis-Pfifferling-Ragout und Kartoffeln	Feine Küche
 4061458268776	Chili sin Carne mit Reis	Wonnemeyer Feinkost
 4061458268813	Salatcup - Hähnchen	Aldi
-4061458268899	Snack Time Salat-Menü: Pasta-Salat mit Hähnchen 4061458268899 Salatmischung mit gegarten N	Snack Time
+4061458268899	Snack Time Salat-Menü: Pasta-Salat mit Hähnchen	Snack Time
 4061458273480	Schnitzel	Westfalenland Fleischwaren GmbH
 4061458277822	Bio-Hähnchenlyoner - Klassik	Aldi
 4061458277839	Bio-Hähnchenlyoner - Paprika	Aldi
@@ -6890,7 +6886,7 @@
 4061461850746	Bio-Putenbrust	Aldi
 4061461873769	Cremiger Jogurt - 3,8 % Fett	Bio
 4061461943745	Steinofen Brötchen Weizen	Goldähren
-4061461968052	ALDI King's Crown Tomaten gehackt 400g 0.59€ 1kg 1.48€	Aldi
+4061461968052	ALDI King's Crown Tomaten gehackt 400g	Aldi
 4061461976668	Tomaten gehackt, natur	De Clemente Conserve
 4061462003837	Thunfisch in Sauce - Mit Paprika & grünen Oliven	Aldi
 4061462147036	Geräucherte Sprotten in Rapsöl	Almare
@@ -6947,7 +6943,7 @@
 4063367507441	Nuts Royal	K-Classic
 4063516013328	Fruchtghurt	K-Classic
 4063516013335	Fruchtghurt	K-Classic
-4063600006380	Friedrichs Kodiak Wildlachs geräuchert 4063600006380 Rotlachs kaltgeräuchert, in Scheiben 	Friedrichs
+4063600006380	Friedrichs Kodiak Wildlachs geräuchert	Friedrichs
 4064783109677	Veganer Burger	K Take it veggie
 4064872000670	Forellen-Filets geräuchert	Krone
 4066447053678	Beeren in Zartbitterschokolade	dmBio
@@ -7038,7 +7034,7 @@
 4104420135321	Caffe Latte Macchiato	Alnatura
 4104420138940	Ziegenkäse	Alnatura
 4104420143647	Apfel Mango Reiswaffeln	Alnatura
-4104420173057	Alnatura Gemüsepfanne Art Toskana 4104420173057	Alnatura
+4104420173057	Alnatura Gemüsepfanne Art Toskana	Alnatura
 4104420178458	Soft Tomaten	Alnatura
 4104420180833	Kokosöl Nativ	Alnatura
 4104420182844	Dattelsirup	Alnatura
@@ -7048,7 +7044,7 @@
 4104420207325	Frischecreme Kräuter	Alnatura
 4104420209466	Hafer Riegel Kakao	Alnatura
 4104420213593	Tomatensauce Klassik	Alnatura
-4104420216709	rossmann Alnatura Flohsamen 250g 3.69€ 1kg 14.76€	Alnatura
+4104420216709	rossmann Alnatura Flohsamen 250g	Alnatura
 4104420228184	Falafel	Alnatura
 4104420234383	Cashew Drink Natur	Alnatura
 4104420235397	Rote Bete ungesüßt	Alnatura
@@ -7086,8 +7082,8 @@
 4250241204118	Schlemmerfilet Champignon	Fertiggerichte
 4250241206778	Tagliatelle Pilz-Pfanne	Nomad Foods
 4250241207140	Rotkohl	Iglo
-4250241207768	Iglo Brokkoli Buchweizen 4250241207768 Gemüsemischung mit schwarzen Bohnen, Buchweizen und	iglo
-4250241207782	iglo Kürbis Quinoa 4250241207782 Gemüsemischung mit Linsen und Quinoa, gewürzt, tiefgefr	iglo
+4250241207768	Iglo Brokkoli Buchweizen	iglo
+4250241207782	iglo Kürbis Quinoa	iglo
 4250241208482	Green Cuisine vegetarische Lasagne	iglo
 4250241208796	Veggie Love - Gemüse Curry	Iglo
 4250274403069	Regionale Küche Nudeln und Tomatensauce	Keunecke
@@ -7103,7 +7099,7 @@
 4260024180089	Schlagcreme	LeHA
 4260026431448	Butter Milch Drink	Gläserne Molkerei
 4260026431455	Buttermilch Drink Zitrone Bio	Gläserne Molkerei
-4260054653805	Zum Dorfkrug Milchreis 4260054653805 Milchreis	Sylter Salatfrische
+4260054653805	Zum Dorfkrug Milchreis	Sylter Salatfrische
 4260071791054	Kefir mild	Quarki
 4260073358415	Pufuletti	Food for Germany
 4260107220077	Zitrone	fritz-kola
@@ -7155,7 +7151,7 @@
 4305615666945	Erythrit	enerBIO
 4305615667096	BioTomaten getrocknet, gesalzen	ener Bio
 4305615839608	Apfelringe aus Fuji-Äpfeln	Genuss Plus
-4305615847603	rossmann ener Bio Bio-Linsenwaffeln - Meersalz 90g 1.39€ 90 g (1 kg = 15,44 €) = ca. 14 Wa	enerBIO
+4305615847603	rossmann ener Bio Bio-Linsenwaffeln - Meersalz 90g	enerBIO
 4305615877693	Proteinriegel Brownie Geschmack	EnerBio
 4305615950242	Barista Hafer ohne Zuckerzusatz	enerBIO
 4305615968025	Tomaten Feta Olive Aufstrich	Energie Bio
@@ -7210,7 +7206,7 @@
 4311501424544	Schoko Butterkeks Zartbitter	Edeka
 4311501432570	Edeka Eiweißbrot	Edeka
 4311501437520	Manzanilla Oliven entsteint	Edeka
-4311501437575	Edeka Gut & Günstig Getrocknete Tomaten 4311501437575 Getrocknete Tomaten, mariniert in Ra	GUT&GÜNSTIG
+4311501437575	Edeka Gut & Günstig Getrocknete Tomaten	GUT&GÜNSTIG
 4311501442098	Tomaten in Stücken pikant gewürzt	Edeka
 4311501444375	Delikatess Cervelatwurst geräuchert	GUT&GÜNSTIG
 4311501447482	Party Nuts Paprika-Style	Edeka
@@ -7331,7 +7327,7 @@
 4316268354196	Cevapcici, Mit Balkangemüse Und Reis	Pote
 4316268368841	Basmati Reis SATORI	Satori
 4316268373388	Runde Braune Lebkuchen	Netto MD
-4316268373500	Oblaten Lebkuchen schokoliert 4316268373500 Feine Nürnberger Oblaten Lebkuchen mit Zartbit	Netto Marken-Discount
+4316268373500	Oblaten Lebkuchen schokoliert	Netto Marken-Discount
 4316268373586	Lebkuchen Herzen, Sterne, Brezeln - Zartbitter	Netto MD
 4316268394529	Butter Ringe	Biscoteria
 4316268400572	Mini-Lebkuchen Sterne Herzen Brezeln - Zartbitter	Netto MD
@@ -7596,7 +7592,7 @@
 4770275050067	Cheese Sticks Mozzarella	Ferdi Fuchs
 4779057570151	Gefriergetrocknetes Eis - Kakao	Geld Baltic
 4901002075484	Wasabi-Paste	S&B
-4000140702501	ALDI Nord GETRÄNKE Dr. Pepper CLASSI 330ml 0.75€ plus Pfand 0.25€ 1l 2.27€	Dr Pepper
+4000140702501	ALDI Nord GETRÄNKE Dr. Pepper CLASSI 330ml	Dr Pepper
 4000140711916	Dr Pepper - Zero	Cab Drinks GmbH
 4000142801653	Gartensalat mit Petersilie	Bonduelle
 4000186032792	Backerbsen	Leimer
@@ -7607,7 +7603,7 @@
 4000381006826	Erdman hauser	Erdmann Hauser
 4000400121868	Bauernfrühstück Bratkartoffeln mit Speck & Ei	Pfanni
 4000405001288	Vegetarische Mühlen Frikadellen klassisch Min!s	Rügenwalder Mühle
-4000405001523	Rügenwalder Mühle Vegane Mühlen Rostbratwürstchen 4000405001523 Vegane Alternative zu Rost	Rügenwalder Mühle
+4000405001523	Rügenwalder Mühle Vegane Mühlen Rostbratwürstchen	Rügenwalder Mühle
 4000405001547	Vegetarischer Mühlen Snack im Teigmantel	Rügenwalder Mühle
 4000405001585	Veganes Mühlen Hack	Rügenwalder Mühle
 4000405002117	Vegane Pommersche Apfel und Zwiebel	Rügenwalder Mühle
@@ -7622,7 +7618,7 @@
 4000417651808	Schokowürfel	RitterSport
 4000417900401	Calendario dell'avvento	RITTER SPORT
 4000504120422	Camembert Mild Weichkäse mit Joghurtkulturen	Champignon
-4000508040306	Jacobs Gold 4000508040306 Löslicher Bohnenkaffee	Wunderbar
+4000508040306	Jacobs Gold	Wunderbar
 4000515904646	Raspel Stix	Schamel
 4000521015923	Waldbeeren-Creme	Dr. Oetker
 4000521661304	Vitalis Knusper müsli Honeys	Dr. Oetker
@@ -7677,7 +7673,7 @@
 4003160279404	Lebkuchen Herzen	Weiss
 4003160279503	Lebkuchen-Herzen	Weiss
 4003586103987	Linsen Chips	funny-frisch
-4003751005757	ALPENHAIN Camembert-Creme Natur Aus der Kühlung 1.49€ 125g. Becher 1kg 11.92€	Alpenhain
+4003751005757	ALPENHAIN Camembert-Creme Natur Aus der Kühlung	Alpenhain
 4003754168428	Lübecker Edel-Marzipan	Erasmi
 4003880006588	Ofen Kroketten	Bördegold
 4004363010191	Schweinekrusten Barbecue	PICO Food GmbH
@@ -7708,7 +7704,7 @@
 4008088270427	Nusskernmischung	Kluth
 4008088271271	Nusskernmischung	Kluth
 4008088282048	Aprikosen	Kluth
-4008088292061	Feigen Getrocknet-3,49€/1.7.22	Kluth
+4008088292061	Feigen Getrocknet	Kluth
 4008088400022	Polenta Maisgrieß, fein	Kluth
 4008088422246	Studentenfutter	Kluth
 4008088441438	Kürbiskerne schalenlos gewachsen	Kluth
@@ -7718,7 +7714,7 @@
 4008100168473	ORO Di PARMA Stückige Tomaten in der Dose Ein aromatischer Klassiker für echten Genuss 400	Hengstenberg
 4008137005055	Tee Kurkuma + Holunder	Bad Heilbrunner
 40081908	Sauerkraut Fach 2 Weinsauerkraut	EDEKA Hengstenberg Mildes Weinsauerkraut 810g 2.59€ 1kg 3.20€
-4008258291016	EDEKA Seeberger SOFT PFLAUMEN 200g ???€ 1kg ???€	Seeberger	Pruneaux moelleux denoyautés
+4008258291016	EDEKA Seeberger SOFT PFLAUMEN 200g	Seeberger	Pruneaux moelleux denoyautés
 4008258308004	Bio Cranberries gesüßt	Seeberger
 4008258324110	Pruneaux denoyauted	Seeberger	Pflaumen
 4008258424001	Exotic-mix	Seeberger
@@ -7728,7 +7724,7 @@
 4008355033175	Kakao-Kipferl	Wicklein
 4008366001347	Frosta Hähnchen Curry	FRoSTA
 4008366006762	Fischstäbchen in Bio-Panade	Frosta
-4008366010042	FRoSTA Tk-HUHN Reis Hähnchen Pfanne 800g 4.99€ 1kg 6.24€	FRoSTA
+4008366010042	FRoSTA Tk-HUHN Reis Hähnchen Pfanne 800g	FRoSTA
 4008366013166	Schlemmerfilet	Frosta
 4008391003712	Müsli Verlieb' Dich	Seitenbacher
 4008391212589	Banane-Cranberry Riegel	Seitenbacher
@@ -7763,7 +7759,7 @@
 4013392049027	Kirch Harmonie	Dr. Quendt
 4013392081058	Russisch Brot	Dr. Quendt
 4014400914269	merci Kaffee-Sahne	Merci
-4014400931358	STORCK Toffifee Double Chocolate 125g 1.49€ 1kg 11.92€	Storck
+4014400931358	STORCK Toffifee Double Chocolate 125g	Storck
 4014400933055	Lovelies	Storck
 4014500519081	Zitat Pure Joy	Zott
 4014964014887	Köstritzer Kellerbier	Köstritzer
@@ -7776,7 +7772,7 @@
 4017189002233	Ravioli Steinpilze & Ricotta	Pasta Fresca Düsseldorf
 4017194465306	Bananen Split Joghurt mild	demeter
 4017194469816	Birne Karamell Joghurt mild	Schrozberger
-4018077004469	LORENZ Crunchips Cheese & Onion 150g Kartoffel-Chips mit Käse- und Zwiebel-GeschmacLORENZ 	Lorenz
+4018077004469	LORENZ Crunchips Cheese & Onion 150g Kartoffel-Chips mit Käse- und Zwiebel-GeschmacLORENZ	Lorenz
 4018077012969	Naturals cremiger Knoblauch	Lorenz
 4018077741517	Erdnuss Locken	Lorenz
 4018356039489	Taralli Klassik	Taralli
@@ -7821,8 +7817,8 @@
 4044146005655	Käsekuchen Snack	Boom
 4045178011621	Weizenvollkorngrieß	CampoVerde (demeter)
 4045357001986	Bresso mit Meersalz	Bresso
-4045357004383	ALDI BRESSO Frischkäse-Spezialität Feine Kräuter Aus der Kühlung 150g Becher 1.11€ 1kg 7.4	Bresso
-4045800235258	WALTER POPP's Fleischsalat 4045800235258 Feinster Kräuter-Fleischsalat	WALTER POPP's
+4045357004383	ALDI BRESSO Frischkäse-Spezialität Feine Kräuter Aus der Kühlung 150g Becher	Bresso
+4045800235258	WALTER POPP's Fleischsalat	WALTER POPP's
 4045992026788	Vegane Sticks "Chicken"	Green legend
 40466408	Schoko Pudding aus basis von hafer	Milram
 4047241131212	Parmigiano Reggiano	Cucina Nobile
@@ -7951,15 +7947,15 @@
 4061458006798	Bio Knusper-Müsli Schoko-Banane	Gut Bio
 4061458008488	Mozartkugeln Zartbitter	Choceur
 4061458009263	Obstriegel - Cranberry-Sauerkirsch-Geschmack	Aldi
-4061458009584	GUT BIO Bio-Knusperknäcke-Snack - Dinkel & Quinoa 150g 1.85€ 1kg 12.33€	Gut Bio
+4061458009584	GUT BIO Bio-Knusperknäcke-Snack - Dinkel & Quinoa 150g	Gut Bio
 4061458012768	Frucht Joghurt mild Heidelbeere Cassis	GutBio
 4061458013789	GUT DREI EICHEN SCHWEIN Bacon Mild; zum Braten; hauchdünn geschnitten Aus der Kühlung Daue	Aldi
-4061458014458	GÜLDENHOF Geflügel-Aufschnitt Geflügel-Mortadella Aus der Kühlung 200g Packung 1.19€ 1kg 5	sauels
+4061458014458	GÜLDENHOF Geflügel-Aufschnitt Geflügel-Mortadella Aus der Kühlung 200g Packung	sauels
 4061458014915	Gnocchi	Cucina
 4061458015219	Herzhafte Edelsalami, geräuchert	Gut drei Eichen
-4061458015288	GUT DREI EICHEN Lachsschinken geräuchert 150g 2.49€ 1kg 16.60€	Gut Drei Eichen
+4061458015288	GUT DREI EICHEN Lachsschinken geräuchert 150g	Gut Drei Eichen
 4061458016087	GUT DREI EICHEN Delikatess Rohschinken Von Hand gesalzen, Gourmet Rohschinken, fettreduzie	Aldi
-4061458016377	GUT DREI EICHEN Schwarzwälder Schinken Aus der Kühlung 2.65€ 200g Packung 1kg 13.25€	Gut drei Eichen
+4061458016377	GUT DREI EICHEN Schwarzwälder Schinken Aus der Kühlung	Gut drei Eichen
 4061458020114	ALDI Nord MILSANI Reine Buttermilch 500g 1kg	Aldi
 4061458022002	Nussknacker - Zartbitterschokolade	Aldi
 4061458022194	Milch-Jumbo-Riegel - Nuss-Nugat-Creme	Aldi
@@ -7968,13 +7964,13 @@
 4061458026475	Getrocknete Tomaten	Kühlmann
 4061458027458	Norwegischer Räucherlachs in Scheiben	Almare
 4061458030670	Spezialitätenbecher - Amarena-Kirsch	Aldi
-4061458030960	ALDI EIS MUCCI Swip Orange je 6 Stück 1.99€ 6x110-ml-Packung Liter = 3.02€ Tiefkühlprodukt	Aldi
+4061458030960	ALDI EIS MUCCI Swip Orange je 6 Stück	Aldi
 4061458031271	ALDI Nord Milsani Butterschmalz 500gr 1kg	Milsani
 4061458034807	Riesengarnelenschwänze - Natur	Golden Seafood
 4061458041348	Frühlingsmandeln Kokos	Rübezahl Schokoladen
 4061458045926	Mini-Salatwürfel ohne Öl - Natur	Bonifaz Kohler
 4061458046039	Kirsch Grütze	Wonnemeyer
-4061458046077	HOFBURGER Cremia Mit Frischkäse Natur Aus der Kühlung 1.19€ 175g Packung 1kg 6.80€	Aldi
+4061458046077	HOFBURGER Cremia Mit Frischkäse Natur Aus der Kühlung	Aldi
 4061458046183	Frischkäse	Alpenmark
 4061458046589	Grand Légère Schnittkäse - leicht & mild	Rol de Trèfle
 4061458047739	ALDI HOFBURGER Frischkäse mit feinen Kräutern Wärmebehandelt 1.39 300-g-Packung 1kg = 4.63	Hofburger
@@ -8049,7 +8045,7 @@
 4061461781743	Italienische Bio-Snack-Maronen	Farmer naturals
 4061461829056	Garnelen Natur tiefgefroren	Bio Natura
 4061461871673	veggie Leberkäse Klassik	mein veggie Tag
-4061461937348	My Vay/Aldi Vegane Bio Streichcreme Tomate-Kräuter 4061461937348 Vegane Bio Streichcreme m	Aldi
+4061461937348	My Vay/Aldi Vegane Bio Streichcreme Tomate-Kräuter	Aldi
 4061462008856	Knusper-Schoklis	Choceur
 4061462049286	Feigen-Creme mit Aceto Balsamico di Modena IGP	Aldi
 4061462217999	Bratheringsfilets in Aufguss XXL	Almare
@@ -8069,7 +8065,7 @@
 4061463858535	Veganer Räucherlax	mein Veggie Tag
 4061464002616	Cashewkerne	Afrika
 4061464185999	Tyrolini Geflügel (Kochsalami geräuchert & luftgetrocknet)	Handl Tyrol GmbH
-4061464311350	MEINE METZGEREI Rind Rinderhack 1kg 9.98€	Aldi
+4061464311350	MEINE METZGEREI Rind Rinderhack 1kg	Aldi
 4061464601277	Mozzarella - Der Milde, gerieben	Hofburger
 4062139003556	Bugles sour cream & black pepper	Lay‘s
 4063367197222	Kichererbsenmehl	K-Bio Organic
@@ -8128,7 +8124,7 @@
 4101540703300	Marmor-Rührkuchen	Kuchenmeister
 4102490061113	Nürnberger Rostbratwürste, gebrüht	Hello Fresh
 4104060026690	Bio-Joghurt - Mango-Vanille	Andechser Natur	Andescher mango vanil’e
-4104060031854	Andechser Natur Bio Winter Joghurt mild Bratapfel 4104060031854 Bio-Jogurt mild mit Apfel-	Andechser Natur
+4104060031854	Andechser Natur Bio Winter Joghurt mild Bratapfel	Andechser Natur
 4104420024106	Vollrohrzucker	Alnatura
 4104420056862	Trüffel Zartbitter	Alnatura
 4104420186279	Hafer Drink Natur	Alnatura
@@ -8232,7 +8228,7 @@
 4311501498743	Bio Frucht mus Apfel-Erdbeere	Edeka Bio
 4311501626474	Heringssalat	Gut & Günstig
 4311501629802	Ice Cream American Style "Cookie Dough First!"	Edeka
-4311501637456	GUT&GÜNSTIG Tortilla Chips Hot Chili 300g 1.59€ 1kg 5.30€ (2023 300g 1.92€ 1kg 6.19€)	Edeka
+4311501637456	GUT&GÜNSTIG Tortilla Chips Hot Chili 300g	Edeka
 4311501646571	4 Cupcakes	Edeka
 4311501647219	Rapskernöl	Edeka
 4311501682418	Chicken Nuggets	Gut & Günstig
@@ -8252,14 +8248,14 @@
 4311501712672	Originale Salsiccia Fenchel	EDEKA
 4311501719633	Kidneybohnen	Edeka Bio
 4311501720783	Irischer Cheddar	Edeka
-4311501723685	Schafskäse 150g 2.49€ 1kg 9.96€	Edeka
+4311501723685	Schafskäse 150g	Edeka
 4311501733547	Milde Orange - Fruchtliebe	Edeka
 4311501737118	Klare Brühe mit Rindfleisch	Edeka Bio
 4311501751138	Erbsen fein	Edeka Bio
 4311501757086	Rotes Johannisbeergelee extra	Edeka
 4311501758991	Tomatenmark 3-fach konzentriert	Edeka
 4311501761762	Knusper Müsli Honig-Nuss	Edeka
-4311501792896	Edeka Genussmomente Walnuss Ringbrot 4311501792896 Weizenbrot mit Walnüssen zum Fertigback	4% WALNÜSSE
+4311501792896	Edeka Genussmomente Walnuss Ringbrot	4% WALNÜSSE
 4311501793343	Gemüsefond	Edeka
 4311501796375	Bio Camembert	Edeka
 4311501798317	Soja Schnetzel - Bio	Edeka Bio
@@ -8433,7 +8429,7 @@
 4000161050520	Wichtelwerkstatt	Niederegger
 4000161060024	Nougat mit Vollmilch-Schokolade	Niederegger
 4000161060116	Classic Marzipan	Niederegger
-4000161060178	Niederegger Männersache Apple Bourbon 4000161060178 Gefüllte Vollmilch-Schokolade mit Apfe	Niederegger
+4000161060178	Niederegger Männersache Apple Bourbon	Niederegger
 4000161100157	Marzipan Klassiker	Niederegger
 4000161100812	Double Chocolate	Niederegger
 4000161100904	Marzipan Klassiker ohne Schokolade	Niederegger
@@ -8507,9 +8503,9 @@
 4000436151143	Unsere Weidebutter	Ammerländer
 4000446001018	Westfälischer Pumpernickel	Mestemacher
 4000446001049	Vollkornbrot	Mestemacher
-4000446011628	Mestemacher Unser Pures 4000446011628 Haferbrot mit Ölsaaten	Mestemacher
+4000446011628	Mestemacher Unser Pures	Mestemacher
 4000446011789	Hafer-Brot mit Kürbiswürfeln & -kernen 'Unser Pures'	Mestemacher
-4000446016791	Mestemacher High Protein Toastbrötchen 4000446016791 Eiweiß Toastbrötchen	Mestemacher
+4000446016791	Mestemacher High Protein Toastbrötchen	Mestemacher
 4000446016807	Fladenbrot Kebab für Döner	Meisterbäcker
 4000446016852	Vitapower Toastbrötchen	Mestemacher
 4000446016876	Eiweiß-Toastbrötchen	Mestemacher
@@ -8543,7 +8539,7 @@
 4000521401603	Galetta Vanille	Dr. Oetker
 4000521593704	Griess Pudding Natur	Dr. Oetker
 4000521597108	Mousse Weißwein	Dr. Oetker
-4000521730307	Gelierzucker Dr. Oetker Super Gelierzucker 3:1 4000521730307	Dr. Oetker
+4000521730307	Gelierzucker Dr. Oetker Super Gelierzucker 3:1	Dr. Oetker
 4000521855802	Käse-Sahne Torte	Dr. Oetker
 4000521890001	Muffins extra saftig und schokoladig	Dr. Oetker
 4000522107603	Pombär	funny-frisch
@@ -8583,7 +8579,7 @@
 4000540010763	Cremig-zartes Hafer-Porridge Nuss	Kölln
 4000540017014	Kokosfett	Palmin
 4000540020601	Dinkelflocken	kölln BIO
-4000540040302	EDEKA hayunga Peter Kölln Mazola Rapsöl 4,59€ 750-ml-Flasche 6,12€ 1l GTIN/EAN 40005400403	EDEKA hayunga Peter Kölln Mazola
+4000540040302	EDEKA hayunga Peter Kölln Mazola Rapsöl	EDEKA hayunga Peter Kölln Mazola
 4000582184491	Hähnchenbrust mit curry	Herta
 4000582189694	Finesse Putenbrust mit Honig	Herta
 4000582189892	Putenbrust	Herta
@@ -8723,14 +8719,14 @@
 4002239546508	Sambal Oelek	Chi Wan
 4002239614801	Rote Paprika	Dittmann
 4002239634106	Ajvar (scharf)	Dittmann
-4002239639606	Rote Jalapeo Pfefferonen, Handgepflückt, Geschnitt. ..	Feinkost Dittmann
+4002239639606	Rote Jalapeo Pfefferonen, Handgepflückt, Geschnitt.	Feinkost Dittmann
 4002239640503	Pepperonis /Pfefferonen	Dittmann
 4002239693905	Sonnengetrocknete Tomaten	Feinkost Dittmann
 4002239814003	Oliven grün	Ditmann
 4002239817004	Grüne Pfefferonen scharf	Feinkost Dittmann
 4002239931007	Artischockenherzen geviertelt	Dittmann
 4002334107635	Feinjoghurt - Kirsche	Mövenpick
-4002334111618	Mövenpick Pudding Schokostückchen Schweizer Schokolade 4002334111618 Pudding	Mövenpick
+4002334111618	Mövenpick Pudding Schokostückchen Schweizer Schokolade	Mövenpick
 4002334112196	Der Große Bauer Typ Zabaione	Bauer
 4002334115715	Feinjoghurt Aprikose	Mövenpick
 4002334116064	Joghurt Banane Schokobälle	Der große Bauer
@@ -8743,7 +8739,7 @@
 4002359006029	Pastasauce Miracoli Klassiker	Miracoli
 4002359006326	Intense Gegrillte Paprika	Miracoli
 4002359009754	Sauce tomate	Mirácoli
-4002359011474	Mars GmbH MIRÁCOLI Spaghetti 3 Portionen 380g 3.29€ 1kg 8.66€	Mars GmbH
+4002359011474	Mars GmbH MIRÁCOLI Spaghetti 3 Portionen 380g	Mars GmbH
 4002359015168	chremiges Curry	Ben's Original
 4002442815996	Pflaumen	Jütro
 4002468084017	Frischkäse Almette Kräuter	Almette
@@ -8829,7 +8825,7 @@
 4003490021117	Hochwald Confiserie Mousse Au Chocolat	Hochwald Confeserie
 4003490323631	Joghurt Nach Griechischer Art: Brombeere	Elinas
 4003490323662	Joghurt Vanille Mandel	Elinas
-4003490323747	Elinas Joghurt nach griechischer Art - Heidelbeere 4003490323747 Joghurt nach griechischer	Elinas
+4003490323747	Elinas Joghurt nach griechischer Art - Heidelbeere	Elinas
 4003586000309	Chipsfrisch Peperoni	funny-frisch
 4003586000316	Chipsfrisch ungarisch	funny-frisch
 4003586000569	Chipsfrisch ungarisch	funny-frisch
@@ -8876,7 +8872,7 @@
 4005009101501	Vollkorn Dinkel Hartweizen Spiralen	bio ZENTRALE
 4005009102317	Lunch'n go linsensalat mediterran	Bio-Zentrale
 4005009102706	Aufstrich Rote Beete Meerrettich	Biozentrale
-4005009103352	biozentrale Gemüsechips Süsskartoffel Rosmarin 4005009103352 Süßkartofelchips	biozentrale
+4005009103352	biozentrale Gemüsechips Süsskartoffel Rosmarin	biozentrale
 4005009104199	Erdnuss Mus	Bio Zentrale
 4005009105547	Linsen Rot (geschält)	Bio-Zentrale
 4005009106728	Brotaufstrich Joghurt Tomate Basilikum	Bio Zentrale
@@ -8902,7 +8898,7 @@
 4005561001806	Cookie Mit Zartbitterschokolade, Schokolade	Bohlsener Mühle
 4005561002872	Hafer Crunchy Oat	Bohlsener Mühle
 4005561004371	Vollkorn Bäckerknäcke Käse Kürbiskern	Bohlsener Mühle
-4005561536032	Bohlsener Mühle Snäckebrot, Curry & Kürbiskern 4005561536032 Süß-würziges Brotgebäck	Bohlsener Mühle
+4005561536032	Bohlsener Mühle Snäckebrot, Curry & Kürbiskern	Bohlsener Mühle
 40056005	Delikatess Mayonnaise	Nestlé
 40056012	Mayonnaise Delikatess	Nestlé
 40056029	Delikatess Remoulade	Thomy
@@ -8940,7 +8936,7 @@
 4006040125679	Poir'et Pomme	Rapunzel
 4006040155041	Spirelli Semola	Rapunzel
 4006040168379	Mond & Sterne Müsli	Rapunzel
-4006040195245	Rapunzel Edelbitterschokolade 70% 4006040195245	Rapunzel
+4006040195245	Rapunzel Edelbitterschokolade 70%	Rapunzel
 4006040216254	Kokosöl	Rapunzel
 4006040272816	Crossies Backerbsen	Rapunzel
 4006040277019	Tomaten in nativem Olivenöl extra, sonnengetrocknet	Rapunzel
@@ -8972,14 +8968,14 @@
 4006182005457	Pane Picco Sesam-Schwarzkümmel	Sommer	Pane picco
 4006182005556	Vollkornzwieback	Sommer
 4006182005587	Sommer & Co. Pane Picco Asia Schwarzer Sesam	Sommer
-4006182005631	Sommer Kekse mit Kastanien, Mandeln & Bourbon-Vanille 4006182005631 Dinkelgebäck mit Kasta	Sommer
+4006182005631	Sommer Kekse mit Kastanien, Mandeln & Bourbon-Vanille	Sommer
 4006196099213	Tortellini Fleisch Tricolore	Mamma Lucia
 4006229019041	Bärchen SchlaWiener	Reinert
 4006229691216	Schinken Nuggetz	Reinert
 4006229692213	Geflügel Nuggets Gourmet Putenschinkenwürfel	Reinert
 4006237610117	Reis	Oryza
 4006237620116	Reis	Oryza
-4006237630016	EDEKA REIS Oryza Natur Reis 250g 1.29€ 1kg 5.16€	EDEKA Oryza
+4006237630016	EDEKA REIS Oryza Natur Reis 250g	EDEKA Oryza
 4006237640398	Natur & Wildreis ORYZA	Oryza
 4006237640404	Basmati & Wildreis im Glad	ORYZA
 4006237642088	Reis-Fit Feel good Bohnen, Chia	Reis-Fit
@@ -9207,7 +9203,7 @@
 4009097010714	Kaiser Brötchen Mohn	Sinnack
 4009097010813	Protein-Toastbrötchen	Sinnack
 4009097021437	6 Brötchen, Weizen	Sinnack
-4009097032051	Ciabatta Brötchen 4009097032051 Weizengebäck	Sinnack
+4009097032051	Ciabatta Brötchen	Sinnack
 4009097032068	Brötchen	Sinnack
 4009097033003	Bäckerbrötchen	Bakersfield
 4009097033805	Land Brötchen	SINNACK
@@ -9372,7 +9368,7 @@
 4011800801816	Extra Waldfrucht	Schwartau
 4011800803711	Marmelade - Erdbeere, Extra	Schwartau
 4011800803919	Marmelade Sauerkirsche Extra	SCHWARTAU
-4011800840211	Ananas -Konfitüre 4011800840211	Schwartau
+4011800840211	Ananas -Konfitüre	Schwartau
 4011800840518	Erdbeemarmelade	Schwartau
 4011800841119	Bittere Orangenmarmelade - Schwartau Extra	Schwartau
 4011800841812	Marmelade Waldfrucht Konfitüre	Schwangau Extra
@@ -9433,7 +9429,7 @@
 4012712041741	Spreewälder Senfgurken	Spreewaldkönigin
 4012824402775	Lebensfreude	Yogi Tea	Joie de vivre
 4012836000334	Vanillo waffeln	Spree Waffel
-4012839523434	Rügenfisch Heringsfilet in Curry-Ananas-Creme 4012839523434	Rügenfisch
+4012839523434	Rügenfisch Heringsfilet in Curry-Ananas-Creme	Rügenfisch
 4012839561221	Gourmet Makrelen Filets	Rügenfisch
 4012839568978	Feinstes Heringsfilet in Tomatentunke	Rügen Fisch
 4012839569548	Scomber Mix BBQ	RügenFisch
@@ -9446,12 +9442,12 @@
 4012860003424	fix Tomatensoße	Bautz'ner
 4012860004032	Senf-Brotaufstrich Eier	Bautz'ner
 4012880603833	Apfelmark	Lausitzer
-4012970011791	Burger Landknäcke Sesam 4012970011791 Roggenvollkorn-Knäckebrot mit Sesam	Burger
+4012970011791	Burger Landknäcke Sesam	Burger
 4012970021042	Zwieback Bio	Burger
 4013034710209	Schwarze Johannisbeere Konfitüre Extra	Original Zörbiger
 4013034740817	Pflaumenmus	Original Zörbiger
 4013044100007	Bio Reinweinstein Backpulver	Lecker's
-4013109012269	_Pizzateig von Kathi	Kathi
+4013109012269	Pizzateig von Kathi	Kathi
 4013138002095	Haferflocken kernig	Wurzener
 4013138002828	Kuko Mediterraner Reis	Wurzener
 4013138003177	Choco Monkeys	Wurzener
@@ -9481,7 +9477,7 @@
 4013300035067	Knoblauch Französischer Art mit Croûtons	Heisse Tasse
 4013320026151	Mangos	GEPA
 4013320033302	Lemon Crisp	Gepa
-4013320066393	GEPA Grand Noir Zarte Bitter 70% 4013320066393 Bio Bitterschokolade	GEPA Grand Noir
+4013320066393	GEPA Grand Noir Zarte Bitter 70%	GEPA Grand Noir
 4013320093122	Cocoba	GEPA
 4013320185605	Gepa, Vollmilch Pur	GEPA
 4013320185667	Haselnuss	GEPA
@@ -9576,7 +9572,7 @@
 4016249039110	Marmellata ai frutti di bosco	Allos
 4016249073008	Ungesüßtes Crunchy Pur	Allos
 4016249074715	Gebackenes Crunchy Zarbitter & Haselnuss	Allos
-4016249108519	Allos Carinas Champignon Zwiebel 4016249108519 Pflanzlicher Brotaufstrich mit Champignons 	Allos
+4016249108519	Allos Carinas Champignon Zwiebel	Allos
 4016249108571	Hof-Gemüse Reinhards Rucola Kirschtomate	Allos
 4016249132330	Hof-Gemüse Thomas' Tomate Bärlauch	Allos
 4016249132354	Olivers Olive Tomate	Allos
@@ -9588,7 +9584,7 @@
 4016249150372	Auf's Brot Kirschtomate & Basilikum	Allos
 4016249150389	Brotaufstrich Toskana	ALLOS
 4016249151287	Amaranth Maiswaffeln Rosmarin & Meersalt	Allos
-4016249173883	Allos Linsen-Aufstrich: Belugalinse Balsamico 4016249173883 Pflanzlicher Brotaufstrich mit	Allos
+4016249173883	Allos Linsen-Aufstrich: Belugalinse Balsamico	Allos
 4016249173890	Linsenaufstrich curry	Allos
 4016249197759	Rote Linse Paprika Mango	Allos
 4016249198282	Das ungesüßte Nuss-Müsli	Allos
@@ -9639,7 +9635,7 @@
 4017100897016	Lebkuchenbrezeln, edelherb	Bahlsen
 4017100955914	Butterkeks	Leibniz
 4017100957857	Hit Cocoa Crème	Bahlsen
-4017194461919	Schrozberger Milchbauern Demeter Himbeere Joghurt mild 4017194461919 Joghurt, mild mit Him	Schrozberger Milchbauern
+4017194461919	Schrozberger Milchbauern Demeter Himbeere Joghurt mild	Schrozberger Milchbauern
 4017194465818	Joghurt Kirsche Holunder	Schrozberger Milchbauern
 4017194489043	Stracciatella Eis	Schrozberger
 4017267054567	Frühstückchen	ILMENAUER
@@ -9716,7 +9712,7 @@
 4019371000829	Grillbratwurst (im zarten Saitling)	Wurst-Basar Konrad Hinsemann GmbH
 4019371001451	Grünkohl	Wurst-Basar Konrad Hinsemann GmbH
 4019371002359	Grillbratwurst Tomate & Mozzarella	Wurst-Basar Konrad Hinsemann GmbH
-4019371002410	Wildbratwurst - Wildschwein -	Wurst-Basar Konrad Hinsemann GmbH
+4019371002410	Wildbratwurst - Wildschwein	Wurst-Basar Konrad Hinsemann GmbH
 4019467437904	Gegrillte Geflügel Brühwurst	Wiesenhof
 4019467438307	Hähnchen Salami	Wiesenhof
 4019467467000	Bruzzler	Wiesenhof
@@ -9807,7 +9803,7 @@
 4021900124906	Sahne Heringsfilet	Nadler
 4021984060763	Paprika-Mix gefüllt mit Frischkäse	Sapros
 4022165060183	Gouda gerieben	Unser Norden
-4022381015936	Nudeln-Ellenbogennudeln-2,28€/23.8	Spielberger Mühle
+4022381015936	Nudeln-Ellenbogennudeln	Spielberger Mühle
 4022381019064	Kartoffelpuffer	Burgermühle
 4022381219204	Hartweizengrieß	Spielberger Mühle
 4022381304160	Haferflocken Kleinblatt	Spielberger Mühle
@@ -9831,7 +9827,7 @@
 4023900790150	Paprika	Kattus
 4024297000341	Dinkelkaffee, Kaffee-Ersatz-Extrakt	Naturata
 4024297005056	Dinkel Buchstaben	Naturata
-4024297007852	Naturata Vollkorn Knäckebrot mit Dinkel 4024297007852 Bio Vollkorn-Knäckebrot mit Dinkel (	Naturata
+4024297007852	Naturata Vollkorn Knäckebrot mit Dinkel	Naturata
 4024297015086	Hefeflocken, Melasse	Naturata
 4024379033007	Schinkenknacker im Saitling	Mago
 4024698461987	Vegetarischer Feinkostsalat	Golßener
@@ -9959,7 +9955,7 @@
 40345628	Hollandaise für Gemüse	Thomy
 4034900004086	Meggle Streichzart Mit Yoghurt	Meggle
 4034900008411	Vegane Butter	Meggle
-4034900032416	Baguette Knoblauch-Butter 4034900032416 Baguette, vorgebacken, gefüllt mit 20% Knoblauchbu	Meggle
+4034900032416	Baguette Knoblauch-Butter	Meggle
 4034900036780	Knoblauch Baguette mit Kräuterbutter	Farmland	Farmland Baguette précuite avec du beurre aux fines herbes
 40349480	Joghurtbutter	Meggle
 40352145	Pudding Bourbon Vanille	Ruf
@@ -10042,7 +10038,7 @@
 4042089001666	Ziegenfrischkäse	altenburger
 4042874010019	Auberginen Creme	Ergüllü
 4042874010613	Haydari Creme	Ergüllü
-4042874011122	Ergüllü Sweet Chili Creme 4042874011122 Würziger Brotaufstrich	Ergüllü
+4042874011122	Ergüllü Sweet Chili Creme	Ergüllü
 4043362208161	Hähnchenschnitte "Cordon Bleu Art"	Meine Fleischerei
 4043362425681	Cowboy Ribs	Axels
 4043362517348	Toasty - Cheese	Tillman's
@@ -10080,7 +10076,7 @@
 4045800760194	Feinkost Popp Pommes Frites	Feinkost Popp
 4045800767377	Kartoffel-Creme	Popp
 4045800771015	Geflügelsalat	Feinkost Popp
-4045800771282	Walter Popps Eiersalat 4045800771282 Eiersalat	Feinkost Popp
+4045800771282	Walter Popps Eiersalat	Feinkost Popp
 4045800773163	Bio Kartoffelsalat in Essig-Öl	GrünHof
 4045800773897	Kräuterfleischsalat	Feinkost Popp
 4045800780178	Süßkartoffel-Gratin	popp
@@ -10099,7 +10095,7 @@
 4047187002294	Lahmacun	Selam
 4047247002509	Schoko-Erdnüsse	Trader Joe's
 4047247005876	Looping Halbfettmargarine 39%	Bellasan
-4047247012614	ALDI KING'S CROWN GEMÜSE Gurkensalat nach dänischer Art 670g 1.29€ 1kg 3.58€	Aldi
+4047247012614	ALDI KING'S CROWN GEMÜSE Gurkensalat nach dänischer Art 670g	Aldi
 4047247022323	Dessertsauce - Schokolade	Mucci
 4047247030977	Schoko & Gelee	Chateau	Galaretka w czekoladzie o smaku bananowym
 4047247062428	Erdnuss Creme creamy	Trader Joe's
@@ -10382,7 +10378,7 @@
 4061458012065	Pfirsiche mit Vanille	Aldi
 4061458012904	Lyoner	WILLMS
 4061458013055	Spanische Chorozo	Tesoros del Sur
-4061458013130	ALDI CUCINA Italienischer Prosciutto Crudo 100g 2.29€ Packung 1kg 19.90€	ALDI CUCINA
+4061458013130	ALDI CUCINA Italienischer Prosciutto Crudo 100g	ALDI CUCINA
 4061458013659	Konfitüre extra Heidelbeere	Grandessa
 4061458013826	Bauchspeck, geschnitten	Aldi
 4061458013864	Geflügel-Bierschinken	Aldi
@@ -10418,7 +10414,7 @@
 4061458017916	Herings-Snack	Armada
 4061458018043	Dinkel-Spaghetti	bio (Eigenmarke Aldi Süd)
 4061458018364	Maultaschen	Landvogt
-4061458018548	ALDI Nord KÄSE CUCINA NOBILE Mozzarella Rolle Light Aus der Kühlung 0.85€ 200g ATG 330g Be	Cucina
+4061458018548	ALDI Nord KÄSE CUCINA NOBILE Mozzarella Rolle Light Aus der Kühlung	Cucina
 4061458019569	Kondensmilch 10% Fett	Aldi
 4061458020183	Thunfisch-Filets in eigenem Saft	Aldi
 4061458020329	Desira Joghurtminis - mild	Aldi
@@ -10502,7 +10498,7 @@
 4061458147545	Leberpastete	Aldi
 4061458148283	Gyoza	Asia Green Garden
 4061458154161	Cupcakes typ vanille	Meine Kuchenwelt
-4061458154727	ALDI ALMARE FISCH Räucherlachs XXL In hauchdünnen Scheiben Aus der Kühlung 4.99€ 220-g-Pac	Aldi
+4061458154727	ALDI ALMARE FISCH Räucherlachs XXL In hauchdünnen Scheiben Aus der Kühlung	Aldi
 4061458162357	Snack-Kartoffeln mit Knoblauch-Dip	Aldi
 4061458165259	Mini-Teller - Paprika-Schinkenwurst	Aldi
 4061458165266	Feine Salami	Aldi
@@ -10809,7 +10805,7 @@
 4101820453017	Kochschinken	Kemper
 4101820462897	Delikatess Kochschinken	The Family Butchers
 4102380026031	Hella Wasser Erdbeer, still	Hansa
-4102430315207	Bitburger Pils alkoholfrei, 0,0% 4102430315207	Bitburger
+4102430315207	Bitburger Pils alkoholfrei, 0,0%	Bitburger
 4102490062264	Nürnberger Rostbratwürste	Wolf Wurst
 4102590003884	Hellriegel Raffinesse Bianchi di Spagna - Große Bohnen	Hellriegel
 4102670000123	Fisch Thunfisch-Stücke	La Miranda
@@ -10839,7 +10835,7 @@
 4104420016408	Kartoffel Püree	Alnatura
 4104420016644	Tomatencreme Suppe	Alnatura
 4104420017726	Hafer Crunchy	Alnatura
-4104420017764	Alnatura Waldbeere Hafer Crunchy 4104420017764 Bio Hafer-Knusper-Müsli	Alnatura
+4104420017764	Alnatura Waldbeere Hafer Crunchy	Alnatura
 4104420018907	Knusper Bär Müsli	Alnatura
 4104420018983	Dinkel Hafer Crunchy	Alnatura
 4104420021327	Rohrohrzucker	Alnatura
@@ -10867,7 +10863,7 @@
 4104420034587	Apfelmark	Alnatura
 4104420034945	Bärlauch Aufstrich	Alnatura
 4104420035744	Kichererbse Curry	Alnatura
-4104420035768	Alnatura Gemüseaufstrich Tomate Basilikum 4104420035768 Bio Brotaufstrich mit Tomate und B	Alnatura
+4104420035768	Alnatura Gemüseaufstrich Tomate Basilikum	Alnatura
 4104420037366	Nuss Nougat Creme	Alnatura
 4104420037427	Fruchtaufstrich Marille	Alnatura
 4104420037526	Gemüseaufstrich Hokkaido Cashew	Alnatura
@@ -10880,7 +10876,7 @@
 4104420054769	Dinkel Doppelkeks Zartbitter	Alnatura
 4104420054806	Chips de maïs paprika	Alnatura
 4104420055209	Dinkel Schoko Kekse	Alnatura
-4104420055285	Alnatura Sélection Cantuccini 4104420055285 Cantuccini Italienisches Bio-Feingebäck mit 25	Alnatura
+4104420055285	Alnatura Sélection Cantuccini	Alnatura
 4104420055407	Dinkel Sticks Sticks d'épeautre sésame & comin noir	Alnatura
 4104420055421	Mandeln	Alnatura
 4104420055902	Alnatura Grissini	Alnatura
@@ -10904,7 +10900,7 @@
 4104420082281	Apfel mit Mango	Alnatura
 4104420083165	Karotten mit Kartoffeln	Alnatura
 4104420095045	Soja Reis Drink Natur	Alnatura
-4104420115743	rossmann Alnatura Bio Haferflocken Großblatt Bioland 500 g 1.29€ (1 kg = 2,58 €)	58 €)
+4104420115743	rossmann Alnatura Bio Haferflocken Großblatt Bioland 500 g	58 €)
 4104420132627	PRALINEN VARIATIONEN	Alnatura
 4104420133365	Gemüsesaft feldfrisch	Alnatura
 4104420134782	Lübecker Marzipan Rohmasse	Alnatura
@@ -10914,7 +10910,7 @@
 4104420137486	Zwiebelschmalz	Alnatura
 4104420137844	Linsen Gemüse mit Couscous (ab 6. Monat)	Alnatura
 4104420137905	Müsli & Dinkelflakes	Alnatura
-4104420138803	Alnatura Kidney Bohnen 4104420138803 Rote Kidney-Bohnen	Alnatura
+4104420138803	Alnatura Kidney Bohnen	Alnatura
 4104420138865	Käse - Emmentaler Scheiben	Alnatura
 4104420138902	Maasdamer	Alnatura
 4104420138926	Butterkäse	Alnatura
@@ -10986,7 +10982,7 @@
 4104420222809	Chocolat 64% Cacao	Alnatura
 4104420222984	Coco Drink Natur	Alnatura
 4104420225404	Weidemilch Vanille Joghurt 3,9%	Alnatura
-4104420225800	Alnatura Hafer-Riegel Mandel & Haselnuss 4104420225800 Bio Haferriegel mit Mandeln und Has	Alnatura
+4104420225800	Alnatura Hafer-Riegel Mandel & Haselnuss	Alnatura
 4104420226685	Buchweizen	Alnatura
 4104420227941	Schneller Hummus natur	Alnatura
 4104420228795	Gewürzgurken ungesüßt	Alnatura
@@ -11002,7 +10998,7 @@
 4104420239098	Streichcreme Tomate	Alnatura
 4104420243347	Weidemilch Buttermilch	Alnatura
 4104420245815	Geflügellyoner	Alnatura
-4104420246898	EDEKA Alnatura Kokosblütenzucker 250g 3,49€ 1kg 13,96€	Alnatura
+4104420246898	EDEKA Alnatura Kokosblütenzucker 250g	Alnatura
 4104420247253	Haferflocken Feinblatt	Alnatura
 4104420247284	Haferflocken Grossblat	Alnatura
 4104420247697	Dinkel Mehl Type 630	Alnatura
@@ -11085,7 +11081,7 @@
 4250041639851	Thai grün curry	WeltPartner
 4250073450653	Thunfisch Filets	followfish
 4250073453227	Thunfisch-Salat Italiano	followfood
-4250073455184	followfood Thunfisch-Aufstrich 4250073455184 Thunfisch-Aufstrich mit Bio Zutaten	followfood
+4250073455184	followfood Thunfisch-Aufstrich	followfood
 4250073455337	Kieler Sprotten in Sonnenblumenöl	Followfood
 4250073455627	Junge Bio-Erbsen	followfood
 4250073456327	FREI!BURGER	followfood
@@ -11158,7 +11154,7 @@
 4260042312547	Zuckermais	Bio Company
 4260042318990	Tomate Kräuter Streichcreme	Bio Company
 4260044260860	Full Power Schoko-Nougat-Crunch	Power System
-4260044264455	Power System Snack Power Dark Chocolate 4260044264455 Eiweißriegel mit Zartbitterschokolad	PowerX System
+4260044264455	Power System Snack Power Dark Chocolate	PowerX System
 4260044266923	Lower Carb Bar Karamell-Erdnuss-Geschmack	Power System
 4260046693543	Buttermilch Zitrone Limette	Hemme
 4260046740353	Bio Räucherlachs	Norfisk Delikatessen
@@ -11343,8 +11339,8 @@
 4260603450015	White tiger miso	Baihu
 4260603450022	Yellow monkey curry	Baihu
 4260614720343	Protein Bowl	Little Lunch
-4260614720350	Little Lunch Süsskartoffel Curry Bio-Eintopf 4260614720350 Bio-Eintopf mit Süßkartoffeln &	16%
-4260614720411	Kürbissuppe 4260614720411 Traditionelle Bio-Suppe mit Kürbis, Karotten und Kartoffeln	Little Lunch
+4260614720350	Little Lunch Süsskartoffel Curry Bio-Eintopf	16%
+4260614720411	Kürbissuppe	Little Lunch
 4260618523094	Kekse: Knusper-Herzchen	Freche Freunde
 4260623220032	Gemüsebrühe	SweMa
 4260633610816	Wild Berry	Air Up
@@ -11358,7 +11354,7 @@
 4260654787115	Bio Mais-Reis Fusilli	KoRo
 4260655550190	Bio-aufstrich rote Beete & Meerrettich	followfood
 4260655550206	Aufstrich Paprika pikant	Followfood
-4260655551241	Followfood Gemüsesuppe mit Kichererbsen 4260655551241	Followfood
+4260655551241	Followfood Gemüsesuppe mit Kichererbsen	Followfood
 4260655551265	Aufstrich Tomate & Grillgemüse	Followfood
 4260661070040	Shiitake Luftgetrocknet	Glücks Bio
 4260686520940	Mandel-Kokosmus Sunny Coco	oatsome
@@ -11433,7 +11429,7 @@
 4305615879116	Walnuss Kerne	enerBIO
 4305615887098	Protein Waffeln aus Erbsen mit Meersalz	Genuss Plus
 4305615896113	Kokosöl	enerBIO
-4305615907833	ener Bio Couscous Naturland 500g 1.19€ 1kg 2.38 €	enerBIO
+4305615907833	ener Bio Couscous Naturland 500g	enerBIO
 4305615982557	Agavendicksaft	Enerbio
 4305615982830	Bio Aprikose Fruchtaufstrich	enerBIO
 4305615990569	Nuss Nougat Creme	ener Bio
@@ -11501,7 +11497,7 @@
 4311501358658	Schokoladen Streusel	Edeka
 4311501364161	Steinofen Baguette	Edeka
 4311501367599	Haselnusskerne	Edeka
-4311501367629	Mandeln naturbelassen ganz 4311501367629 Mandeln naturbelassen ganz	GUT&GÜNSTIG
+4311501367629	Mandeln naturbelassen ganz	GUT&GÜNSTIG
 4311501367636	Mandeln gehackt	Gut & Günstig
 4311501367650	Mandeln gestiftelt	Edeka
 4311501370292	Gewalzte Bandnudeln	Edeka
@@ -11571,7 +11567,7 @@
 4311501612972	Delikatess Geflügel Paprika Lyoner	Edeka
 4311501613030	Kesselchips Sea Salt & Vinegar	GUT&GÜNSTIG
 4311501618226	Roggenvollkorn-Knäckebrot mit Sesamsamen	Gut & Günstig
-4311501619582	EDEKA GUT&GÜNSTIG 4x XXL Hamburger Buns mit Sesam 300g 1,71€ 5,70€ per 1kg	GUT&GÜNSTIG
+4311501619582	EDEKA GUT&GÜNSTIG 4x XXL Hamburger Buns mit Sesam 300g	GUT&GÜNSTIG
 4311501620465	Nasi Goreng	Edeka
 4311501624258	Ananas in Scheiben	Edeka
 4311501625873	Duo Shoko-Creme	Edeka
@@ -11613,14 +11609,14 @@
 4311501701577	Sahne -Joghurt nach Griechischer Art	Gut & Günstig Edeka
 4311501704783	Shrimps in Dillsauce	Edeka
 4311501706282	Sahnig Schmelzkäsezubereitung	Gut & Günstig
-4311501706503	EDEKA Snack Mandeln 200g 1.99€ 1kg 9.95€	Edeka
+4311501706503	EDEKA Snack Mandeln 200g	Edeka
 4311501709894	High Protein Schokopudding	Gut & Günstig
 4311501722855	Streichzart	Edeka
 4311501737996	Grana padano	Edeka
 4311501739044	Cheddar	Edeka
 4311501761014	Hinter-Kochschinken	GUT&GÜNSTIG
 4311501763209	Emmentaler gerieben	Edeka
-4311501772744	Gut&Günstig Vollkorn Toast 4311501772744 Weizenvollkorntoast	GUT&GÜNSTIG
+4311501772744	Gut&Günstig Vollkorn Toast	GUT&GÜNSTIG
 4311501791189	Weizentoastbrötchen	Edeka
 4311501795996	American Style Cookies	EDEKA
 4311504010270	Rote Bete in Scheiben	Edeka
@@ -11714,7 +11710,7 @@
 4316268455275	Fusilli Tricolore	Mondo Italiano
 4316268455718	Kessel Chips: Sea Salt & Vinegar Geschmack	Clarkys
 4316268455732	Kalifornische pistazien geröstet	Clarkys
-4316268457439	Netto Dreimaster Sardinen in Sonnenblumenöl 4316268457439 Sardinen ohne Haut und ohne Grät	Dreimaster
+4316268457439	Netto Dreimaster Sardinen in Sonnenblumenöl	Dreimaster
 4316268457736	Bohnensalat, gewürzt	Beste Ernte
 4316268464154	FLEISCH ROTWURST	Hofmeier Sauels
 4316268465588	Rindfleischpfanne Kebab Art	Gourmeat
@@ -11788,7 +11784,7 @@
 4316268610216	Tomaten-Sahne-Sauce	BioBio
 4316268613842	Kondensmilch	Gutes Land
 4316268617222	Mandarinorangen - leicht gezuckert	Lieblings
-4316268622165	Gutes Land/Netto Heißer Käsegenuss 4316268622165 Weichkäse 60% Fett	Gutes Land
+4316268622165	Gutes Land/Netto Heißer Käsegenuss	Gutes Land
 4316268627283	Deutsche Markenbutter mildgesäuert	Gutes Land
 4316268631532	Schoko und Keks Knuspermüsli	Korn Mühle
 4316268632911	Granada Padano	Mondo Italiano
@@ -11859,7 +11855,7 @@
 4337182121763	Ketchup	Metro
 4337185001406	K-take it veggie Bio Brotaufstrich Champignon Shiitake	K-take it veggie
 4337185045905	Choco Bobbles	Classic
-4337185123672	Take It Veggie Vegetarischer Aufschnitt, Mit Schni. ..	K-take it veggie
+4337185123672	Take It Veggie Vegetarischer Aufschnitt, Mit Schni.	K-take it veggie
 4337185143465	Edel Alpen Sahne	K-Classic
 4337185170270	Gemüsebrühe Kaufland Bio	Maggi
 4337185219276	Frischer Schmand	K-Classic
@@ -12250,7 +12246,6 @@
 4400139009725	Pasta Soße	Werder
 4600823030091	Schokolade mit Fondatfulling-sahnegeschmack	Babaevskij
 4620770400716	Zopfkäse geräuchert
-4630012080262	Отруби ржаные экструдированные	Ого!
 4710597050475	Plat Végétarien Abalone	Wu chung
 4750020050689	Spaghetti	Dobele
 4779036940326	Miltonas Funny Mushrooms	Miltonas	Biscuits Linksmuciai Chocolate Flavoured Mushrooms
@@ -12430,13 +12425,13 @@
 4000433031875	Edelmarzipan	Funsch
 4000433031943	Marzipantörtchen	Funsch
 4000445211142	Riegelmahlzeit Rote Früchte	SchneeKoppe
-4000446011413	Eiweißbrot mit Walnüssen 250G 4000446011413	Mestemacher
+4000446011413	Eiweißbrot mit Walnüssen 250G	Mestemacher
 4000462817044	Weichweizengriess	Gold Puder
 4000470032002	Breite Nudeln	Bernbacher
 4000475003212	Vollkorn Mehl	Gloria
 4000475701026	Weizenmehl, Type 550, 1 kg	Aurora Mühlen
 4000492071836	Nusetta Nuss Nougat Creme	MeisterMarken
-4000503120102	Würstchen Meica Saft-Bockwurst 4000503120102 Saft-Bockwurst in Eigenhaut	Meica
+4000503120102	Würstchen Meica Saft-Bockwurst	Meica
 4000503148502	Geflügelwürstchen	Meica
 4000503212005	Putenfleisch	Meica
 4000503410401	Die echte Mockturtle	Meica
@@ -12461,7 +12456,7 @@
 4000521024345	My Sweet Table Mini Gugelhupf Zitrone	Dr. Oetker
 4000521024420	My Sweet Table Kuchenkonfekt Karamell	Dr. Oetker
 4000521034054	Salted Caramel Style	Dr. Oetker
-4000521345303	EDEKA Dr. Oetker Götterspeise Waldmeister 23.4g 1,29€ 1kg 51,19€	Dr. Oetker
+4000521345303	EDEKA Dr. Oetker Götterspeise Waldmeister 23.4g	Dr. Oetker
 4000521472009	Tiramisu Creme	Dr. Oetker
 4000521561208	Götterspeise Waldmeister-Geschmack	Dr. Oetker
 4000521597009	Momente - Mousse Rotwein	Dr. Oetker
@@ -12514,7 +12509,7 @@
 4000540013573	Knusper Schoko Krokant	Kölln
 4000540013962	Knusper Mango Kurkuma	Kölln
 4000540023589	Knusper Schoko Krokant	Kölln
-4000540043587	Müsli Kölln Müsli Knusper Schoko-Krokant 500g 2.49€ 1kg 4.98€	EDEKA Müsli Kölln
+4000540043587	Müsli Kölln Müsli Knusper Schoko-Krokant 500g	EDEKA Müsli Kölln
 4000540051483	Früchte Hafer Müsli	Kölln
 4000540060904	Cakes	Kölln
 4000582185290	Schinken	Herta
@@ -12864,7 +12859,7 @@
 4006099438423	Manzanilla Oliven, Grün Ohne Stein	Picanto
 4006153310504	Bio-Wiener Würstchen	Fleischwerke E. Zimmermann
 4006153697100	Leberknödelsuppe	Zimmermann
-4006181003607	Kartoffel-Lieblingspuffer-24.06.22/2,99€	Schwarmstedter
+4006181003607	Kartoffel-Lieblingspuffer-24.06.22	Schwarmstedter
 4006181006240	Bioland-Rösti-Kroketten	Schwarmstedter
 4006182005129	Dinkel Oliven Snacks, Kräuter Der Provence	Sommer
 4006182005143	Dinkel Butter Zwieback	Sommer
@@ -12889,7 +12884,7 @@
 4006402039385	Bergbauern Käse mild-cremig	Bergader
 4006402071217	Almkäse Biergarten Schmankerl	Bergader
 4006402071415	Almkäse	Bergader
-4006402071552	Bergader Almzeit cremig-wuerzig 3.30g 3.99€ 1kg 12.10€	Bergader
+4006402071552	Bergader Almzeit cremig-wuerzig 3.30g	Bergader
 4006402075215	Almkäse Pilze	Bergader
 4006402100337	Almzeit - Paprika	Bergader
 4006402101242	Bergbauern Käse mild-cremig	Bergader
@@ -12905,7 +12900,7 @@
 4006495562258	Feinster Kräuter-Fleischsalat	coop Feine Lebensmittel
 4006495562357	Delikatess Eiersalat mit Bacon	coop Feine Lebensmittel
 4006495563552	Pikanter Kebab-Hähnchen-Salat	coop Feine Lebensmittel
-4006495636553	Grossmann Peperoni mit Kräutern und Knoblauch 150gGTIN 4006495636553	Grossmann
+4006495636553	Grossmann Peperoni mit Kräutern und Knoblauch 150gGTIN	Grossmann
 4006495739155	Feinster Kräuter-Fleischsalat	Drews
 4006495775658	Peperoni mit Frischkäse	Grossmann Feinkost GmbH
 4006495778055	Oliven mit ganzen Mandeln	Grossmann
@@ -12979,7 +12974,7 @@
 4008088909228	Vital Mix	Fit Food
 4008088911269	Sport Mix	Fit Food
 4008100168060	Tomaten Passata Rustica	Hengstenberg
-4008100168688	Hengstenberg Oro di Parma Tomatenmark mit Basilikum 200g 1.69€ 1kg 8.45€ GTIN 400810016868	Hengstenberg Oro di Parma
+4008100168688	Hengstenberg Oro di Parma Tomatenmark mit Basilikum 200g	Hengstenberg Oro di Parma
 4008100169159	Tomatenmark	Oro di Parma
 4008100169319	Tomaten stückig Bio	Oro di Parma
 4008100169586	Tomatensoße mit Gemüse	ORO d' Italia
@@ -13000,7 +12995,7 @@
 4008258435021	Bites 2go Kakao Dattel Kirsch	Seeberger
 4008258526002	Mikrowellen Popcorn süß	Apèro
 4008258527030	Microwellen-Popcorn	Seeberger
-4008287064322	Krombacher Weizen alkoholfrei 4008287064322 Alkoholfreies Weizenbier	Krombacher
+4008287064322	Krombacher Weizen alkoholfrei	Krombacher
 4008314033857	Sardines	LA COMTESSE
 4008314163639	Tai Shan Glasnudeln	Tai Shan
 4008355001570	Burggraf - Die Weißen Nürnberger Lebkuchen	Wicklein
@@ -13028,7 +13023,6 @@
 4008400153322	Ferrero Küsschen	Ferrero
 4008400181523	Raffaello	Ferrero
 4008400231723	Kinder Überraschung Maxi	Ferrero	Kinder Surprise Maxi 100g Lake Friends
-4008400284620	киндер чоко бос конфеты	Kinder
 4008400300825	Duplo - Big Pack	Ferrero
 4008400302829	Duplo 18 Riegel Big Pack	duplo
 4008400309620	Duplo Cocos 10er Multipack	Duplo
@@ -13070,7 +13064,7 @@
 4008728004313	Dominosteine	Schulte
 4008728053786	Dinkel-Butter-Spekulatius	Schulte
 4008728084605	Dominosteine	Schulte
-4008759114869	Casa di Pietro Scamorza affumicata 4008759114869 Pasta filata Käse geräuchert	Casa di Pietro
+4008759114869	Casa di Pietro Scamorza affumicata	Casa di Pietro
 4008960222919	Alter Schwede - Rücker - 160 g	Rücker
 4009012006501	Mandeln blanchiert und gehobelt	Suntree
 4009012006549	Mandelkerne blanciert und gemahlen	suntree
@@ -13085,7 +13079,7 @@
 4009176091108	American Style Cookies Schokolade	linea natura
 4009176158603	Waffelblättchen	Grabower
 4009176229808	Löffelbiskuits für Tiramisù	Continental Bakeries
-4009176503786	Stieffenhofer Gewürzkuchen 4009176503786 Frühstückskuchen Apfel-Zimt	Stieffenhofer
+4009176503786	Stieffenhofer Gewürzkuchen	Stieffenhofer
 4009233002962	Bio-Steinofen Flammkuchen	Nestlé
 4009233003105	Steinofen Fantastica	Nestlé
 4009233003365	Steinofen Pizza Lachs Spinat	Nestlé
@@ -13296,10 +13290,10 @@
 4013200256708	Leinsamen	Bio Rinatura
 4013200257408	Paprika Cashewkerne Brotaufstrich	Bio rinatura
 4013200381202	Harissa - grün	al Amier
-4013200552220	Ibero Kapern Capotes Vegan Glutenfrei 1,89 €* 60 g Grundpreis 31,50 €* / 1 kg 401320055222	Ibero
+4013200552220	Ibero Kapern Capotes Vegan Glutenfrei	Ibero
 4013200555245	Hojiblanca Oliven mit Paprikapaste	Ibero
 4013200862145	Curry Paste	Sabita
-4013200880811	EDEKA Lien Ying Panko Paniermehl 120g 2.79€ 1kg 23.25€	EDEKA Lien Ying
+4013200880811	EDEKA Lien Ying Panko Paniermehl 120g	EDEKA Lien Ying
 4013200881559	Helle Sojasauce – Lien Ying – 125ml	Lien Ying
 4013200881757	Sambal Orleans	Lien Ying
 4013200888947	Mungobohnen Keimlinge	Lien Ying
@@ -13314,7 +13308,7 @@
 4013320246962	Praliné Macchiato	Gepa
 4013320246986	Milk & Creamy Kids	Gepa
 4013392030049	Stollen In Box	Dr. quendt
-4013392030513	Dr. Quendt Dresdner Christstollen 4013392030513	Dr. Quendt	Dresdner Christstollen
+4013392030513	Dr. Quendt Dresdner Christstollen	Dr. Quendt	Dresdner Christstollen
 4013392081010	Russisch Brot	Dr. Quendt
 4013392082208	Original Dinkelchen	Dinkelchen
 4013392082390	Original Dinkelchen	Dr. Quendt
@@ -13428,7 +13422,7 @@
 4017100818417	Contessa Schoko	Bahlsen
 4017100822001	Grandessa	Bahlsen
 4017100826719	Jupiter Edelherb	Bahlsen
-4017100874017	Zimtsterne 4017100874017 Haselnuss-Zimt-Gebäck mit Glasur	Bahlsen
+4017100874017	Zimtsterne	Bahlsen
 4017194468994	Rhabarber-Vanille Joghurt mild	Schrozberger Milchbauern
 4017338061340	Bauern Rotwurst	Klaas + Pitsch Fleisch- und Wurstwaren GmbH
 4017671040705	Knipp	Friebel
@@ -13564,7 +13558,7 @@
 4021851856901	Pesto Basilico	Gustoni
 4021851867921	Marzipankartoffeln	dennree
 4021851891834	Oblaten-Lebkuchen zweifach sortiert	Dennree
-4021851891957	Dennree Feine Oblaten-Lebkuchen mit Schokoladenglasur 4021851891957 Bio Oblaten-Lebkuchen 	Dennree
+4021851891957	Dennree Feine Oblaten-Lebkuchen mit Schokoladenglasur	Dennree
 4021851924143	Paprika-Chili-Käse	dennree
 4021900009654	Bratmakrelle für die Mikrowelle	Nadler
 4021900131744	Kartoffelsalat mit Essig & Öl	NADLER
@@ -13640,7 +13634,7 @@
 4028332323020	Toskana Mediterrane Creme	Weißenhorner
 4028332442110	Panna cotta Himbeere	Weißenhorner
 4028452110029	Peanut Fudge mit Fleur de Sel	House of Caramel
-4028836808917	Naumburger Sächsischer Leberkäse 4028836808917	Naumburger
+4028836808917	Naumburger Sächsischer Leberkäse	Naumburger
 4028855007681	Pizza Stuffed Crust TexMex	Icewind
 4028857004640	la campagna Steinofenpizza Prosciutto	la campagna
 4028900004559	Yaourt Nature Ea	Suntat	Yaourt Nature Turc
@@ -13674,7 +13668,7 @@
 4030800475063	Hering in Gelee	Homann
 40309057	famila Laru Schweineschmalz 250g 1kg	Laru
 4030917046408	Sandwichcreme Jalapeño	Sanchon
-40309712	Laru Griebenschmalz 150g 1.49€ 1kg 9.93€	ALDI Laru
+40309712	Laru Griebenschmalz 150g	ALDI Laru
 40309736	Gänseschmalz	Laru
 40309750	Party Schmalz	Laru
 4031192197519	Bratöl hoch erhitzbar	Ölmühle Solling
@@ -13710,7 +13704,6 @@
 4032914450523	Reiswaffeln mit Meersazl	basic
 4033300054523	Heringssalat	Tide
 4033443112241	Snack aus Pazifischem Kabeljau	Ikroff	Treska solomkoj
-4033443822324	Палочки кукурузные сладкие	Vkusnyaschka
 4033634302109	thins Kürbiskern	Dr.Karg's
 4034167107803	Chicken Nuggets	Zimbo
 4035149001430	Fischburger	tiko
@@ -13826,7 +13819,7 @@
 4039401086722	Eierlikör Pur	Karls
 4040600001331	Joghurt - Aprikosen	Landliebe
 4040600001348	Joghurt mit erlesenen Brombeeren	Landliebe
-4040600012917	Joghurt mit erlesenen Haselnüssen,	Landliebe
+4040600012917	Joghurt mit erlesenen Haselnüssen	Landliebe
 4040600012948	Joghurt - Heidelbeeren	Landliebe
 4040600015406	Sahne Pudding Vanille	Landliebe
 4040600022107	Grieß Pudding	LANDLIEBE
@@ -13872,7 +13865,7 @@
 4044889000450	Ecuador-Carribean Dark Cranberry	björnsted
 4044889002508	Espresso biscotti	Vivani
 4044983005245	Putengeschnetzeltes	Wingert
-4044983046576	Du darfst Rinderroulade mit würzigem Rotkohl & Kartoffelpüree 4044983046576	Du darfst
+4044983046576	Du darfst Rinderroulade mit würzigem Rotkohl & Kartoffelpüree	Du darfst
 4045178000250	Weizenmehl 550	Campo Verde
 4045178004012	Brotaufstrich Paprika-Olive	Campo Verde
 4045178005491	Campo Verde Baked Beans	Campo Verde
@@ -13899,7 +13892,7 @@
 4045800756661	Bon Appétit Käsesalat mit Champions	Bon Appétit
 4045800760651	Kartoffeln	popp
 4045800761962	Griechischer Krautsalat mit grüner Paprika	Salatkönig
-4045800767391	Feinkost Popp Aioli 250g 2.29€ 1kg 9.16€	Feinkost Popp
+4045800767391	Feinkost Popp Aioli 250g	Feinkost Popp
 4045800770841	Heringssalat	Feinkost Pop
 4045800770872	Rindfleischsalat	popp
 4045800771558	Herzhafter Geflügelsalat	Feinkost Popp
@@ -13907,7 +13900,7 @@
 4045851032004	Orientalischer Bulgur	natsu
 4045851039362	Onigiri Tamago Gurke	natsu
 4045992129625	Hot Dog Danish Style	Allfein Feinkost
-4046408802118	Geflügel-Frikadellen 4046408802118	REWE Bio
+4046408802118	Geflügel-Frikadellen	REWE Bio
 4046505002633	Sauerkirschen	Feel Fruity
 40466255	Skyr & Smoothie Himbeere, Blaubeere, Granatapfel	Milram
 40466279	Skyr & Smoothie Mango, Banane, Passionsfrucht	Milram
@@ -13983,7 +13976,7 @@
 4056489005773	Raspel Schokolade, Vollmilch	Belbake
 4056489012627	Meerrettich	Milbona
 4056489013358	Apfel Pinova	Bio Organic
-4056489013785	GLAS groß lidl Belbake BIO MEHL Weizenmehl Type 550 - Belbake - 500g 0.99€ 4056489013785	Belbake
+4056489013785	GLAS groß lidl Belbake BIO MEHL Weizenmehl Type 550 - Belbake - 500g	Belbake
 4056489014034	Frucht Lassi Mango	Lidl
 4056489014089	BioFruchtQuark Pfirsisch-Mango-Maracuja	Milbona
 4056489021018	Milbona Cremiger Joghurt mild	Milbona
@@ -14283,7 +14276,7 @@
 4061458140874	Schweizer Raclettekäse	Aldi
 4061458142755	Dessert im Gläschen - Apfel-Karamell-Zimt	Aldi
 4061458145671	Gemüse Rahm-Kaiser	All Seasons
-4061458147576	Aldi BACK FAMILY Sahnesteif Für die Zubereitung von Schlagsahne 0.39€ 5x8g-Packung 1kg 9.7	Aldi
+4061458147576	Aldi BACK FAMILY Sahnesteif Für die Zubereitung von Schlagsahne	Aldi
 4061458153508	High Protein Heidelbeer-Joghurt-Erzeugnis	crane
 4061458155243	Süss-saure Sauce, fruchtig	delikato
 4061458156806	Salame	Aldi
@@ -14298,7 +14291,7 @@
 4061458194006	Frischkäsezubereitung Wildlachs	Meine Käsetheke
 4061458213806	Brotaufstrich Alaska-Seelachs	Wonnemeyer
 4061458215787	ALDI Nord KÄSE MILSANI Schweizer Käsescheiben Appenzeller mild-würzig In Scheiben 150g 3.2	Meine Käsetheke
-4061458215800	ALDI MEINE KÄSETHEKE Käse Schweizer Käsescheiben Wildberger In Scheiben 150g 3.49€ 1kg 23.	Aldi
+4061458215800	ALDI MEINE KÄSETHEKE Käse Schweizer Käsescheiben Wildberger In Scheiben 150g	Aldi
 4061458220002	Dattelschnitte mit Walnüssen	California Direct
 4061458221368	Raclette Käse Pfeffer	Aldi
 4061458221382	Raclettekäse - Chili	Aldi
@@ -14508,7 +14501,7 @@
 4101430004814	Kasseler: Netto	Hochland
 4101430174142	Alpenstern Käse für den Ofen, würzig	Alpenstern
 4101530000464	Cremiger Bio-Quark mit mildem Joghurt	Milchwerke Berchtesgadener Land
-4101530001218	Berchtesgadener Land Milder Fruchtjoghurt Pfirsich-Maracuja 4101530001218 Joghurt mild mit	Berchtesgadener Land
+4101530001218	Berchtesgadener Land Milder Fruchtjoghurt Pfirsich-Maracuja	Berchtesgadener Land
 4101530001256	Milder Fruchtjoghurt - Himbeere	Berchtesgadener Land
 4101530002123	Alpenzwerg Bio Schokomilch	Berchtesgadener Land
 4101530008873	FRUCHT BIOghurt Himbeer	Berchtesgadener Land
@@ -14533,9 +14526,9 @@
 4104060012150	Bio-Rahmjogurt mild Mango-Vanille	Andechser Natur
 4104060025631	Bio-Sahne Pudding - Vanille	Andechser Natur
 4104060029066	Joghurt mild - Mango	ANDECHSER NATUR
-4104060029226	Andechser Natur Bio-Fruchtquark Zitrone Halbfettstufe 20% Fett i. Tr. 150g 4104060029226 B	Andechser Natur
+4104060029226	Andechser Natur Bio-Fruchtquark Zitrone Halbfettstufe 20% Fett i. Tr. 150g	Andechser Natur
 4104060029912	Die Zuckerreduzierten Bio-Jogurts Heidelbeere	Andechser
-4104060031304	Andechser Natur Joghurt mild Himbeere 4104060031304 demeter-Jogurt mild Himbeere**, 3,8% F	Andechser Natur
+4104060031304	Andechser Natur Joghurt mild Himbeere	Andechser Natur
 4104060031519	Bio-Joghurt Heidelbeere-Cassis	Andechser Natur
 4104060031670	Joghurt mild Stracciatella	Andechser Natur
 4104060031977	Sommerjogurt Drachenfrucht Guave	Andechser Natur
@@ -14675,7 +14668,7 @@
 42343554	Pudding	Milka
 42343691	Pudding auf Karamell-Soße	Milka
 42354345	Bio Gnocchi	Alnavit
-42354734	EDEKA hayunga alk. FREI BIER Flensburger Radler alkoholfrei 6x0,33l 4,99€ 2,52€/l	EDEKA hayunga alk. FREI BIER Flensburger
+42354734	EDEKA hayunga alk. FREI BIER Flensburger Radler alkoholfrei 6x0,33l	EDEKA hayunga alk. FREI BIER Flensburger
 42356387	Leberwurst fein	Hofmaier
 42356486	Dino-Eier	Karli Kugelblitz
 42356554	Kapern	Las Cuarenta
@@ -14771,7 +14764,6 @@
 4250814900577	Wurstgulasch	Rochlitzer Fleisch- und Wurstwaren AG
 4250859310379	Vegi-Gehacktes	aus der Natur
 4250859310423	Bratrollen Party pikant	Lebe Gesund
-4250922601205	маскарпоне Де Шучия	De Lucia
 4250941706912	Cashewnüsse geröstet / mit Chili	Weltpartner
 4250950119376	Joghurt mild Erdbeere	Mark Brandenburg
 4250950119611	Joghurt mild Stracciatella	Mark Brandenburg
@@ -15267,7 +15259,7 @@
 4311501664131	Peanut Butter Crunchies	Edeka
 4311501665589	Double Salami Steinofenpizza	Gut & Günstig
 4311501665671	Triple Choc Knusper Muesli	Edeka
-4311501667231	EDEKA hayunga Brioche Hot Dog Buns 6ST 270g 2.19€ 1kg 8.12€ 4311501667231	Edeka
+4311501667231	EDEKA hayunga Brioche Hot Dog Buns 6ST 270g	Edeka
 4311501669457	Streichzart	Gut & Günstig
 4311501669662	Bio Schweizer Zartbitter Schokolade 70%	Edeka
 4311501674949	Ziegenkäse am Stück	Edeka
@@ -15956,7 +15948,7 @@
 4001956211829	Wiltmann Geflügel-Salami	Wiltmann
 4001956218811	Geflügel Salami Light	WILTMANN
 4002015532015	Schwarze Olivencreme	Krini
-4002103248118	Erdinger Alkoholfrei 4002103248118 Alkoholfreies Weizen-Schankbier mit feiner Hefe	Erdinger
+4002103248118	Erdinger Alkoholfrei	Erdinger
 4002334117535	Feinjoghurt Karamell	Nestlé
 4002468202305	Hochland Käse	Hochland
 4002566010178	Hellim Grill- & Pfannenkäse	Gazi
@@ -16072,7 +16064,7 @@
 4016623526298	Thüringer Knackwurst	Wolf
 4016883441355	Grüner Tee Darjeeling	Abtswinder Naturheilmittel
 4017100840012	Bratapfel Stollen	Bahlsen	Stollen aux pommes
-4017194470027	Schrozberger Milchbauern Demeter Bio Speisequarkzubereitung 4017194470027 Speisequarkzuber	Schrozberger Milchbauern
+4017194470027	Schrozberger Milchbauern Demeter Bio Speisequarkzubereitung	Schrozberger Milchbauern
 4018462147306	Sommerdinkel Spiralen	byodo
 4018462191002	Cocktail Sauce	Byodo
 4018722102137	Hausmacher Eiernudeln - Spiralen	Alb-Gold
@@ -16267,12 +16259,12 @@
 4104420112483	Beerenmischung (TK)	Alnatura
 4104420131828	Hirse Bällchen	Alnatura
 4104420145122	Bio Kokosblütensirup	alnatura
-4104420145566	Alnatura Dinkel Knäcke Chia 4104420145566 Bio Knäckebrot mit Dinkel 57% und Chiasamen 5%	Alnatura
+4104420145566	Alnatura Dinkel Knäcke Chia	Alnatura
 4104420177789	Bulgur Pfanne Mediterrane Art	Alnatura
 4104420181250	Rostbratwürstchen	Alnatura
 4104420204003	Bruderhahn Eier 10er	Alnatura
 4104420207158	Lasagne	Alnatura
-4104420212794	Alnatura Kokoscurry thailändische Art 4104420212794 Bio Curry-Sauce, thailändisch gewürzt	Alnatura
+4104420212794	Alnatura Kokoscurry thailändische Art	Alnatura
 4104420218284	Salami Sticks luftgetrocknet	Alnatura
 4104420225138	Chia Samen	Alnatura	Chia Samem
 4104420229860	Fruchtriegel Kakao	Alnatura
@@ -16346,7 +16338,7 @@
 4260228140025	Bärlauchbällche	Sieben Ziegen
 4260289443509	Fit Pizza-Backmischung	Nu3	Fit pizza
 4260289447170	Nu3 Bio Cashewmus	Nu3
-4260309580535	R-Rote Bete Bio -1,85€/1.8	Bio-Gemüsebau Hofmann
+4260309580535	R-Rote Bete Bio	Bio-Gemüsebau Hofmann
 4260311980262	Mogli dinkel brezeln	Mogli
 4260362160392	Currypulver	azafran
 4260362166936	Café de Paris Gewürzmischung	azafran GmbH
@@ -16533,7 +16525,7 @@
 4003786912013	Jumbo Cadhews	MAX
 4004042210010	Hassia Sprudel	Hassia
 4004155018213	Chicken Wings Honey & Garlic	Vossko
-4004176000105	Puttkammer Sülzkotelett 4004176000105	Puttkammer
+4004176000105	Puttkammer Sülzkotelett	Puttkammer
 4004802000301	6 frische Bio-Eier aus ökologischer Haltung	eier-land
 4004820220101	Obazda	Dahlhoff Feinkost
 4005009104717	Dinkelkleie	BIO-ZENTRALE
@@ -16600,7 +16592,7 @@
 4013200382001	CousCous	al Amier
 4013320082812	Vilser Kaffee	Weltladen
 4013320333945	Cache Bruch	Gepa
-4013493000095	EDEKA Meierei Horster Buttermilch 0,5% 1l Buttermilch, 0,5% Fett 1l 1.69€	0
+4013493000095	EDEKA Meierei Horster Buttermilch 0,5% 1l Buttermilch, 0,5% Fett 1l	0
 4013545156237	Paprika & Auberginen Brotaufstrich mit Nüssen	Esser Hofladen
 4013608018380	Meersalz Butter	Herzgut
 4013696014325	Wildfleisch Leberwurst	Faszination Wild
@@ -16680,10 +16672,10 @@
 4046700004661	Sauerrahm BIO	Schwarzwaldmilch
 4047247049092	Les Petits	Moser Roth
 4047247095617	Jumbo Erdnüsse in der Schale, geröstet	Trader Joe's
-4047247129190	ALDI SCHWEIN CURRYSTAR Currybockwurst XXL Zum Braten oder für den Grill 4.99€ 5x180-g-Pack	Aldi
+4047247129190	ALDI SCHWEIN CURRYSTAR Currybockwurst XXL Zum Braten oder für den Grill	Aldi
 4047247192767	Paranusskerne	Trader Joe's
 4047247263238	Westminster Tea - Pfirsich	Westminster Tea
-4047247421522	ALDI MEINE METZGEREI Pute Frische Puten-Ministeaks 400g 3.29€ 1kg 8.23€	Aldi
+4047247421522	ALDI MEINE METZGEREI Pute Frische Puten-Ministeaks 400g	Aldi
 4047334091584	Hackfleisch gemischt zum Braten	REWE Bio
 4048795770148	Bio Kartoffeln	Bio Gemüse Brandenburg
 4050094710312	Käsekrainer	Konrad Böhnlein
@@ -16714,8 +16706,8 @@
 4061458003780	GUT BIO Leinsamen	Aldi
 4061458007672	Kürbiskerne	Multinorm
 4061458024853	bio Rindergulasch	Aldi
-4061458031493	ALDI MEINE KÄSETHEKE Käse Bayerischer Alpenweichkase 350g 3.29€ 1kg 9.40€	Aldi
-4061458038775	TRADER JOE‘S Erdnusscreme Crunchy ROT 350g 1.99€ 1kg 5.69€	Trader Joe's
+4061458031493	ALDI MEINE KÄSETHEKE Käse Bayerischer Alpenweichkase 350g	Aldi
+4061458038775	TRADER JOE‘S Erdnusscreme Crunchy ROT 350g	Trader Joe's
 4061458040068	Skyr - Himbeer-Cranberry	Aldi
 4061458040846	Weizenmehl 405	Aldi
 4061458041218	Backfich-Stäbchen	Almare Seafood
@@ -16737,11 +16729,11 @@
 4061458242936	Himbeeren	Natur Lieblinge
 4061458284301	Bio-Hochlandkaffee	Aldi
 4061458284684	Erdnussbutter Creamy	GUT bio
-4061459395815	ASIA GREEN GARDEN Mie-Nudeln Vollkorn 250 g 0.79€ 3.16€	Asia Green Garden
+4061459395815	ASIA GREEN GARDEN Mie-Nudeln Vollkorn 250 g	Asia Green Garden
 4061459456202	Mandeln gehobelt	Bella
 4061461518677	Cheddar würzig	Original Cheddar Cheese
 4061461526504	Delikater Thunfischsalat	Almare
-4061462118333	Fair&Gut Rind. Rinderhackfleisch 1kg 12,38€	Westfalenland
+4061462118333	Fair&Gut Rind. Rinderhackfleisch 1kg	Westfalenland
 4061462132087	Süßes Soft-Aprikosen	Farmer naturals
 4061463926487	Vollmilch	Bio Natura
 4061464836358	Basismüsli - Fach 7	Gut Bio
@@ -16834,7 +16826,7 @@
 4306188250999	Fruchtjoghurt mild Himbeere	Jeden Tag
 4306188366294	Frischkäse Kräuter Doppelrahmstufe	TiP
 4306188411413	Speisequark Magerstufe	Jeden Tag
-4311501345382	Edeka Schwarzwurzeln 4311501345382	Edeka
+4311501345382	Edeka Schwarzwurzeln	Edeka
 4311501384916	Lassi Joghurtdrink Mango	Edeka
 4311501387894	Edeka Bio Espresso	Edeka Bio
 4311501423530	10 frische Eier aus Bodenhaltung Güteklasse A	Gut & Günstig
@@ -16848,7 +16840,7 @@
 4311501677087	Hirtenkäse alla Toskana	EDEKA
 4311501687673	Monster Doppel Kekse	Gut & Günstig
 4311501704707	Fettarmer Joghurt mild	Edeka Bio
-4311501759363	Edeka Bio Joghurt mild 3,8% Mango-Vanille 4311501759363 Bio Joghurt mild mit Mango-Vanille	Edeka	Joghurt mild Mango Vanille
+4311501759363	Edeka Bio Joghurt mild 3,8% Mango-Vanille	Edeka	Joghurt mild Mango Vanille
 4311527621880	Kräuterparadies Basilikum	Edeka
 4311532149775	Rote Beete	Gut und Günstig
 4311532234198	Bio Äpfel Santana Bio	Edeka Bio
@@ -16927,7 +16919,6 @@
 4388844298965	Baguette Salami luftgetrocknet	REWE
 4388860024265	Rote Bete, Scheiben	ja!
 4388860402162	Tilsiter	Rewe
-4607046120424	Сахар белый кристаллический	Русагро
 4770190066884	Surimi in Jumbo-Garnelenform (in Knoblauchöl)	Viči
 4000339335428	Kräuter Aux Herbes	Philadelphia
 4000345046479	Feine Suppe Frühlingssuppe	Natur Compagnie
@@ -16952,8 +16943,8 @@
 4008258252024	Seeberger Datteln Entsteint 500G	Seeberger
 4008258419014	FRÜCHTE-MIX	Seeberger
 4008258423011	Caribic Royal Trockenfrüchte	Seeberger
-4008258460009	Seeberger Crunchy Fava-Snack 4008258460009	Seeberger
-4008314963628	Mie-Nudeln -Hsing Fu-	Tai Shan
+4008258460009	Seeberger Crunchy Fava-Snack	Seeberger
+4008314963628	Mie-Nudeln -Hsing Fu	Tai Shan
 4008355032321	Nürnberger Vanillekipferl	Wicklein	Vanillekipferl
 4008400270326	Kinder Maxi Mix - 133 g	Ferrero	Kinder mix peluche 133g
 4008407011625	Haselnüsse gehackt	Märsch
@@ -17035,7 +17026,7 @@
 4102590043033	Zwiebeln in Balsamico	Hellriegel
 4102590069422	Hellriegel Bella Donna Tagliatelle mit Trüffeln (Tagliatelle con Tartufo)	Hellriegel
 4104420010666	Berglinsen getrocknet	Aldi
-4104420024908	Alnatura Mango Stücke 4104420024908 Bio Mango-Stücke	Alnatura
+4104420024908	Alnatura Mango Stücke	Alnatura
 4104420034181	Erbsen und Karotten	Alnatura
 4104420071926	Frühstückssaft	Alnatura
 4104420129849	Grüne Oliven mit Stein in Lake	Alnatura
@@ -17127,7 +17118,7 @@
 4004980561007	Genuss mix	Ültje
 4005514075021	wie Pfälzer Leberwurst	Tartex
 4006040069294	Haselnüsse Levantiner	Rapunzel
-4006040168669	Rapunzel Geröstete Kürbiskerne 4006040168669 Kürbiskerne geröstet	Rapunzel
+4006040168669	Rapunzel Geröstete Kürbiskerne	Rapunzel
 4006040176367	kidneybohnen	Rapunzel
 4006040356097	Tomaten getrocknet	Rapunzel
 4006181003027	Bioland-Lieblings-Puffer	Schwarmstedter
@@ -17176,7 +17167,7 @@
 4056489466628	Sojagurt Vanille	Vemondo
 4058172365928	Cashewmus	DmBio
 4058172457968	Agavendicksaft	DmBio
-4061458016940	ALDI KING‘S CROWN Gehackte Tomaten geschälte 400g 425ml Dose 0.79€ 1kg 1.98€	King's Crown
+4061458016940	ALDI KING‘S CROWN Gehackte Tomaten geschälte 400g 425ml Dose	King's Crown
 4061458092210	getrocknete Oliven	Cucina Nobile
 4061458142229	Simply Skyr Beeren-Mix	Milsani
 4061458241601	Kulturheidelbeeren	Landgard Süd
@@ -17228,7 +17219,7 @@
 4260575070006	Schad`s Honig	Schad
 4270000583124	Honig & Ostseesalz	Imkermarkt24
 4270000823411	Midsommar Meeressalat	Nordic Oceanfruit
-4280000878946	Little Lunch Thai Curry 4280000878946 Bio-Eintopf mit Gemüse und Gewürzen asiatisher Art	LITTLE LUNCH
+4280000878946	Little Lunch Thai Curry	LITTLE LUNCH
 4300174010000	Tafeläpfel Jonagold	FRUVEG GmbH
 4300175849531	Reis lose Langkornnaturreis	K-Bio Organic
 4305615391779	Kichererbsen	enerBIO
@@ -17239,7 +17230,7 @@
 4311501629819	Eier	Edeka
 4311501704479	Tee Darjeeling	Edeka
 4311527578825	Broccoli, Kl. I	GUT&GÜNSTIG
-4311532180280	Edeka Küchenhelfer erntefrische Kräuter Koriander GTIN 4311532180280	Edeka
+4311532180280	Edeka Küchenhelfer erntefrische Kräuter Koriander GTIN	Edeka
 4311532187579	Heidelbeeren	Gut und Günstig
 4311532264966	Bio Brombeeren	Edeka
 4316268402682	Edelbitter schokolade orange	Choco Edition
@@ -17361,7 +17352,7 @@
 4031829251812	Buntes Ofengemüse	Ökoland
 4035800484022	Knoppers 10er-Pack	Knoppers
 4056489130550	Brie spitzen croquette au brie	Alpen fest style
-4056489181286	VITASIA Udon Noodles 300g 0.99€ 1kg 3.30€	Vitasia
+4056489181286	VITASIA Udon Noodles 300g	Vitasia
 4058172146008	Tomaten reis mit Gemüse und Seitan	DmBio
 4058172329135	Dinkel Grieß	dm
 4058172772474	Bio Schoko Dinkel Porridge mit Haselnüssen	DmBio
@@ -17390,7 +17381,7 @@
 4000358051866	Brot Mehrkorn mit 25 % Saaten 'Voll & Pur'	Pema
 4000398154299	Nudeln - Locken	Gaggli
 4000398255156	Dinkel-Spätzle	Buck
-4000400008732	ALDI BRESSO Frischkäse-Spezialität Leichtgenuss feine Kräuter Aus der Kühlung 150g Becher 	BRESSO
+4000400008732	ALDI BRESSO Frischkäse-Spezialität Leichtgenuss feine Kräuter Aus der Kühlung 150g Becher	BRESSO
 4000405001394	Vegane Teewurst Fein	Rügenwalder
 4000405001745	Veganer Hauchgenuss Curry - Typ Hähnchen	Rügenwalder Mühle
 4000405001783	Veganes Mühlen Geschnetzeltes Typ Hähnchen	Rügenwalder Mühle
@@ -17547,7 +17538,7 @@
 4004880748850	Kostbare Apfelschorle	Bad Dürrheimer
 4004951056495	Bayerisches Leberkäsbrät zum Backen	Gut Ponholz
 4005009101327	Brotaufstich Mediterran	bio Zentrale
-4005009101761	Bio Zentrale Reiswaffeln natur 4005009101761 Reiswaffeln	Bio Zentrale
+4005009101761	Bio Zentrale Reiswaffeln natur	Bio Zentrale
 4005009102140	Veganer Burger Klassik	It's veggie!
 4005009102263	Aufstrich Kürbis Ingwer	Biozentrale
 4005009102492	Hartweizen Rigatoni	bio Zentrale
@@ -17560,7 +17551,7 @@
 4005500023531	Asia sauce	Maggi
 4005500274995	Nescafé Frappé Typ Eiskaffee	Nestlé
 4005514040968	Bio-Brotaufstrich - Paprika-Trio	Allos
-4005514040982	Tartex Bio Spinat Pinienkerne Abendbrotaufstrich 4005514040982 Pflanzlicher Brotaufstrich 	Allos
+4005514040982	Tartex Bio Spinat Pinienkerne Abendbrotaufstrich	Allos
 4005528119865	Flakes mit Erdbeeren und Kirschen	K-Classic
 4005561002889	100% Schoko Crunchy	Bohlsener Mühle
 4005608011775	Original Hohenloher ACE	Eico-Quelle
@@ -17570,7 +17561,7 @@
 4005979000217	Karottenmix Bio	K-Bio Organic
 4006181003676	Bio Rösti-Kroketten	Schwarmseder
 4006181003744	Rösti-Sterne	Schwarmstedter
-4006182005013	Sommer Dinkel Cantuccini mit Mandeln 4006182005013 Knuspriges Dinkel-Mandel-Gebäck	Sommer
+4006182005013	Sommer Dinkel Cantuccini mit Mandeln	Sommer
 4006182005020	Dinkel Schoko Cookies	Sommer
 4006196029692	Tortelloni Pomodoro e Formaggi	K-Classic
 4006229015579	Bärchenwurst	Reinert
@@ -17735,7 +17726,6 @@
 4016249074739	Ohne Muhhh Kakao	Allos
 4016249145330	Kokos Cuisine	Allos
 4016287007522	Plätzchenteig - Schwarz-Weiß	Lawa
-4016337960128	bibigo 비비고 biri beinidd Korean Style Fried Chicken	Bibigo
 4016389041073	Ananassaft	Bauer
 4016607100728	6 frische Bio Eier	KBio
 4016623332868	Geflügel-Schinkenpastete	Wolf
@@ -18338,7 +18328,7 @@
 4061461424435	Pfirsich-Maracuja Eistee Cold Brew	Westminster
 4061461427764	Weisse Riesenbohnen im Aufguss	King's Crown
 4061461443573	Mini-Panettone - Schokoladenstückchen	Gourmet Finest Cuisine
-4061461481360	ALDI Nord Vorrat ASIA GREEN GARDEN Mie-Nudeln Weizennudeln Klassik GTIN 4061461481360	Asia Green Garden
+4061461481360	ALDI Nord Vorrat ASIA GREEN GARDEN Mie-Nudeln Weizennudeln Klassik GTIN	Asia Green Garden
 4061461490355	Schokoröllchen - Zartbitter	Aldi
 4061461497866	Veganes Sandwich Lyoner-Art mit Aufschnitt auf Basis von Soja- und Erbsenprotein	My Vay
 4061461501365	Sultaninen	Aldi
@@ -18471,7 +18461,7 @@
 4062139004546	Pepsi Max Zero Sugar	Pepsi
 4062139009831	Bugles - Paprika Style	Lay's
 4062139025671	Pepsi Zero	Pepsi
-4062300376199	Apfel Reiswaffeln 4062300376199 Bio Apfel-Reiswaffeln	Hipp	Apfel Reiswaffeln
+4062300376199	Apfel Reiswaffeln	Hipp	Apfel Reiswaffeln
 4063367029615	Schocko & Nuss Knuspermüsli	K-Classic
 4063367093470	Konfitüre Erdbeer-Vanille	Kaufland
 4063367097638	Mandeln	Bio Kaufland
@@ -18480,7 +18470,7 @@
 4063367124938	Hühner Nudeltopf	Kaufland
 4063367135903	Champignons	K-Classic
 4063367142253	Thunfischfilets in Olivenöl	K-Classic
-4063367144691	K-Classic Süß-säuerlicher Blumenkohlsalat 4063367144691 Blumenkohlsalat	K-Classic
+4063367144691	K-Classic Süß-säuerlicher Blumenkohlsalat	K-Classic
 4063367145490	Sauerkirschen	K-Classic
 4063367145773	Porridge Schokolade	K-Classic
 4063367145889	Cremige Tomatensuppe	K-Classic
@@ -18577,9 +18567,9 @@
 4066659000217	Bananen Bread Choc Chip	Glow Kitchen
 4067517001315	Grießpudding Zimt	Landliebe
 4067517001599	Joghurt Himbeere	Landliebe
-4067517001629	Landliebe Joghurt mild 3,8% 4067517001629	Landliebe
+4067517001629	Landliebe Joghurt mild 3,8%	Landliebe
 4067517001643	Joghurt Aprikose, Joghurt mit 13,5 % Aprikosenzubereitung, 3,8 % Fett im Milchanteil	Landliebe
-4067517001650	Landliebe Erdbeerjoghurt 4067517001650	Landliebe
+4067517001650	Landliebe Erdbeerjoghurt	Landliebe
 4067796002102	Pflanzendrink, Reis natur	dmBio
 4067796062519	Chili sin carne	dmBio
 4067796063332	Leinsamen, geschrotet	dmBio
@@ -18685,7 +18675,7 @@
 4099200873060	Chips Barbeque Style	BBQ
 4100290068608	Kaergarden Gesalzen	Arla
 4100550010101	Das Pure Haferbrot mit Ölsaaten	Aerzener
-4100910206991	Naschkatze Dessertsoße Vanillegeschmack 4100910206991 Dessertsoße Vanillegeschmack ultraho	Immergut
+4100910206991	Naschkatze Dessertsoße Vanillegeschmack	Immergut
 4101530001492	Schlagrahm	Berchtesgadener Land
 4101530009238	Feinster Schlagrahm	Berchtesgadener Land
 4101540424762	4 x Mini-Cake Vegan - Marmor	Kuchenmeister
@@ -18722,12 +18712,12 @@
 4104420237155	Kakao Knusper Reis	Alnatura
 4104420238725	Datteln entsteint	Alnatura
 4104420240438	Vollkorn Farfalle Nudeln	Alnatura
-4104420244986	Alnatura Haselnuss-Dattel Creme 4104420244986 Bio Haselnuss-Dattel Kakao Creme	Alnatura
+4104420244986	Alnatura Haselnuss-Dattel Creme	Alnatura
 4104420245969	Tomatenstücke Natur	Alnatura
 4104420246584	Ganze Mandel Schokolade	Alnatura
 4104420247031	Mini Karamellwaffeln	Alnatura
 4104420247178	Erbsen und Karotten	Alnatura
-4104420248632	Alnatura Falafel 4104420248632 Bio Trockenmischung mit Kichererbsenschrot zur Zubereitung 	Alnatura
+4104420248632	Alnatura Falafel	Alnatura
 4104420248953	Mais	Alnatura
 4104420249189	Vegetarische Soja Bolo	Alnatura
 4104420250680	Tofu Hack vegan	Alnatura
@@ -19079,7 +19069,7 @@
 4311596410668	Penne Rigate	Edeka
 4311596417957	Weißkraut Salat Gut & Günstig	Edeka
 4311596438914	Erbsen Konserve	GUT&GÜNSTIG
-4311596441716	Gut & Günstig Ciabatta Brötchen 4311596441716	GUT&GÜNSTIG
+4311596441716	Gut & Günstig Ciabatta Brötchen	GUT&GÜNSTIG
 4311596446155	Gurkensticks süß-würzig	Gut & Günstig
 4311596446483	Kartoffelsalat	Edeka
 4311596446940	Champignons	Edeka
@@ -19203,7 +19193,7 @@
 4316268689359	Kräuterquark 10 % Fett	Gutes Land
 4316268691956	Skyr Erdbeer	Gutes Land
 4316268692410	Rohrohrzucker	BioBio
-4316268692908	netto BioBio Haferdrink Naturell 100% Vegan 1l 0.79€	BioBio
+4316268692908	netto BioBio Haferdrink Naturell 100% Vegan 1l	BioBio
 4316268693479	Hauchfeine Scheiben - Gouda	Gutes Land
 4316268693608	Paprika Lyoner	BioBio
 4316268693721	Gouda Jung	Bio Bio
@@ -19379,7 +19369,7 @@
 4337256486057	CREAMY BITS	ja!
 4337256503358	Eiskonfekt	ja!
 4337256527880	Vegane Creme auf Kokosfett	REWE Beste Wahl
-4337256528979	ja! Puten-Geschnetzeltes in pfeffriger Sauce mit Spätzle und Gemüse 4337256528979	ja!
+4337256528979	ja! Puten-Geschnetzeltes in pfeffriger Sauce mit Spätzle und Gemüse	ja!
 4337256530460	Rostbratwürstchen	ja!
 4337256537223	JOGHURT MILD LAKTOSEFREI 3,8% FETT	REWE frei von
 4337256548977	Bourbon Vanille Vegan	REWE Beste Wahl
@@ -19510,7 +19500,7 @@
 4002809050107	Agartine Bio	RUF Lebensmittelwerk KG
 4002823018008	Sonntags-Hahn	Wiesenhof
 4002970001199	Joghurt	HeimatGlück
-4002971010503	Ehrmann Almighurt Haselnuss 4002971010503 Joghurt mild mit 16% Haselnusszubereitung, 3,8% 	Ehrmann
+4002971010503	Ehrmann Almighurt Haselnuss	Ehrmann
 4002971012408	Almighurt - Waldbeeren	Ehrmann
 4002971017601	Almighurt - Typ Apfelstrudel	Ehrmann
 4002971035803	Almighurt - Mohn-Marzipan	Ehrmann
@@ -19525,7 +19515,7 @@
 4003586106988	Donuts Erdnuss Original	Funny frisch
 4003751007447	Grillkäse	Alpenhain
 4003751008734	Grill Käsegenuss Paprika-Chili	Alpenhain
-4003751009038	ALDI ALPENHAIN Camembert-Creme GARTEN. KRRÄUTER Aus der Kühlung 1.49€ 125g. Becher 1kg 11.	ALDI ALPENHAIn
+4003751009038	ALDI ALPENHAIN Camembert-Creme GARTEN. KRRÄUTER Aus der Kühlung	ALDI ALPENHAIn
 4003880138050	Brat Kartoffeln	Agrar FROST	Bramborové plátky
 4004492039995	Surimi	mare Seafood
 4004786013502	Kabanos - Klassik	Houdek
@@ -19587,7 +19577,7 @@
 4008577000269	Erdbeer-Sahne-Rolle	Conditorei Coppenrath & Wiese
 4008577006278	Roggenbrötchen	Coppenrath & Wiese
 4008577006803	Lust auf Kuchen - Feiner Apfel	Coppenrath & Wiese
-4008577006902	Conditorei Coppenrath & Wiese Kuchen Blaubeer-Cheesecake tiefgekühlt 515g 3.49€ 1kg 6.78€	Coppenrath & Wiese
+4008577006902	Conditorei Coppenrath & Wiese Kuchen Blaubeer-Cheesecake tiefgekühlt 515g	Coppenrath & Wiese
 4008577020250	Schwarzwälder-Kirsch-Schnitte	Coppenrath & Wiese
 4008577020441	Gedeckter Apfel	Conditorei Coppenrath & Wiese
 4008713707724	Brüggen Leo Crisp	Brüggen
@@ -19608,7 +19598,7 @@
 4010355119209	Buchweizen ganz	dmBio
 4010355199973	Bio Erdbeer-Fruchtchips, ohne Zuckerzusatz, lecker knusprig, 100% Frucht	babylove
 4010355246141	dmBio 6-Korn Mischung	DmBio
-4010442413654	ALDI Farmer's Snack Mango-Ananas-Mix mit Kokoschips 130g 2.49€ 1kg 19.15€	ALDI Farmer's Snack
+4010442413654	ALDI Farmer's Snack Mango-Ananas-Mix mit Kokoschips 130g	ALDI Farmer's Snack
 4010534012772	Haxenfleisch	Mehlig & Heller
 4010955364146	Feiner Lebkuchen Genuss	Odenwälder Marzipankonditorei
 4011800102920	Haselnuss Crème	Mövenpick
@@ -19622,11 +19612,11 @@
 4013320033340	Grand Chocolat Earl Grey Blanc	Gepa
 4013832426203	Münchner Weißwurst & süßer Senf	Wolf
 4013900500194	Wird geladen …	Riegelein Confiserie
-4014400917772	STORCK nimm2 Bonbon 2,49 € 0.429 kg (5,80 € / 1 kg )	Storck
+4014400917772	STORCK nimm2 Bonbon	Storck
 4014400931327	Caramel Popcorn	Storck
 4014472648130	Naturtrübe Zitrone	Bionade
 4014500059594	Sahne-Joghurt mild - Pfirsich-Maracuja	Zott
-4014500518701	Zott Sahne Joghurt Kirsch Panna Cotta 4014500518701 Sahnejoghurt mild (10% Fett im Milchan	Zott
+4014500518701	Zott Sahne Joghurt Kirsch Panna Cotta	Zott
 4014500519692	Pure Joy Reis Zimt	Zott
 4014500520360	Pudding Choco Plant-Based Almond	Pure Joy
 4014760021324	Alaska Seelachsfilets	K classic
@@ -19722,14 +19712,14 @@
 4047247034647	Grüner Bohnen-Eintopf	Speisezeit
 4047247045865	Pocket-Box Eisbonbons	Sweet Land
 4047247072526	Gebratene Nudeln - Asiatische Art	Aldi
-4047247075824	ALDI KING'S CROWN Delikatess-Gurkenfässchen Mit Dill ATG Abtropfgewicht (ATG) 360g 1.49€ 7	King's Crown
+4047247075824	ALDI KING'S CROWN Delikatess-Gurkenfässchen Mit Dill ATG Abtropfgewicht (ATG) 360g	King's Crown
 4047247083140	Klassisch Porridge	Aldi
 4047247110051	Winterbock (7%)	Schultenbräu
-4047247162890	GUT DREI EICHEN Bayerischer Leberkäs fein 1kg 6.49€	Gut drei Eichen
+4047247162890	GUT DREI EICHEN Bayerischer Leberkäs fein 1kg	Gut drei Eichen
 4047247165112	Butterkekse schottisches Mürbegebäck	Biscotto
 4047247176842	Cracker Classic	Sun Snacks
 4047247189606	Marinierter Grillkäse - Gartenkräuter	Aldi
-4047247192743	TRADER JOE‘S Cashewkerne Naturbelassen 2.39€ 200-g-Beutel kg = 11.95€	King's Crown
+4047247192743	TRADER JOE‘S Cashewkerne Naturbelassen	King's Crown
 4047247226899	Sauerkirschen getrocknet und gesüßt	Gut Bio
 4047247233408	Haselnusskerne ganz	Trader Joe's
 4047247252072	Cashew-Kerne XXL	Aldi
@@ -19738,8 +19728,8 @@
 4047247518536	Pastel de Nata	HMF Food Production
 4047247590488	Der Hirte Natur	My Vay
 4047247714211	Bio-Mozzarella	Bio
-4047247719063	ASIA GREEN GARDEN Fertiggericht Chop Suey 2.29€ 375g Schale 1kg 6.11€	Aldi
-4047247792752	LANDBECK Schwein Ungarische Salami Aus Schweinefleisch; geräuchert; luftgetrocknet 4.79€ 4	Aldi
+4047247719063	ASIA GREEN GARDEN Fertiggericht Chop Suey	Aldi
+4047247792752	LANDBECK Schwein Ungarische Salami Aus Schweinefleisch; geräuchert; luftgetrocknet	Aldi
 4047247883092	Salametti Classik	Aldi
 4047247883108	Salametti Minisalamis XXL - Paprika	Aldi
 4047247883115	Salametti Minisalamis XXL - Schwarzer Pfeffer	Aldi
@@ -19812,13 +19802,13 @@
 4056489675631	Hähnchenbrust	Dulano
 4056489708735	Erfrischungs-Stäbchen Cola-Zitrone	Lidl
 4056489724094	Veganes Kokosdessert Brombeere	Vemondo
-4056489751168	chef select Rote Paprikaschoten 250g 2.99€ 1kg 11.96€	Chef Select
+4056489751168	chef select Rote Paprikaschoten 250g	Chef Select
 4056489762942	Seidenknödel	Deluxe	Quenelles de pommes de terre
 4056489768401	havre gryn	Lidl	Svenska Havregryn
 4056489826675	Veganer Aufschnitt Mortadella-Art	Lidl
 4056489826699	Veganer Aufschnitt mit Schnittlauch	Vemondo
 4056489840688	Frischer Rhabarber-Erdbeer Kuchen	Kuchenzauber
-4056489846901	Vemondo Papaya Mango Curry Veganer Brotaufstrich 4056489846901 Bio Brotaufstrich mit Mango	Vemondo
+4056489846901	Vemondo Papaya Mango Curry Veganer Brotaufstrich	Vemondo
 4056489891079	Tempeh di Soia	Vemondo
 4056489895053	schweinerippchen	Hoisin sauce	Pork Mini Ribs
 4056489920151	Food in a Bottle - Berry Island	Milbona
@@ -19843,14 +19833,14 @@
 4061458011945	Cremiger Quarkgenuss - Limetten-Kuchen	Milsani
 4061458012744	CUCINA NOBILE Italienisches Dessert Tiramisu, 500g hergestellt in Italien; enthält Alkohol	Cucina Nobile
 4061458013673	Marmelade Sauerkirsche	Grandessa
-4061458014588	ALDI Nord WURST HUHN Hähnchenbrustfilet Klassik 150g 2.29€ 1kg 16.27€ GTIN 4061458014588	Böklunder
+4061458014588	ALDI Nord WURST HUHN Hähnchenbrustfilet Klassik 150g	Böklunder
 4061458015707	ALDI MEINE METZGEREI Schinken MEINE METZGEREI Zwiebel-Mettwurst Klassisch; QS-zertifiziert	Meine Metzgerei
 4061458015912	Gut Drei Eichen Nürnberger Rostbratwürste 300g 1kg	ALDI SCHWEIN Gut Drei Eichen
 4061458016933	Spargel Weiß Aldi	Aldi
 4061458018777	Schupfnudeln	Aldi
 4061458018913	Streichfein ungesalzen	Milsani
 4061458020572	Minisalamisticks	wiltmann
-4061458024631	ALDI SUN SNACKS Chips SALZ 200g Beutel 1.09€ 1kg 5.45€	Aldi
+4061458024631	ALDI SUN SNACKS Chips SALZ 200g Beutel	Aldi
 4061458026253	ALDI WONNEMEYER Gewürzbutter-Baguette Verschiedene Sorten Aus der Kühlung 0.99 175-g-Packu	Wonnemeyer Feinkost
 4061458026307	WONNEMEYER Knoblauch-Baguette Aus der Kühlung 0.99. 175-g-Packung 1kg 5.66	Sinnack Backspezialitäten
 4061458028042	Schoko Waffeln Zartbitter	Choco Bistro
@@ -19869,7 +19859,7 @@
 4061458051378	Kichererbsen	King's Crown
 4061458052986	Grüne Erbsen	Aldi
 4061458057875	ALLDI CUCINA NOBILE Gnocchi Nach italienischer Art hergestellt in Deutschland Aus der Kühl	Aldi
-4061458058537	SUN SNACKS Tortilla Chips Salz 300g 1.59€ 1kg 5.30€	Aldi
+4061458058537	SUN SNACKS Tortilla Chips Salz 300g	Aldi
 4061458058971	Salzstangen mit Meersalz	Sun Snacks
 4061458061629	Zimt Chips	Knusperone
 4061458068499	LANDFREUDE Spätzle Aus Hartweizengrieß und frischen Hühnereiern aus Bodenhaltung hergestel	ALDI LANDFREUDE
@@ -19888,9 +19878,9 @@
 4061458103671	Griechischer Weißer Nugat-Riegel	Kreta Food
 4061458106153	Gelbwurst Klassik	Aldi
 4061458109635	Aachener Dominosteine - Vollmilchschokolade	Wintertraum
-4061458109765	WINTERTRAUM Gefüllte Lebkuchenherzen - Zartbitterschokolade 300g 2.19€ 1kg 14.80€	Wintertraum
+4061458109765	WINTERTRAUM Gefüllte Lebkuchenherzen - Zartbitterschokolade 300g	Wintertraum
 4061458109833	Feine Nürnberger Oblaten-Lebkuchen Zartbitterschokolade	Aldi
-4061458109871	Wintertraum Butter-Spekulatius 250g 2.29€ 1kg 9.16€	Aldi
+4061458109871	Wintertraum Butter-Spekulatius 250g	Aldi
 4061458113977	Lachsfilet	Golden Seafood
 4061458119306	Zwieback 150	Goldähren
 4061458119818	Herzhafte Geflügelspezialität	Güldenhof
@@ -19906,7 +19896,7 @@
 4061458154093	Gyros vom Schwein mit 2 Pita & Zazikisoße	Aldi
 4061458157469	Frucht Snack Erdbeere auf Apfelbasis	Gutbio
 4061458158763	Bio-Kokosghurt	Aldi
-4061458160940	Emmentaler Gerieben 45% Fett i. Tr. Aus der Kühlung 1.99€ 250g Beutel 1kg 7.96€ GTIN 40614	Milsani
+4061458160940	Emmentaler Gerieben 45% Fett i. Tr. Aus der Kühlung	Milsani
 4061458164238	Nature Bakes Apfel, Hafer & Haselnuss	Biscotto
 4061458169332	Kaffeeweißer 500g.	Milsani
 4061458173100	Cookies & Cream	Aldi
@@ -19928,13 +19918,13 @@
 4061458230308	Tätzlis nach Schweizer Art	Aldente
 4061458233507	Veggi Base Pizza - Gegrillte Paprika mit Tomatenmark-Boden	Aldi
 4061458233903	Bio-Hafercookies mit Vollmilchschokolade	Aldi
-4061458233910	GUT BIO Bio-Hafercookies 200 g € 1,59 Packung (1 kg = € 7,95) inkl. MwSt. Mit Vollmilch- o	Aldi
+4061458233910	GUT BIO Bio-Hafercookies 200 g	Aldi
 4061458239233	Toast brötchen Weizen	Goldähren
 4061458239875	Edelmarzipan	Moser Roth
 4061458242530	Veganer Salat	mein veggie Tag
 4061458244008	Pork Jerky - Curry	American
-4061458248587	ALDI Nord ZESPRI SunGold Kiwi GREEN Klasse 1. Neuseeland 6 St. 1,69€ 1St. 0,28€ GTIN 40614	Aldi
-4061458251341	Kühlmann Pasta-Salat Penne Schinken 4061458251341 Nudelsalat mit Penne, Tomaten, Kochschin	Wonnemeyer Feinkost
+4061458248587	ALDI Nord ZESPRI SunGold Kiwi GREEN Klasse 1. Neuseeland 6 St.	Aldi
+4061458251341	Kühlmann Pasta-Salat Penne Schinken	Wonnemeyer Feinkost
 4061458268134	Hähnchengeschnetzeltes in Champignon-Rahm-Soße mit Spätzle	BUNTE KÜCHE
 4061458268837	Salatcup Sylter Art	Snack Time
 4061458268943	Salat-Menü - Pasta-Salat mit Pulled Pork	Aldi
@@ -19942,7 +19932,7 @@
 4061458294201	Räucherlachs Long Slice	Aldi
 4061458294249	Black Tiger Garnelen	Aldi
 4061458297912	Frischkäse	Aldi
-4061459111354	Daylicious/Aldi Wrap Hähnchen Teriyaki 4061459111354 Weizenfladen mit gebratenen Hähnchenb	Daylicious
+4061459111354	Daylicious/Aldi Wrap Hähnchen Teriyaki	Daylicious
 4061459162899	Your Coffee Caffè Latte - Kokos Limited Aldition	Limited Aldition
 4061459194111	Bio-Schlagsahne 30 % Fett	Aldi
 4061459263756	Streuselkuchen - Apfel	Aldi
@@ -19971,7 +19961,7 @@
 4061459734324	Plant based Mozzalino	My Vay
 4061459747034	Rinderroulade gefüllt, in Sauce	Gourmet Finest Cuisine
 4061459809190	Joghurt Griechischer Art - Pflaume	Limited Aldition
-4061459863901	GUT DREI EICHEN Edelsalami XXL Geräuchert Aus der Kühlung 1.59€ 180-g-Packung 1kg8.83€	ALDI GUT DREI EICHEN
+4061459863901	GUT DREI EICHEN Edelsalami XXL Geräuchert Aus der Kühlung	ALDI GUT DREI EICHEN
 4061459869200	Lyttos Joghurt	Lyttos
 4061459895469	Latte Macchiato	BARISSIMO
 4061459961294	Snack-Bowl - Fleischbällchen	Houdek
@@ -19984,7 +19974,7 @@
 4061461099909	Bio-Hamburger vom Rind	Aldi
 4061461150853	Grillies XXL - Röstzwiebel	BBQ
 4061461201821	Mini-Frikadelken-Bällchen	Aldi
-4061461203603	BIO Knusperecken Mais & Hülsenfrüchte kontrolliert ökologische Erzeugung vegan 1.39€ 80-g-	Bio+
+4061461203603	BIO Knusperecken Mais & Hülsenfrüchte kontrolliert ökologische Erzeugung vegan	Bio+
 4061461292089	Salami-Snack-Pralinen - Chili	Landbeck
 4061461469177	Eigen Vak Thüringer Bratwurst Thüringer Rostbratwurst Herzhaft-mittelfein; zum Braten oder	Gut drei Eichen
 4061461558178	White Tiger Bio-Garnelen	Bio Aldi
@@ -20146,9 +20136,9 @@
 4066447877021	Tomatensauce gerösteter Knoblauch	DM
 4066447880410	Roggen Sauerteig Extrakt	dmBio
 4066447898729	Tomaten, sonnengetrocknet, eingelegt in Öl	DM
-4066600207405	EDEKA hayunga Paulaner Limo 20ger Flaschen à 0.5 Liter Kiste zzgl. 2.38 € Pfand 13.99€ plu	Paulaner
-4066600209409	EDEKA hyunga Paulaner Cola 0,5l 1l 20x0,5l 9.99€	Paulaner
-4067517001773	Landliebe Mango 4067517001773 Joghurt mit 13,5 % Mangozubereitung, 3,8 % Fett im Milchante	Landliebe
+4066600207405	EDEKA hayunga Paulaner Limo 20ger Flaschen à 0.5 Liter Kiste zzgl.	Paulaner
+4066600209409	EDEKA hyunga Paulaner Cola 0,5l 1l 20x0,5l	Paulaner
+4067517001773	Landliebe Mango	Landliebe
 4067776052509	Feiner Blattsalat Mix	Kaufland
 4067796014280	Bliss Balls Nuss-Nougat Füllung	dmBio
 4067796053869	Feine Mandelherzen	DmBio
@@ -20157,7 +20147,7 @@
 4067796084863	Ahornsirup Grad C	dmBio
 4067796091649	Mini Dinkel Schokokekse	DmBio
 4067796096347	Nudeln, Fusilli aus roten Linsen	dmBio
-4067796181463	Bio Haferflocken Großblatt 500g 0.85€ 1kg 1.70€	dmBio
+4067796181463	Bio Haferflocken Großblatt 500g	dmBio
 4067796181500	Haferflocken, Feinblatt, glutenfrei	dmBio
 4067796185973	Dessert Creme Zitrone Mohn	Dm Bio
 4068134024374	Proteinriegel	WellMix
@@ -20352,7 +20342,7 @@
 4311501035368	Nuss Nougat Creme	Edeka
 4311501044797	Fettarmer Joghurt mild	Edeka Bio
 4311501048931	Sockey Wildlachs	Gut&Günstig
-4311501049372	Pangasiuefillets, ohne Haut, praktisch grätenfrei, glasiert, tiefgefroren,	GUT & GÜNSTIG
+4311501049372	Pangasiuefillets, ohne Haut, praktisch grätenfrei, glasiert, tiefgefroren	GUT & GÜNSTIG
 4311501050873	Hummus Ingwer-Orange	Edeka
 4311501089477	Bio-Walnusskerne	Edeka
 4311501091456	My Veggie Veganes Geschnetzeltes Gyros Art	Edeka
@@ -20400,7 +20390,7 @@
 4311501714645	Edeka Bio Hummus Natur	Edeka Bio
 4311501714676	Kuchen - Tortenboden	Gut & Günstig
 4311501720011	Müsli Cereal Time Out	Edeka
-4311501735763	Herzstücke/Edeka Klassik Baguette 4311501735763 Steinofenbaguette	Edeka
+4311501735763	Herzstücke/Edeka Klassik Baguette	Edeka
 4311501744260	Matjesfilet nach nordischer Art mit Sauce nach Sylter Art	Edeka
 4311501745038	Knusperfilet im Backteig aus Alaska-Seelachsfilet	Edeka
 4311501746035	Tortenpfirsiche in Schnitten	Edeka
@@ -20441,7 +20431,7 @@
 4316268591553	Feine Kugeln	Netto
 4316268608985	schwarze Bohnen	Beste Ernte
 4316268612234	Ananas in Scheiben, Beste Ernte	Beste Ernte
-4316268615167	Gutes Land Hirtenkäse 250g 1.49€ 1kg 5.96€	Gutes Land
+4316268615167	Gutes Land Hirtenkäse 250g	Gutes Land
 4316268619622	Yummi - Frischkäse-Jalapeños mit Paprika-Chili-Dip	American Style
 4316268621847	Gutsländer Chili	Gutes Land
 4316268623544	Tortelloni Schinken-Sahne	Mondo Italiano
@@ -20451,7 +20441,7 @@
 4316268628976	Leo Crisps	Kornmühle
 4316268629201	Basis Müsli 5-Korn Mix	BioBio
 4316268631624	Bio-Mandeldrink, ungesüßt	BioBio
-4316268633352	Lieblings Nussnougat Creme 400g 2.49€ 1kg 6.23€	Lieblings
+4316268633352	Lieblings Nussnougat Creme 400g	Lieblings
 4316268634328	Brauner Rohrzucker	Netto Marken-Discount
 4316268635066	Quarkbällchen	Backstube
 4316268638203	Kichererbsen Kartoffelsnack Sour Cream Onion Geschmack	Clarky's
@@ -20544,7 +20534,7 @@
 4337256090650	Chili Con Carne	REWE Beste Wahl
 4337256099288	King prawns Garnelen	Rewe
 4337256153843	Delikatess Bockwuerstchen	JA
-4337256201179	Rewe Beste Wahl Penne Spinat 4337256201179 Penne-Nudeln mit Blattspinat und Edelpilzkäse (	Rewe
+4337256201179	Rewe Beste Wahl Penne Spinat	Rewe
 4337256220262	Mango Vanille	Rewe
 4337256235747	Edelsalami	Ja
 4337256242813	Erdnüsse geröstet und gesalzen	Bravo Snack Me
@@ -20678,7 +20668,7 @@
 4000417620217	Kaffee Knusper	Ritter Sport
 4000417620811	Ritter Sport - Smarties in Weisser Schokolade	Ritter SPORT
 4000417622013	Waffel	Ritter Sport
-4000417629418	RITTER SPORT Kakao-Mousse 4000417629418 Gefüllte Alpen-Vollmilchschokolade mit einer aufge	RITTER SPORT
+4000417629418	RITTER SPORT Kakao-Mousse	RITTER SPORT
 4000417629814	Kokos Gefüllte Vollmilchschokolade mit Kokos-Creme	Ritter Sport
 4000417652102	Schokowürfel	Ritter Sport
 4000417660312	Alpenmilchschokolade	Ritter Sport
@@ -20828,7 +20818,7 @@
 4000607849800	Weiße Mandel	Schogetten
 4000607867804	Blätterkrokant	Trumpf
 4000611000921	SESAM	wasa	SESAM Wasa
-4000624056724	Sauerkraut Wein-	Hufelschulte
+4000624056724	Sauerkraut Wein	Hufelschulte
 4000647566613	Salami & Gouda	Hello Baguette
 4000784009400	Salat grilled Chicken	Nico Frisch
 4000789388739	Hähnchen-Innenfilets	Gut Ponholz
@@ -21023,7 +21013,7 @@
 4002575604603	Aachener Pflümli Marmelade	Zentis
 4002575610635	Erdnussbutter	Zentis
 4002575618150	Natur Rein Erdbeere	Zentis
-4002575618198	Aprikose Aprikose-Fruchtaufstrich, stückig 4002575618198	Zentis
+4002575618198	Aprikose Aprikose-Fruchtaufstrich, stückig	Zentis
 4002575629071	Aprikosen-Marmelade	Marmelade
 4002575629194	Marmelade Brombeer	Zentis
 4002575631425	Marmelade / Fruchtaufstrich Zweierlei Kirschen	Landliebe
@@ -21260,7 +21250,7 @@
 4005514616408	Veganer Feinkost Salat wie Geflügel Salat	Allos
 4005517004011	Orangensaft	Amecke
 4005517004134	Orangensaft	Amecke
-4005561003732	Bohlsener Mühle Snäckebrot Chia & Leinsaat 4005561003732 Snäckebrot® Chia & Leinsamen kräf	Bohlsener Mühle
+4005561003732	Bohlsener Mühle Snäckebrot Chia & Leinsaat	Bohlsener Mühle
 4005561003930	Dinkel Spekulatius	Bohlsener Mühle
 4005561006597	Traffix	Bohlsener Mühle
 4005561532409	Haferling	Bohlsener Muhle
@@ -21398,7 +21388,7 @@
 4006795340341	Kokosmilch	K-Bio Organic
 4006814001796	Blockschokolade	Müller & Müller GmbH
 4006814004261	Kuvertüre, Vollmilch	Wawi
-4006814005602	Schoko-Reis Wölkchenleicht-1,99€/2.9	Wawi
+4006814005602	Schoko-Reis Wölkchenleicht	Wawi
 4006814026119	Nappo	Nappo
 4006824019200	Joghurt Dressing	Develey
 4006824991032	Curry Sauce	07.10.2023
@@ -21437,7 +21427,7 @@
 4007552306822	Chili Würzmischung für Chili con Carne	Fuego
 4007552308802	Tortilla Wrap	Fuego
 4007552310447	Red Jalapeños sliced	Fuego
-4007680105359	famila Soßen Jürgen Langbein Feine Küche GEMÜSE-FOND 500 ml 1.99€ 1l 3.98€	Feine Küche Jürgen Langbein
+4007680105359	famila Soßen Jürgen Langbein Feine Küche GEMÜSE-FOND 500 ml	Feine Küche Jürgen Langbein
 4007695032725	Flönz (Blutwurst mit Speck)	GS Schmitz
 4007801107910	Gartenkräuter	Knorr
 4007835100079	Morbier	Fromagerie Perrin Vermot
@@ -21501,7 +21491,7 @@
 4008211000334	Quietschpinker Kaktus	Nestlé
 4008211004349	Salted Caramel Eis	Nestlé
 4008211005124	Cookie Dough	Mövenpick
-4008253000019	EDEKA Kemm Echte Kemm'sche Kuchen 200G (Kemm) 2,89€ 14,45€ 1kg	EDEKA Kemm
+4008253000019	EDEKA Kemm Echte Kemm'sche Kuchen 200G (Kemm)	EDEKA Kemm
 4008258039007	Rauchmandeln geröstet, gesalzen	Seeberger
 4008258102008	Gebrannte Haselnusskerne	Seeberger
 4008258130056	Walnüsse	Seeberger	Cerneaux de noix
@@ -21595,7 +21585,7 @@
 4008577006346	Kaisersemmeln	Coppenrath & Wiese
 4008577006827	Erdbeer Cheesecake	Confiseur Coppenrath & Wiese
 4008577020212	Windbeutel Kirsch	Conditorei Coppenrath & Wiese
-4008577020359	Coppenrath & Wiese Käse - Sahne Mandarine 4008577020359 Käse-Sahne-Mandarinen-Blechkuchen,	Coppenrath & Wiese
+4008577020359	Coppenrath & Wiese Käse - Sahne Mandarine	Coppenrath & Wiese
 4008585103174	Kartoffeln mal anders,Käse	Sonnen Bassermann
 4008601250752	Milk chocolate	friedel
 4008601406357	Friedel Schokoladenosterhase aus Vollmilch	Friedel
@@ -21651,7 +21641,7 @@
 4009239162509	Tapas Party Shrimps mit Teriyaki-Dip	deutschesee Fischmanufaktur
 4009239608656	Thunfisch in Aufguss	Deutsche See
 4009239608786	Thunfisch in nativem Olivenöl Extra	Deutsche See
-4009239630121	Deutsche See Garnelen Mango-Kokos 4009239630121 Salat mit Garnelen (35%), Mangowürfeln und	Deutsche See
+4009239630121	Deutsche See Garnelen Mango-Kokos	Deutsche See
 4009249001010	Golden Toast Weizen Toast	Golden Toast
 4009249001041	Butter Toast	Golden Toast
 4009249002277	Fitnessbrot mit 5 % Ölsaaten	Lieken Urkorn
@@ -21793,7 +21783,7 @@
 4011437042248	Veganer Nacho dip	Vitam
 4011574186355	Belgische Waffeln	Pascal Ernest
 4011753013021	Mühlenbrot geschnitten	Rottaler Mühlbachbäcker
-4011800045005	Schwartau Sauce Himbeere 4011800045005 Himbeersauce	Schwartau
+4011800045005	Schwartau Sauce Himbeere	Schwartau
 4011800049010	Sauce Caramel	Schwartau
 4011800049805	Sauce Amarena-Kirsch	Schwartau
 4011800087210	Erdbeermarmelade	KaMa
@@ -21887,7 +21877,7 @@
 4012359180001	Feto Fermentiertes Tofuprodukt Natur	Taifun	Natural Feto Fermented Tofu
 4012359714206	Basilikumtofu	Taifun
 4012359736109	Tofu Wienerle	Tukan
-4012362080602	Zetti Knusperflocken klassik 4012362080602 Vollmilchschokolade mit Mehrkorn-Knäckebrote	Zetti
+4012362080602	Zetti Knusperflocken klassik	Zetti
 4012362080701	Knusperflocken zartbitter	Zetti
 4012362080800	Knusperflocken weiß	Zetti
 4012362999669	Bambina Classic	Zetti
@@ -21967,7 +21957,7 @@
 4013182028584	Chili Sin Carne	Naba Feinkost
 4013182028591	Vegetarische Gulaschsuppe	Reichenhof
 4013182031164	Linsen Eintopf mit Balsamico	Nabio
-4013182031188	Nabio Rote Linsen Dal mit Kokosmilch 4013182031188 Bio Linseneintopf	Nabio
+4013182031188	Nabio Rote Linsen Dal mit Kokosmilch	Nabio
 4013182031195	Gemüse Ravioli in Tomatensauce	Nabio
 4013182031249	No Butter no Chicken	Naba Feinkost
 4013200105204	Pfefferoni scharf-pikant	Liakada
@@ -22033,7 +22023,7 @@
 4013752019547	Der Markenzwieback 3x12	Brandt
 4013752019646	Zwieback ohne Zuckerzusatz	Brandt
 4013752022646	Feldbacher Zwieback	Feldbacher Zwieback
-4013752027405	Brandt Vollkorn Zwieback 4013752027405 Vollkornzwieback	Brandt
+4013752027405	Brandt Vollkorn Zwieback	Brandt
 4013752048547	Zwieback Mini	Brandt
 4013752053008	Zwieback	Brandt
 4013752077059	Zwieback	Feldbacher Zwieback
@@ -22075,7 +22065,7 @@
 4014500508870	Gourmet Joghurt mild	Zott
 4014500509327	Fruchtjoghurt mild Kirsch	Mertinger Milchhof
 4014500509747	Zott Cheese Snack X4	Zott
-4014500510170	Zott Sahne Joghurt Waldfrucht 4014500510170	Zott
+4014500510170	Zott Sahne Joghurt Waldfrucht	Zott
 4014500512747	Monte white Milchcreme	Monte
 4014500517384	Monte	zott
 4014500518343	Zottis Pfirsich	Zott
@@ -22108,7 +22098,7 @@
 4015637824598	Mehlmix glutenfrei	Bauckhof
 4015637824833	Falafel	Bauck Hof
 4015637826424	Porridge	Bauck Hof
-4015637826455	EDEKA Bauckhof MEHL Sojamehl getoastet bio 250g 2.69€ 1kg 10.76€	Bauck Hof	Sojamehl
+4015637826455	EDEKA Bauckhof MEHL Sojamehl getoastet bio 250g	Bauck Hof	Sojamehl
 4015637827438	Mühlenbrot 7-Saaten	Bauck Hof
 4015637832517	Weizenmehl 550	Bauck Hof
 4015637832616	Weichweizen Grieß	Bauck Hof
@@ -22161,7 +22151,7 @@
 4017079411251	Gemüse auf Reis	Frenzel
 4017100119910	Erdnuss Knusper	Bahlsen
 4017100124211	Zookekse (-30% Zucker)	Bahlsen
-4017100297618	Brandt Hobbits schoko 4017100297618 Hafer-Mürbekeks mit Vollmilchschokolade	Brandt
+4017100297618	Brandt Hobbits schoko	Brandt
 4017100334757	Kaffee-Gebäck, Kekse mit Buttergeschmack	Brandt
 4017100341014	Messino cranberry	Bahlsen
 4017100362026	Leibniz Cream - Dark Choco	Leibniz
@@ -22175,7 +22165,7 @@
 4017100847011	Jupiter Edelherb	Bahlsen
 4017100871030	Schoko Lebkuchen	Bahlsen
 4017194160034	Fränkischer Joghurt mild	Echt Franken
-4017194469830	Schrozberger Milchbauern demeter Mango Joghurt mild 4017194469830 JOGHURT mild mit Mangozu	Schrozberger Milchbauern
+4017194469830	Schrozberger Milchbauern demeter Mango Joghurt mild	Schrozberger Milchbauern
 4017194489005	Vanille Eis	Schrozberger Milchbauern
 4017194489265	Amarena Kirsch Eis	Schrozberger Milchbauern
 4017267038314	Ofenleberkäse Typ Pizza	Kupfer
@@ -22271,7 +22261,7 @@
 4019736006169	Kinder Ketchup	Zwergenwiese
 4019736007913	Tomesan Tomate Parmesan Brotaufstrich	Zwergenwiese
 4019736008149	Erdbeer-Konfitüre Fruchtgarten	Zwergenwiese
-4019736008828	Zwergenwiese Streich Bärlauch 4019736008828 Veganer Bio Brotaufstrich aus Sonnenblumenkern	Zwergenwiese
+4019736008828	Zwergenwiese Streich Bärlauch	Zwergenwiese
 4019736008897	Streich Meerretich	Zwergenwiese
 4019736008934	Streich Rote Bete-Meerrettich	Zwergenwiese
 4019736010142	Streich Rucola-Senf	Zwergenwiese
@@ -22444,14 +22434,14 @@
 4024698198814	Leberwurst im Ring	Golßener
 4024698272804	Rindfleischknacker	Golßener
 4024698482029	Spreewälder Frühlingskartoffelsalat mit Mayonnaise & Kräutern	Golßener
-4024698482159	Golßener Eiersalat mit Gurke 4024698482159	Golßener
+4024698482159	Golßener Eiersalat mit Gurke	Golßener
 4024698482166	Schinken-Lauchsalat mit Ananas	Golßener
 4024698484252	Eiersalat	Golßener
 4024698486324	Spreewälder Nudelsalat mit Currysauce	Golßener
 4024698490413	Geflügelsalat mit Mandarinen	Golßener
 4024807119082	Lungwurst	Original Pommernland
 4024807800379	Mini-Bratklops nach Hausmacher Art	Pommernland
-4024884012511	Herzberger Mehrkorn Bio-Brötchen 4024884012511 Bio-Mehrkornbrötchen	Herzberger
+4024884012511	Herzberger Mehrkorn Bio-Brötchen	Herzberger
 4024884012696	Dinkelrusti Bio-Brötchen	herzberger Bäckerei
 4024884036555	Mini Marzipan (mein kleiner Stollenmoment)	Herzberger
 4024884045502	Bio Weizen-Butter Toast	Herzberger
@@ -22548,7 +22538,7 @@
 4030957091680	Karottensalat nach koreanischer Art, mild	Kindsvater
 4030957181275	Räucherkäse	Monolith	Schmelkzkse
 4030957561305	Buchweizen	ЖИТНИЦА	Sarrasin Précuit
-40309729	EDEKA Laru Zwiebelschmalz 150g 1.89€ 1kg 12.60€	EDEKA Laru
+40309729	EDEKA Laru Zwiebelschmalz 150g	EDEKA Laru
 4031072006689	Ciabatta Schinken Röstzwiebeln	Feinkost Käfer
 4031072206652	Ciabatta Tomate Bärlauch	Feinkost Käfer
 4031192441537	Leinsamen-Mehl, teilentölt (Bio)	Ölmühle Solling
@@ -22657,7 +22647,7 @@
 4036577938138	Teigblätter für Börek	Dilek
 4037300039214	Waldpilz Schmand Suppe	Erasco
 4037300039436	Heisse Tasse, Tomaten Creme	Erasco
-4037300103236	Erasco Linsentopf mit Würstchen 4037300103236 Linsentopf mit Würstchen	Erasco
+4037300103236	Erasco Linsentopf mit Würstchen	Erasco
 4037300103267	Reistopf mit Fleischklößchen	Erasco
 4037300104004	Erbseneintopf vegetarisch	Erasco
 4037300104035	Vegetarischer Gemuese Nudel-Topf	Erasco
@@ -22810,7 +22800,7 @@
 4045800750119	Fleischsalat	Bon Apetit
 4045800758818	Pellkartoffelsalat mit Ei	Bon appetit
 4045800762853	Nudelsalat „norddeutsch” mit Karotte und Erbsen	Salatkönig
-4045800767315	EDEKA Popp Feinkost Tzatziki-Salat 500g. 2.69€ 1kg 5.38€	EDEKA Popp Feinkost
+4045800767315	EDEKA Popp Feinkost Tzatziki-Salat 500g.	EDEKA Popp Feinkost
 4045800770834	Farmersalat	popp
 4045800770940	Waldorfsalat	Popp
 4045800770971	Amerikanischer Krautsalat	Feinkost Popp
@@ -22873,7 +22863,7 @@
 4047247395687	Ziegen-Weichkäse 45 % Fett	Roi de trefle
 4047247404525	Butterkäse	Hofburger
 4047247432801	ALDI ROI DE TREFLE Käse Ziegenkäse-Spezialität Ziegenfrischkäsetaler, 200 g Aus der Kühlun	Aldi
-4047247452724	(Une Specialite de Mayenne) 4047247452724	Une Specialite de Mayenne
+4047247452724	(Une Specialite de Mayenne)	Une Specialite de Mayenne
 4047247457514	Haselnuss-Kerne	Trader Joe's
 4047247458306	Trail Mix	Trader Joe's
 4047247571029	Mini-Cabanossi	Aldi
@@ -22881,10 +22871,10 @@
 4047247576666	Tiroler Speck g.g.A.	Alpenschmaus
 4047247588768	Corned Turkey Putenfleisch mit Rindergelatine	Aldi
 4047247604628	Münchner Weißwurst	Böklunder
-4047247679473	ALDI SCHWEIN GUT DREI EICHEN Koch-Hinterschinken Voll im Geschmack; QS-zertifiziert 1.49€ 	ALDI SCHWEIN Böklunder
+4047247679473	ALDI SCHWEIN GUT DREI EICHEN Koch-Hinterschinken Voll im Geschmack; QS-zertifiziert	ALDI SCHWEIN Böklunder
 4047247881258	Chicken Nuggets mit Dip	JT Global Food
 4047247896320	Mini-Kabanossi XXL	Aldi
-4047247994460	ALDI MILSANI Ziegenkäsespezialität Ziegencreme Natur, 150g Aus der KÜHLUNG 1.99€ Packung 1	Aldi
+4047247994460	ALDI MILSANI Ziegenkäsespezialität Ziegencreme Natur, 150g Aus der KÜHLUNG	Aldi
 4047329132261	Rindfleischknacker	Radeberger Fleischwaren
 4047329132414	Sächsische Urknacker	Original Radeberger
 4047329138782	Würstchen-Snack	Radeberger
@@ -22929,7 +22919,7 @@
 4054700430304	Buttermilch-Dessert Verschiedene Sorten	FrieslandCampina
 40554051	Yoghurt mit der Ecke	Edeka
 40554419	Sooo Sahnig Sahnejoghurt Mild Kirsche	Edeka
-4055500012523	ALDI Nord Aufstriche BIHOPHAR Blütenhonig-Spezialität Holunder -33 % 4.99€ UVP 7.49€ 500-g	ALDI Nord Aufstriche BIHOPHAR
+4055500012523	ALDI Nord Aufstriche BIHOPHAR Blütenhonig-Spezialität Holunder -33 %	ALDI Nord Aufstriche BIHOPHAR
 4056114005345	Dinkel Hanf Kekse mit Schokolade und Macapulver	Sommer
 4056489008675	Quinoa-salat	Chef Select	Quinoa Salad
 4056489009603	Prinzessbohnen im Speckmantel	Deluxe
@@ -23350,7 +23340,7 @@
 4061458030908	Funky American Ice Cream - Cookie Dough	Aldi
 4061458031462	Mini-Sachertorte	Aldi
 4061458031486	Bayrischer Alpenweichkäse	Meine Käsetheke
-4061458032841	ALDI TESOROS DEL SUR. Oliven Nach spanischer Art geschwärzt entsteint 0.59€ 212ml Dose 1kg	King's Crown
+4061458032841	ALDI TESOROS DEL SUR. Oliven Nach spanischer Art geschwärzt entsteint	King's Crown
 4061458036399	Mini Osterhäschen Milchcremefüllung	Aldi
 4061458036412	Mini Häschen	Aldi
 4061458036429	Schoko-Hase - Edelvollmilch	Aldi
@@ -23375,7 +23365,7 @@
 4061458045186	Suppe Grüne Bohnen Eintopf	la finesse
 4061458045766	HOT DOG Brötchen	Goldähren
 4061458045995	Brat- und Grilltaler - Paprika-Chili	Aldi
-4061458046046	ALDI Nord GOLDÄHREN Französisches Steinofen-Baguette Zum Aufbacken 1.19 250-g-Packung kg =	Aldi
+4061458046046	ALDI Nord GOLDÄHREN Französisches Steinofen-Baguette Zum Aufbacken 1.19 250-g-Packung kg	Aldi
 4061458046107	Cremia Frischkäse laktosefrei	Aldi
 4061458046145	Cremia	Alpenmark
 4061458047241	peanuts	Choceur
@@ -23461,7 +23451,7 @@
 4061458157209	Salbei-Kirsch-Bonbons	Pro Dimi Pharma
 4061458157544	Gouda, gerieben	Hofburger
 4061458158756	Mandelghurt	Aldi
-4061458159739	ALDI SUN SNACKS Erdnussflips XXL Mit 33 % Erdnussanteil und Meersalz 1.69€ 450g. Beutel 1k	Aldi
+4061458159739	ALDI SUN SNACKS Erdnussflips XXL Mit 33 % Erdnussanteil und Meersalz	Aldi
 4061458162364	Wok-Nudeln - Bändchen	Asia Green Garden
 4061458165235	Mini-Teller - Kochschinken, gebacken	Aldi
 4061458165242	Mini-Teller - Fleischwurst	Aldi
@@ -23622,7 +23612,7 @@
 4061461816797	Maronen ganz, gegart und geschält	Aldi
 4061461830601	Star Rice - Crunchy Happen	Choceur
 4061461857219	Weinblätter - Oriental	Aldi
-4061461885038	ALDI SCHWEIN GÜLDENHOF Bruzzlkracher Bruzzlkracher Klassik, 400 g 3.69€ Packung 1kg = 9.23	Aldi
+4061461885038	ALDI SCHWEIN GÜLDENHOF Bruzzlkracher Bruzzlkracher Klassik, 400 g	Aldi
 4061461886493	Oaties Wild Berries	Biscotto
 4061461903169	Das Rustikale - Saaten	Aldi
 4061461923075	Big Riffels Paprika	Snack Fun
@@ -23932,7 +23922,7 @@
 4068706745041	Kalbsragout Fin	Gourmet Finest Cuisine
 4068706763427	Cordon Bleu	Meine Metzgerei
 4068706856792	Vol-Au-Vent Königinpasteten	Back Family
-4068706903427	ALDI KING'S CROWN Delikatess-Gurkenfässchen Mit Dill ATG Abtropfgewicht (ATG) 360g 1.49€ 7	ALDI KING'S CROWN
+4068706903427	ALDI KING'S CROWN Delikatess-Gurkenfässchen Mit Dill ATG Abtropfgewicht (ATG) 360g	ALDI KING'S CROWN
 4068706959677	Milch Mäuse Weiss	Aldi
 4069365033869	Sardinen in Sonnenblumenöl mit Chili	Almare Seafood
 4069365095072	Tomate Basilikum Aufstrich	Rettenswert
@@ -23975,7 +23965,7 @@
 4071800002491	Mehrkornbrötchen	Frühstücksbrötchen
 4071800004372	Krustenbrot	Harry
 4071800004785	Roggenvollkornbrot	Gutes aus der Bäckerei
-4071800005119	Fladenbrot 4071800005119 Weizenbrot	Pide
+4071800005119	Fladenbrot	Pide
 4071800007199	Frühstücksbrötchen	Brotland GmbH
 4071800007397	Roggenkrüstchen	Frühstücksbrötchen
 4071800027678	Steinofenbrötchen	Brotland
@@ -23987,9 +23977,9 @@
 4071800044736	Chia balance	Harry
 4071800045733	Sandwich kings	Harry
 4071800046587	Gemischte Brötchen 6 Weizen zum Fertigbacken	Gutes aus der Bäckerei
-4071800049533	Vital+ Vitamin 4071800049533 Weizenmischbrot	Harry
+4071800049533	Vital+ Vitamin	Harry
 4071800050614	Dinkel Sandwich	Brotland
-4071800051314	Harry Anno 1688 Rustikal 4071800051314 Weizenmischbrot	Harry
+4071800051314	Harry Anno 1688 Rustikal	Harry
 4071800052410	Party-Rad	Brotland GmbH
 4071800052618	Mischbrot anno 1688 klassisch	Harry
 4071800052724	Protein Sandwich	Harry
@@ -24008,7 +23998,7 @@
 4075600114866	Protein-Maultaschen	Bürger
 4075600120171	Flädle	Bürger
 4075600120188	Grießklößchen	Bürger
-4075600131177	Käsespätzle - Allgäuer Art -	Bürger
+4075600131177	Käsespätzle - Allgäuer Art	Bürger
 4075600396644	Kartoffel-Schupfnudeln	Frisch & Fertig
 40804125	Scharfe Cornichons	Kühne
 40804361	Peperoni feurig-würzig	Kuhne	Piments verts
@@ -24200,11 +24190,11 @@
 4102590039715	Hellriegel Bella Donna Trüffelsalz (Sale al Tartufo)	Hellriegel
 41030240	Bluna Zitrone	BLUNA
 4103520002540	Haselnusskerne ganz	Knackies
-4103840019266	+ protein fitness quark	Elsdorfer Molkerei
+4103840019266	protein fitness quark	Elsdorfer Molkerei
 4103840019686	Fitness Pudding	Elsdorfer
 4103990005324	Joyce Eistee
 4104060025952	Bio-Jogurt mild Vanille	Andechser Natur
-4104060028250	Andechser natur Bio-joghurt Mild, Heidelbeere 4104060028250 Bio-joghurt Mild, Heidelbeere-	Andechser natur	Naturjogurt Mild, Heidelbeere
+4104060028250	Andechser natur Bio-joghurt Mild, Heidelbeere	Andechser natur	Naturjogurt Mild, Heidelbeere
 4104060029073	Käse Bio-Gouda cremig zart	Andechser Mollkerei Schweiz GmbH
 4104060029882	Bergkäse aus Heumilch 50 % (Bio), herzhaft-würzig	Andechser Molkerei Scheitz GmbH
 4104060032172	Bio Jogurt Pumpkin Spice	Andechser Natur
@@ -24212,7 +24202,7 @@
 4104420007840	Frucht Punsch Holunder	Alnatura
 4104420013629	Vollkorn Farfalle	Alnatura	Pâtes de blé complet
 4104420016057	Knäckebrot Delikatess	Alnatura
-4104420016088	Alnatura Knäckebrot Roggen & Dinkel 4104420016088 Bio-Vollkornknäckebrot aus Roggen und Di	Alnatura
+4104420016088	Alnatura Knäckebrot Roggen & Dinkel	Alnatura
 4104420018440	Milchreis	Alnatura
 4104420018600	Naturreis mit Wildreis	Alnatura	Mélange de riz naturel et riz sauvage
 4104420019560	Schocko Hafer Crunchy	Alnatura
@@ -24234,7 +24224,7 @@
 4104420037267	Fruchtaufstrich Sanddorn	Alnatura
 4104420045262	Geflügel Mortadella Pistazien	Alnatura
 4104420045668	Pflaumenmus	Alnatura
-4104420045941	Alnatura Erdbeere 70% Frucht 4104420045941 Bio Fruchtaufstrich mit Erdbeeren und Agavendic	Alnatura
+4104420045941	Alnatura Erdbeere 70% Frucht	Alnatura
 4104420053120	Hafer Dinkel Kekse	Alnatura
 4104420053168	Mini Schoko Kekse Vollkorn	Alnatura
 4104420053366	Mandel Dinkel Taler VM	Alnatura
@@ -24310,7 +24300,7 @@
 4104420222533	Weiße Crisp Schokolade	Alnatura
 4104420223462	Espresso Schokolade	Alnatura
 4104420223592	Weide Jog.Heid. 3,8%	Alnatura
-4104420223790	Alnatura Zitronen Sorbet (TK) 4104420223790 Sorbet aus dem Saft sizilianischer Zitronen; m	Alnatura
+4104420223790	Alnatura Zitronen Sorbet (TK)	Alnatura
 4104420223851	Mango Sorbet (TK)	Alnatura
 4104420225961	Mango Dattel Riegel	Alnatura
 4104420226203	Praliné Kugeln Nougat Zartbitter	Alnatura
@@ -24320,7 +24310,7 @@
 4104420229761	Hummus Natur	Alnatura
 4104420229792	Hummus Feige Dattel	Alnatura
 4104420230194	Hafer Natur vegan	Alnatura
-4104420230798	Alnatura Leinsamen Roggenvollkornbrot 4104420230798 Bio Roggenvollkornbrot mit Leinsamen, 	Alnatura
+4104420230798	Alnatura Leinsamen Roggenvollkornbrot	Alnatura
 4104420231542	Himbeeressig	Alnatura
 4104420232167	Flammkuchen Käse Lauch (TK)	Alnatura
 4104420234987	Mais	Alnatura
@@ -24626,7 +24616,7 @@
 4260122510726	Kritharaki (Reisnudeln)	MYLOS
 4260124590030	Bio Toastbrot Weizenvollkorn	Beumer Lutum
 4260124590108	Bio Toastbrot Chia Vital	Beumer & Lutum
-4260124590115	Beumer & Lutum Bio Toastbrot Chia Vital Dinkel 4260124590115 Bio Dinkelbuttertoast mit Chi	Beumer & Lutum
+4260124590115	Beumer & Lutum Bio Toastbrot Chia Vital Dinkel	Beumer & Lutum
 4260126420038	chilisauce	Hot Mamas
 4260129940052	Chia samen (1000G)	Naturacereal
 4260131770463	Grünkohl mit 2 Mettenden	Hofladen Austermann
@@ -24687,7 +24677,7 @@
 4260188787711	Pflaume-Apfel-Zimt-Porridge	Mymuesli
 4260188787865	Herbst Muesli	mymuesli
 4260188788725	Himbeer Kokoskirsch Porridge	MyMuesli
-4260189684132	Tress Brüder Veganes Rotes Thai Curry 4260189684132 Veganes Gemüsecurry mit Soja-Freischal	Tress Brüder
+4260189684132	Tress Brüder Veganes Rotes Thai Curry	Tress Brüder
 4260191280896	Vantastic Fish Fingers	VANTAST!C FOODS
 4260193510595	Sohbet Eğri Jumbo Sosis	Demka GmbH
 4260193515231	hindi dilim Salami	Özyörem
